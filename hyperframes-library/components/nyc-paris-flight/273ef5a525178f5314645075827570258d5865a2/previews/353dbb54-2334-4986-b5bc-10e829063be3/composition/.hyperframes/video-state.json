@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "historyId": "1c580e88-57ef-492f-a5a8-1e0a3a7abfd0",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "LICENSE-HyperFrames.txt": {
+      "hash": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\42\\4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8"
+    },
+    "assets/map-nyc-paris.png": {
+      "hash": "982e87145e1f7aa4b97674dba2ceabc7605d67c46234d4f105cdb336ce411688",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\98\\982e87145e1f7aa4b97674dba2ceabc7605d67c46234d4f105cdb336ce411688"
+    },
+    "compositions/nyc-paris-flight.html": {
+      "hash": "b852e2942a7deaf423edbc934f020272b56347dd70d3044c6f4ecfd6ec615348",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\b8\\b852e2942a7deaf423edbc934f020272b56347dd70d3044c6f4ecfd6ec615348"
+    },
+    "dependency-manifests.json": {
+      "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\37\\37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "hyperframes.json": {
+      "hash": "a8649598094bb5491d33cf7f56b686863f61033a4fc50a5001c96824b1dad8b2",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\a8\\a8649598094bb5491d33cf7f56b686863f61033a4fc50a5001c96824b1dad8b2"
+    },
+    "hyperframes.lock.json": {
+      "hash": "11f8c5299f515ba505d4c866d3402f0d0afae081bf414cad867db1bcb9fed087",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\11\\11f8c5299f515ba505d4c866d3402f0d0afae081bf414cad867db1bcb9fed087"
+    },
+    "index.html": {
+      "hash": "4cbb7ba376bc282f1527e295648a4a5fa97eb4cf76021a7fa5378a0a317650e0",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\4c\\4cbb7ba376bc282f1527e295648a4a5fa97eb4cf76021a7fa5378a0a317650e0"
+    },
+    "install-receipt.json": {
+      "hash": "9f4716fa97ed6b1923550247bc6a377f1827a413fda30ad9f945b0cf68fa21c0",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\9f\\9f4716fa97ed6b1923550247bc6a377f1827a413fda30ad9f945b0cf68fa21c0"
+    },
+    "preview-host.json": {
+      "hash": "c6a92eb1685c378a8114b136956133d56ecf3d96c3ea75f39723a9cdd57b0ba6",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\c6\\c6a92eb1685c378a8114b136956133d56ecf3d96c3ea75f39723a9cdd57b0ba6"
+    },
+    "registry-item.json": {
+      "hash": "9afc4bb6220ed5dafaad0b99d0c1c4fb3b5fe22710cf824abfad75dff61f7630",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\9a\\9afc4bb6220ed5dafaad0b99d0c1c4fb3b5fe22710cf824abfad75dff61f7630"
+    },
+    "assets/sfx-mix.wav": {
+      "hash": "e3da3426014c629093ef5a50883f24de6445d5ea9f636ad029b25cb68f854493",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\1c580e88-57ef-492f-a5a8-1e0a3a7abfd0\\blobs\\e3\\e3da3426014c629093ef5a50883f24de6445d5ea9f636ad029b25cb68f854493"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "74df3e3c-b9cc-4e39-b4ff-4fa969a872f1",
+      "completedAt": 1796010345337,
+      "output": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\components\\nyc-paris-flight\\273ef5a525178f5314645075827570258d5865a2\\previews\\353dbb54-2334-4986-b5bc-10e829063be3\\preview.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

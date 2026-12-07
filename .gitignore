@@ -1,0 +1,16 @@
+.deps/
+.tools/
+.cache/
+.venv/
+__pycache__/
+node_modules/
+output/
+/remotion/public/motion-pilot/
+/remotion/public/developer-checklist-speaker.mp4
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

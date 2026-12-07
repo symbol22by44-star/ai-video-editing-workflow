@@ -1,0 +1,162 @@
+{
+  "version": 1,
+  "historyId": "16c2bd2a-26a7-4626-bb1e-68a2d13e1323",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "LICENSE-HyperFrames.txt": {
+      "hash": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\42\\4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8"
+    },
+    "assets/carousel-images/artist-bob-seger.jpg": {
+      "hash": "223d162eed10f08f3ca36f8b1d041ba25830f986c1e2a50af74740926de2dd4f",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\22\\223d162eed10f08f3ca36f8b1d041ba25830f986c1e2a50af74740926de2dd4f"
+    },
+    "assets/carousel-images/artist-dire-straits.jpg": {
+      "hash": "5964f78a6c7c55f7ae45c3f7fec73fa8234011534966b76f082be1e7c9364382",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\59\\5964f78a6c7c55f7ae45c3f7fec73fa8234011534966b76f082be1e7c9364382"
+    },
+    "assets/carousel-images/artist-faces.jpg": {
+      "hash": "e402bbb823b451222a98ba2e215b92e8847d3d3dbc823f21f5ca9fac29ad9e80",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\e4\\e402bbb823b451222a98ba2e215b92e8847d3d3dbc823f21f5ca9fac29ad9e80"
+    },
+    "assets/carousel-images/artist-little-feat.jpg": {
+      "hash": "25fe4d416b4e318e6d1b8279de1f03b47740f3a27f064a8940d5fe73e7884581",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\25\\25fe4d416b4e318e6d1b8279de1f03b47740f3a27f064a8940d5fe73e7884581"
+    },
+    "assets/carousel-images/artist-north-mississippi-allstars.jpg": {
+      "hash": "5360277ad88fe1d4c2ab995913caf303bca19f42c7fd33b372e8b63dafa311a5",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\53\\5360277ad88fe1d4c2ab995913caf303bca19f42c7fd33b372e8b63dafa311a5"
+    },
+    "assets/carousel-images/artist-sea-level.jpg": {
+      "hash": "2726d9a6cdc429df070f959ad85eda427752fb78c5e5b62081750f2401fde26d",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\27\\2726d9a6cdc429df070f959ad85eda427752fb78c5e5b62081750f2401fde26d"
+    },
+    "assets/carousel-images/artist-taj-mahal.jpg": {
+      "hash": "9e4c4f735ff685829bfdcdd0d121b55d7798c4591a6f117a12f53fbd83980921",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\9e\\9e4c4f735ff685829bfdcdd0d121b55d7798c4591a6f117a12f53fbd83980921"
+    },
+    "assets/carousel-images/artist-tool.jpg": {
+      "hash": "76ac64af4487c9f135650af58d2c3c3b45582f1e67dff5e2008edee7a62d314b",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\76\\76ac64af4487c9f135650af58d2c3c3b45582f1e67dff5e2008edee7a62d314b"
+    },
+    "assets/carousel-images/artist-van-morrison.jpg": {
+      "hash": "f21ff2ce3281c61a9a0c95365bebdb715fce5276d0254bfa6badad340986dfda",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\f2\\f21ff2ce3281c61a9a0c95365bebdb715fce5276d0254bfa6badad340986dfda"
+    },
+    "assets/carousel-images/pl-10-songs.jpg": {
+      "hash": "4361229f4648df3dc57ba31e53fde07087088dba1a65f340e63a9b4f2b8ffe7c",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\43\\4361229f4648df3dc57ba31e53fde07087088dba1a65f340e63a9b4f2b8ffe7c"
+    },
+    "assets/carousel-images/pl-bangers.jpg": {
+      "hash": "636f8577be7b9849677a2411e0a1f8f90939feda51f49123994ab675e798be45",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\63\\636f8577be7b9849677a2411e0a1f8f90939feda51f49123994ab675e798be45"
+    },
+    "assets/carousel-images/pl-bhindi-bhagee.jpg": {
+      "hash": "74d11304a8ac596c9dd64704a5e1d81576699c2928ab163406aa5114b016df21",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\74\\74d11304a8ac596c9dd64704a5e1d81576699c2928ab163406aa5114b016df21"
+    },
+    "assets/carousel-images/pl-chb-2.jpg": {
+      "hash": "dc265f0c99df9596cd71e74f154d3206559df71ff9b79ce1f563d4b2dad1bfa9",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\dc\\dc265f0c99df9596cd71e74f154d3206559df71ff9b79ce1f563d4b2dad1bfa9"
+    },
+    "assets/carousel-images/pl-chb.jpg": {
+      "hash": "830389dd85314cef074acd43af3256adc448fc32f69f26b4cbbfd351f89f0ede",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\83\\830389dd85314cef074acd43af3256adc448fc32f69f26b4cbbfd351f89f0ede"
+    },
+    "assets/carousel-images/pl-homework.jpg": {
+      "hash": "bba30166a86960c3151570ce80432626af6fee8363a0408b7893edf51a15c6b5",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\bb\\bba30166a86960c3151570ce80432626af6fee8363a0408b7893edf51a15c6b5"
+    },
+    "assets/carousel-images/pl-sleeping.jpg": {
+      "hash": "5cd0712a041701c771df20f91474a56bf1aa5feabfb2e4ad771fed8d6a24d4c4",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\5c\\5cd0712a041701c771df20f91474a56bf1aa5feabfb2e4ad771fed8d6a24d4c4"
+    },
+    "assets/carousel-images/pl-y2k.jpg": {
+      "hash": "e92ca3af976fb9bfac6ee7dead39c6ba5b78b886cb0e2eca406a3c6dcd965d9c",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\e9\\e92ca3af976fb9bfac6ee7dead39c6ba5b78b886cb0e2eca406a3c6dcd965d9c"
+    },
+    "assets/carousel-images/track-back-together.jpg": {
+      "hash": "9e4f27a7562be61809d3781145f97f39d33e6c202144e22373bb6f878254db10",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\9e\\9e4f27a7562be61809d3781145f97f39d33e6c202144e22373bb6f878254db10"
+    },
+    "assets/carousel-images/track-bitter-with-the-sweet.jpg": {
+      "hash": "4d4530bd67c951b4b7b1e1b744caa8ab7d6251d812dda0e6aaa8fabe3d81ee38",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\4d\\4d4530bd67c951b4b7b1e1b744caa8ab7d6251d812dda0e6aaa8fabe3d81ee38"
+    },
+    "assets/carousel-images/track-cleaning-windows.jpg": {
+      "hash": "28b5685774692ce05944ef321ae6b73c63c667e7ddbb31cb0f76810256be8a43",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\28\\28b5685774692ce05944ef321ae6b73c63c667e7ddbb31cb0f76810256be8a43"
+    },
+    "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg": {
+      "hash": "368947470dbc62d2caab6964edf5da6dfbab40b4f67143d10e0ed2f686aabea1",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\36\\368947470dbc62d2caab6964edf5da6dfbab40b4f67143d10e0ed2f686aabea1"
+    },
+    "assets/carousel-images/track-dweller-on-the-threshold.jpg": {
+      "hash": "28b5685774692ce05944ef321ae6b73c63c667e7ddbb31cb0f76810256be8a43",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\28\\28b5685774692ce05944ef321ae6b73c63c667e7ddbb31cb0f76810256be8a43"
+    },
+    "assets/carousel-images/track-far-east-man.jpg": {
+      "hash": "c7e4be702908c77aea453f64206850327c96b08db10be1b11cb68a36eb637d35",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\c7\\c7e4be702908c77aea453f64206850327c96b08db10be1b11cb68a36eb637d35"
+    },
+    "assets/carousel-images/track-funky-shit.jpg": {
+      "hash": "4ddd90caa12fe2bd42a344acda201cca5cd718a171ae77012fe97cf4d196cf51",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\4d\\4ddd90caa12fe2bd42a344acda201cca5cd718a171ae77012fe97cf4d196cf51"
+    },
+    "compositions/carousel-path-1.html": {
+      "hash": "f67ce6843c9fbc4ee22e6863445043e75b6edce73482c12f0311ccbcd6250904",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\f6\\f67ce6843c9fbc4ee22e6863445043e75b6edce73482c12f0311ccbcd6250904"
+    },
+    "dependency-manifests.json": {
+      "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\37\\37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "hyperframes.json": {
+      "hash": "955f037e875ded091336957ec5a7c57eb5e9831f412d4d0bf836ed9faeb02b63",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\95\\955f037e875ded091336957ec5a7c57eb5e9831f412d4d0bf836ed9faeb02b63"
+    },
+    "hyperframes.lock.json": {
+      "hash": "9417a1cbcc768b935a64a7c2f5373c3a4dc6a6b5a358cf817e0e61411d716a29",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\94\\9417a1cbcc768b935a64a7c2f5373c3a4dc6a6b5a358cf817e0e61411d716a29"
+    },
+    "index.html": {
+      "hash": "c4307eeedb1e8780b1473c6e4d07466b053bd26175b7f259794bad7b5d9d5648",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\c4\\c4307eeedb1e8780b1473c6e4d07466b053bd26175b7f259794bad7b5d9d5648"
+    },
+    "install-receipt.json": {
+      "hash": "5643d9b9ca3fbaca85f873e012f6aae76575ea7abb8fbd1f1b1ffe7cecd95d6e",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\56\\5643d9b9ca3fbaca85f873e012f6aae76575ea7abb8fbd1f1b1ffe7cecd95d6e"
+    },
+    "preview-host.json": {
+      "hash": "c6a92eb1685c378a8114b136956133d56ecf3d96c3ea75f39723a9cdd57b0ba6",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\c6\\c6a92eb1685c378a8114b136956133d56ecf3d96c3ea75f39723a9cdd57b0ba6"
+    },
+    "registry-item.json": {
+      "hash": "2c043d1cb8a242f66c41af48db56aa91cc415adb9e472e34b9709c7f4524b4bb",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\16c2bd2a-26a7-4626-bb1e-68a2d13e1323\\blobs\\2c\\2c043d1cb8a242f66c41af48db56aa91cc415adb9e472e34b9709c7f4524b4bb"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "4043709d-705f-4fb0-ba0a-e0bb5a9e7c2f",
+      "completedAt": 1796010403272,
+      "output": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\components\\carousel-path-1\\273ef5a525178f5314645075827570258d5865a2\\previews\\58392b4f-42fd-430c-b096-f4cf7fcaacc1\\preview.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,14 @@
+{
+  "type": "emphasis_text",
+  "treatment": "source_arrow",
+  "font": "../麦哥套装/Aa研宋.ttf",
+  "font_scale": 0.030,
+  "color": "#ffffff",
+  "background": "#383838cc",
+  "accent": "#006dd4",
+  "x": 0.061,
+  "y": 0.073,
+  "size": 0.55,
+  "entrance": "source_sweep",
+  "fade": false
+}

@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "name": "nyc-paris-flight",
+  "type": "hyperframes:block",
+  "typeDir": "blocks",
+  "written": [
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\nyc-paris-flight-yA7vcU\\compositions\\nyc-paris-flight.html",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\nyc-paris-flight-yA7vcU\\assets\\map-nyc-paris.png",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\nyc-paris-flight-yA7vcU\\assets\\sfx-mix.wav"
+  ],
+  "preserved": [],
+  "installed": [
+    "nyc-paris-flight"
+  ],
+  "snippet": "<div data-composition-id=\"nyc-paris-flight\" data-composition-src=\"compositions/nyc-paris-flight.html\" data-duration=\"6\" data-width=\"1920\" data-height=\"1080\"></div>",
+  "clipboardCopied": false,
+  "variablesApplied": [],
+  "warnings": []
+}

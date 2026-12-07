@@ -1,0 +1,13 @@
+{
+  "type": "emphasis_text",
+  "treatment": "pill",
+  "font": "C:/Windows/Fonts/Dengb.ttf",
+  "font_scale": 0.077,
+  "color": "#ffffff",
+  "accent": "#0060e8",
+  "size": 0.75,
+  "centered": true,
+  "bottom": 0.881,
+  "entrance": "soft_lift",
+  "fade": false
+}

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "historyId": "8ae90c52-6451-40b4-a67c-dc3da5e645c2",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "LICENSE-HyperFrames.txt": {
+      "hash": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\42\\4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8"
+    },
+    "compositions/bar-chart-race.html": {
+      "hash": "b9f41b81b6b0d9a72304e5e19dafdaabbb94530b5fbdf9e578bc3302d5342f9a",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\b9\\b9f41b81b6b0d9a72304e5e19dafdaabbb94530b5fbdf9e578bc3302d5342f9a"
+    },
+    "dependency-manifests.json": {
+      "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\37\\37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "hyperframes.json": {
+      "hash": "c0120bc1482aed1d07ee3f5c0749a87e7fb0dd57516ce9fce047a0f88e9b7821",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\c0\\c0120bc1482aed1d07ee3f5c0749a87e7fb0dd57516ce9fce047a0f88e9b7821"
+    },
+    "hyperframes.lock.json": {
+      "hash": "2de8476b7652b16cc0d47e9c797171fb0d1cd1bceba4e4d453b5d658c158795f",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\2d\\2de8476b7652b16cc0d47e9c797171fb0d1cd1bceba4e4d453b5d658c158795f"
+    },
+    "index.html": {
+      "hash": "4d0e94d3df071cb4df265c1d62240a0daf9a032f77aa1b05ae91ae97d7a17857",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\4d\\4d0e94d3df071cb4df265c1d62240a0daf9a032f77aa1b05ae91ae97d7a17857"
+    },
+    "install-receipt.json": {
+      "hash": "796a183f40250e20421455ff7993cabe1bbd1c87cbe678d05d6776bb1094151d",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\79\\796a183f40250e20421455ff7993cabe1bbd1c87cbe678d05d6776bb1094151d"
+    },
+    "preview-host.json": {
+      "hash": "c6a92eb1685c378a8114b136956133d56ecf3d96c3ea75f39723a9cdd57b0ba6",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\c6\\c6a92eb1685c378a8114b136956133d56ecf3d96c3ea75f39723a9cdd57b0ba6"
+    },
+    "registry-item.json": {
+      "hash": "f4a1bb9ca6b1dd902d06e9ccd8360f0992386c00b8a713a7818466c497ece62a",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\8ae90c52-6451-40b4-a67c-dc3da5e645c2\\blobs\\f4\\f4a1bb9ca6b1dd902d06e9ccd8360f0992386c00b8a713a7818466c497ece62a"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "182d9431-dd55-46b4-a626-9e4d125c9375",
+      "completedAt": 1796010380494,
+      "output": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\components\\bar-chart-race\\273ef5a525178f5314645075827570258d5865a2\\previews\\e05a060a-ec1e-44f3-90bd-117f669a9c96\\preview.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

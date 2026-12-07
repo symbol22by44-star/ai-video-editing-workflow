@@ -1,0 +1,95 @@
+{
+  "origin": "official-default",
+  "runtime": [
+    {
+      "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+      "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+      "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/clipper-lib@6.4.2/clipper.js",
+      "path": "_runtime/clipper-lib@6.4.2/clipper.js",
+      "sha256": "a650c6946682edc1a64016f6553eeb5c32ce45eb7ca0ad5d8221961af011d97c"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.module.js",
+      "path": "_runtime/three@0.181.2/build/three.module.js",
+      "sha256": "1bb0b770bac5da2b59b21aa5fff4c547eeb864d4e408e4c36fbc6ced1dce0e9e"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/loaders/FontLoader.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/loaders/FontLoader.js",
+      "sha256": "a8d78ab85e596ef6c274023ee165520000f010011553dbfafe5c966387aca3d8"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/loaders/TTFLoader.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/loaders/TTFLoader.js",
+      "sha256": "1dcf427b59394d48c20f85d88e744b0f7d2c81f37614e8a81ae82cbfca91849a"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/EffectComposer.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/EffectComposer.js",
+      "sha256": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/RenderPass.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/RenderPass.js",
+      "sha256": "fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/ShaderPass.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/ShaderPass.js",
+      "sha256": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/OutputPass.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/OutputPass.js",
+      "sha256": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/lines/LineSegments2.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/lines/LineSegments2.js",
+      "sha256": "5d707b4e6056945b3b34cd8291b6afe16c913f6b1e8eac7b6d6892f41c45c26d"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/lines/LineSegmentsGeometry.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/lines/LineSegmentsGeometry.js",
+      "sha256": "471f0a954a0c9c59d3d151392f424142a9164a722802f63b371971378a84a1b1"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/lines/LineMaterial.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/lines/LineMaterial.js",
+      "sha256": "8450d827153d2509e43513cd123df786d7c8c7cdbfd4c7eea4c9e1621f2a7fb5"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.core.js",
+      "path": "_runtime/three@0.181.2/build/three.core.js",
+      "sha256": "03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/libs/opentype.module.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/libs/opentype.module.js",
+      "sha256": "6897287898532ec3b9e33e1db73bdd9fd3c6131101ea0c0f62da000a0584b2fb"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/shaders/CopyShader.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/shaders/CopyShader.js",
+      "sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/MaskPass.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/MaskPass.js",
+      "sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/Pass.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/Pass.js",
+      "sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+    },
+    {
+      "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/shaders/OutputShader.js",
+      "path": "_runtime/three@0.181.2/examples/jsm/shaders/OutputShader.js",
+      "sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "name": "carousel-path-1",
+  "type": "hyperframes:block",
+  "typeDir": "blocks",
+  "written": [
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\compositions\\carousel-path-1.html",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-bob-seger.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-dire-straits.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-faces.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-little-feat.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-north-mississippi-allstars.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-sea-level.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-taj-mahal.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-tool.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\artist-van-morrison.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-10-songs.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-bangers.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-bhindi-bhagee.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-chb-2.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-chb.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-homework.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-sleeping.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\pl-y2k.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-back-together.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-bitter-with-the-sweet.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-cleaning-windows.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-dweller-on-the-threshold.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-far-east-man.jpg",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\carousel-path-1-r75hQ5\\assets\\carousel-images\\track-funky-shit.jpg"
+  ],
+  "preserved": [],
+  "installed": [
+    "carousel-path-1"
+  ],
+  "snippet": "<div data-composition-id=\"carousel-path-1\" data-composition-src=\"compositions/carousel-path-1.html\" data-duration=\"6\" data-width=\"1920\" data-height=\"1080\"></div>",
+  "clipboardCopied": false,
+  "variablesApplied": [],
+  "warnings": []
+}

@@ -1,0 +1,633 @@
+{
+  "source": "https://getshotpack.com/api/catalog.json",
+  "category": "https://getshotpack.com/category/camera",
+  "terms": "https://getshotpack.com/terms-of-service",
+  "checked": "2026-12-06",
+  "catalogVersion": 1,
+  "entries": [
+    {
+      "id": "basic-3d-scene",
+      "official": {
+        "id": "basic-3d-scene",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera"
+        ],
+        "summary": "impress.js-style spatial presentation: cards scattered through 3D space at different positions/rotations/scales, camera flies between stops taking the inverse of each step's pose, final step pulls back to OVERVIEW",
+        "duration": "~6.0s (180f @ 30fps; four stops, three flights of 0.96s each)",
+        "energy": "Medium (each transition offers a spatial surprise; hold segments read cards quietly)",
+        "styles": [
+          {
+            "key": "basic-3d-scene",
+            "label": "basic-3d-scene",
+            "media": "./media/basic-3d-scene.mp4?v=1785600000000"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/basic-3d-scene.mp4?v=1785600000000",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/basic-3d-scene/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/basic-3d-scene/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/basic-3d-scene/Basic3DScene.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/basic-3d-scene/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/basic-3d-scene/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/basic-3d-scene/demo.tsx",
+          "sha256": "1689512168dab1b36f01e94ade2c6eae22b93fc34d2f60b57f06ba567d26b582",
+          "bytes": 4992
+        },
+        {
+          "file": "upstream/basic-3d-scene/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/basic-3d-scene/prompt.md",
+          "sha256": "de380464bb9230e65954af84c69a4b80a0eb5c5feec892610d3478a578887b7b",
+          "bytes": 3816
+        },
+        {
+          "file": "upstream/basic-3d-scene/Basic3DScene.tsx",
+          "url": "https://getshotpack.com/demos/camera/basic-3d-scene/Basic3DScene.tsx",
+          "sha256": "1689512168dab1b36f01e94ade2c6eae22b93fc34d2f60b57f06ba567d26b582",
+          "bytes": 4992
+        }
+      ]
+    },
+    {
+      "id": "crash-zoom-punch",
+      "official": {
+        "id": "crash-zoom-punch",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera",
+          "effects"
+        ],
+        "summary": "One-beat crash zoom from a wide shot to a target close-up (6f), with two landing options — overshoot bounce-back (springy) or hard-stop screen shake (weighty)",
+        "duration": "~0.5s of motion + holds before/after (motion 6–11f, pre-hold ≥30f to establish the wide shot, post-hold ≥45f to read the close-up)",
+        "energy": "High (instant impact, not sustained high energy)",
+        "styles": [
+          {
+            "key": "crash-zoom-punch",
+            "label": "crash-zoom-punch",
+            "media": "./media/crash-zoom-punch.mp4?v=1784437314543"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/crash-zoom-punch.mp4?v=1784437314543",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/crash-zoom-punch/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/crash-zoom-punch/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/crash-zoom-punch/CrashImpactReal.tsx",
+          "./demos/camera/crash-zoom-punch/CrashZoomReal.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/crash-zoom-punch/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/crash-zoom-punch/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/crash-zoom-punch/demo.tsx",
+          "sha256": "04567f735201c5a6d212682160abda0b2f3cc18c8242106b47720c6d94488622",
+          "bytes": 2589
+        },
+        {
+          "file": "upstream/crash-zoom-punch/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/crash-zoom-punch/prompt.md",
+          "sha256": "92ec41d31f2d840adae2e0906b993758d054c16f86406ebe3bb31912f9d2bd8f",
+          "bytes": 2669
+        },
+        {
+          "file": "upstream/crash-zoom-punch/CrashImpactReal.tsx",
+          "url": "https://getshotpack.com/demos/camera/crash-zoom-punch/CrashImpactReal.tsx",
+          "sha256": "04567f735201c5a6d212682160abda0b2f3cc18c8242106b47720c6d94488622",
+          "bytes": 2589
+        },
+        {
+          "file": "upstream/crash-zoom-punch/CrashZoomReal.tsx",
+          "url": "https://getshotpack.com/demos/camera/crash-zoom-punch/CrashZoomReal.tsx",
+          "sha256": "4f60c2907815e335d487b0e1837d1b413abd3be6ececd7ceed2b1012fd1cd716",
+          "bytes": 2509
+        }
+      ]
+    },
+    {
+      "id": "cursor-flyover",
+      "official": {
+        "id": "cursor-flyover",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera"
+        ],
+        "summary": "After the full-page overhead view fades in, the camera flies to each of the four corners for zoom-in close-ups, while an SVG cursor syncs in to point and leaves click ripples",
+        "duration": "~6.0s (180f @ 30fps; overhead 0–1.2s · four steps of 0.7s transition + 0.5s hold each)",
+        "energy": "Medium (steady cruise; rhythm comes from the click ripples)",
+        "styles": [
+          {
+            "key": "cursor-flyover",
+            "label": "cursor-flyover",
+            "media": "./media/cursor-flyover.mp4?v=1785600000000"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/cursor-flyover.mp4?v=1785600000000",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/cursor-flyover/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/cursor-flyover/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/cursor-flyover/CursorFlyover.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/cursor-flyover/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/cursor-flyover/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/cursor-flyover/demo.tsx",
+          "sha256": "c642b63f2cb94db32abe407a2232601dd2a5f3fc59e23aa6da5da320f68fc811",
+          "bytes": 9913
+        },
+        {
+          "file": "upstream/cursor-flyover/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/cursor-flyover/prompt.md",
+          "sha256": "1b90ff9ce2682f71aed8cef2a06685d5b4a8cf9bee3523f32c6a6222047297a5",
+          "bytes": 3843
+        },
+        {
+          "file": "upstream/cursor-flyover/CursorFlyover.tsx",
+          "url": "https://getshotpack.com/demos/camera/cursor-flyover/CursorFlyover.tsx",
+          "sha256": "c642b63f2cb94db32abe407a2232601dd2a5f3fc59e23aa6da5da320f68fc811",
+          "bytes": 9913
+        }
+      ]
+    },
+    {
+      "id": "depth-layer-moves",
+      "official": {
+        "id": "depth-layer-moves",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera"
+        ],
+        "summary": "Two layered-depth camera moves — a multi-layer parallax glide (three speed tiers translating sideways to create depth) and a fake dolly-zoom (subject pinned, background swelling in)",
+        "duration": "parallax glide 4–5s continuous; dolly-zoom 3–4s one-way travel",
+        "energy": "parallax = Medium (texture-forward); dolly-zoom = Medium-high (pressure builds)",
+        "styles": [
+          {
+            "key": "multiplane",
+            "label": "multiplane",
+            "media": "./media/multiplane.mp4?v=1784437314556"
+          },
+          {
+            "key": "dolly-zoom",
+            "label": "dolly-zoom",
+            "media": "./media/dolly-zoom.mp4?v=1784437314559"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/multiplane.mp4?v=1784437314556",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/depth-layer-moves/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/depth-layer-moves/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/depth-layer-moves/DollyZoomReal.tsx",
+          "./demos/camera/depth-layer-moves/MultiplaneReal.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/depth-layer-moves/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/depth-layer-moves/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/depth-layer-moves/demo.tsx",
+          "sha256": "03ad5e160d9a2fa720079181af2f254857b855005e4f73068b4b663967b4d726",
+          "bytes": 2399
+        },
+        {
+          "file": "upstream/depth-layer-moves/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/depth-layer-moves/prompt.md",
+          "sha256": "3bfcbfbc5c4deabce039c766fac099f55761b3b8a3e1b79cb2b7e865ca0dd45a",
+          "bytes": 2961
+        },
+        {
+          "file": "upstream/depth-layer-moves/DollyZoomReal.tsx",
+          "url": "https://getshotpack.com/demos/camera/depth-layer-moves/DollyZoomReal.tsx",
+          "sha256": "03ad5e160d9a2fa720079181af2f254857b855005e4f73068b4b663967b4d726",
+          "bytes": 2399
+        },
+        {
+          "file": "upstream/depth-layer-moves/MultiplaneReal.tsx",
+          "url": "https://getshotpack.com/demos/camera/depth-layer-moves/MultiplaneReal.tsx",
+          "sha256": "02dfbdda636803fa26623be08c8215c42a3a8babcbd684c64a4400bf9fce7de4",
+          "bytes": 2612
+        }
+      ]
+    },
+    {
+      "id": "graze-face-tour",
+      "official": {
+        "id": "graze-face-tour",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera",
+          "ui-entrance"
+        ],
+        "summary": "High-angle face-grazing close-up tour — the camera skims low across the UI surface (sidebar tree/header/list as terrain), while page text initially floats above the interface with matching soft shadows, then accelerates down to stick back onto the interface one after another as the camera advances",
+        "duration": "4–5s per segment; can chain multiple segments to extend",
+        "energy": "Medium-high (continuous camera drive + elements landing in sequence, high information density)",
+        "styles": [
+          {
+            "key": "graze-face-tour",
+            "label": "graze-face-tour",
+            "media": "./media/graze-face-tour.mp4?v=1785050508191"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/graze-face-tour.mp4?v=1785050508191",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/graze-face-tour/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/graze-face-tour/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/graze-face-tour/GrazeFaceTour.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/graze-face-tour/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/graze-face-tour/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/graze-face-tour/demo.tsx",
+          "sha256": "6328daef37ba858dd9c1b66c901d140c55946aae5eb62b2da79ee6bfbd52fe0b",
+          "bytes": 22961
+        },
+        {
+          "file": "upstream/graze-face-tour/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/graze-face-tour/prompt.md",
+          "sha256": "04e16d6525fd326bffdcd38db8ff5f9fbddeee8fde8674c4561b19620005f43b",
+          "bytes": 4915
+        },
+        {
+          "file": "upstream/graze-face-tour/GrazeFaceTour.tsx",
+          "url": "https://getshotpack.com/demos/camera/graze-face-tour/GrazeFaceTour.tsx",
+          "sha256": "6328daef37ba858dd9c1b66c901d140c55946aae5eb62b2da79ee6bfbd52fe0b",
+          "bytes": 22961
+        }
+      ]
+    },
+    {
+      "id": "overhead-camera-moves",
+      "official": {
+        "id": "overhead-camera-moves",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera",
+          "opening",
+          "transition"
+        ],
+        "summary": "Two overhead reveal moves — tilt-reveal rights the frame to reveal, and overhead-tabletop-drop slides across a tabletop card array then plunges in",
+        "duration": "A ~4.8s / B ~4.7s",
+        "energy": "A Medium / B Medium-high",
+        "styles": [
+          {
+            "key": "tilt-reveal",
+            "label": "tilt-reveal",
+            "media": "./media/tilt-reveal.mp4?v=1784437314664"
+          },
+          {
+            "key": "overhead-tabletop-drop",
+            "label": "overhead-tabletop-drop",
+            "media": "./media/overhead-tabletop-drop.mp4?v=1784437314666"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/tilt-reveal.mp4?v=1784437314664",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/overhead-camera-moves/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/overhead-camera-moves/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+          "./demos/camera/overhead-camera-moves/TiltReveal.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/overhead-camera-moves/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/overhead-camera-moves/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/overhead-camera-moves/demo.tsx",
+          "sha256": "8b719a37091e4d0021b6f0b1e54d618f698c3875b5e88c89c0462e0d7f8045a1",
+          "bytes": 4800
+        },
+        {
+          "file": "upstream/overhead-camera-moves/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/overhead-camera-moves/prompt.md",
+          "sha256": "892571aa587087566aab9023b8e549c833b0e53e3300a0d37c40949514d93f42",
+          "bytes": 4386
+        },
+        {
+          "file": "upstream/overhead-camera-moves/OverheadTabletopDrop.tsx",
+          "url": "https://getshotpack.com/demos/camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+          "sha256": "8b719a37091e4d0021b6f0b1e54d618f698c3875b5e88c89c0462e0d7f8045a1",
+          "bytes": 4800
+        },
+        {
+          "file": "upstream/overhead-camera-moves/TiltReveal.tsx",
+          "url": "https://getshotpack.com/demos/camera/overhead-camera-moves/TiltReveal.tsx",
+          "sha256": "de5bf861b4d187a23e355aa204da3e01a270c56991af691c4b505e477d4ecc87",
+          "bytes": 1914
+        }
+      ]
+    },
+    {
+      "id": "space-camera-moves",
+      "official": {
+        "id": "space-camera-moves",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera"
+        ],
+        "summary": "Two 3D-spatial camera moves — exploded-view (components blow apart along Z then reassemble) and drone-dive-landing (drone plunge landing)",
+        "duration": "A 5s (explode-hover-reassemble entire run); C 3–5s one-way plunge",
+        "energy": "High",
+        "styles": [
+          {
+            "key": "exploded-view",
+            "label": "exploded-view",
+            "media": "./media/exploded-view.mp4?v=1784437314760"
+          },
+          {
+            "key": "drone-dive-landing",
+            "label": "drone-dive-landing",
+            "media": "./media/drone-dive-landing.mp4?v=1784437314765"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/exploded-view.mp4?v=1784437314760",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/space-camera-moves/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/space-camera-moves/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+          "./demos/camera/space-camera-moves/ExplodedView.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/space-camera-moves/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/space-camera-moves/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/space-camera-moves/demo.tsx",
+          "sha256": "aba838570de0a1ae5c4f032768eee44bfc1f888185d237adef631c9767a4f62b",
+          "bytes": 4151
+        },
+        {
+          "file": "upstream/space-camera-moves/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/space-camera-moves/prompt.md",
+          "sha256": "b4933bce951ce9656ea0a9b79345483320632fa3227cd661af7ab5590551e863",
+          "bytes": 4091
+        },
+        {
+          "file": "upstream/space-camera-moves/DroneDiveLanding.tsx",
+          "url": "https://getshotpack.com/demos/camera/space-camera-moves/DroneDiveLanding.tsx",
+          "sha256": "aba838570de0a1ae5c4f032768eee44bfc1f888185d237adef631c9767a4f62b",
+          "bytes": 4151
+        },
+        {
+          "file": "upstream/space-camera-moves/ExplodedView.tsx",
+          "url": "https://getshotpack.com/demos/camera/space-camera-moves/ExplodedView.tsx",
+          "sha256": "a5e51b3796ba445f5f50e2e6f9d582225e91310902ed4f178f58082bc9ecfdef",
+          "bytes": 7452
+        }
+      ]
+    },
+    {
+      "id": "steep-tilt-glide",
+      "official": {
+        "id": "steep-tilt-glide",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera",
+          "ui-entrance"
+        ],
+        "summary": "Under a fixed camera, an upright page stands at a steep 60° perspective (right edge near, left edge far), and the page itself slides along its own 3D lateral plane past the lens (object moves, camera doesn't); the slide carries velocity ghosting, floating text/components stick down, and the scene opens from dark into light",
+        "duration": "4s (120f) single shot; wider pages can run longer",
+        "energy": "Medium-high (perspective spectacle + continuous motion, but an even rhythm)",
+        "styles": [
+          {
+            "key": "steep-tilt-glide",
+            "label": "steep-tilt-glide",
+            "media": "./media/steep-tilt-glide.mp4?v=1784437314787"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/steep-tilt-glide.mp4?v=1784437314787",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/steep-tilt-glide/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/steep-tilt-glide/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/steep-tilt-glide/SteepTiltGlide.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/steep-tilt-glide/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/steep-tilt-glide/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/steep-tilt-glide/demo.tsx",
+          "sha256": "441c7c56f93cf8b81f9785c1e2321a30018f21beab7e7ffc9e5d5e8bb6b5feff",
+          "bytes": 17214
+        },
+        {
+          "file": "upstream/steep-tilt-glide/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/steep-tilt-glide/prompt.md",
+          "sha256": "0142ed92ca208f166d79a39cd49561023aa53aa136fe0fed6b8ecbe450e85c19",
+          "bytes": 4240
+        },
+        {
+          "file": "upstream/steep-tilt-glide/SteepTiltGlide.tsx",
+          "url": "https://getshotpack.com/demos/camera/steep-tilt-glide/SteepTiltGlide.tsx",
+          "sha256": "441c7c56f93cf8b81f9785c1e2321a30018f21beab7e7ffc9e5d5e8bb6b5feff",
+          "bytes": 17214
+        }
+      ]
+    },
+    {
+      "id": "tension-camera-moves",
+      "official": {
+        "id": "tension-camera-moves",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera"
+        ],
+        "summary": "Four emotional camera moves — bullet-time freeze orbit, dutch-roll righting, slow-push pressure, pull-back isolation; the camera makes viewers \"feel\" instead of \"watch\"",
+        "duration": "4–5s per variant; ≤2 variants total per video (≤1 use each)",
+        "energy": "A High / B Medium / C Low, building / D Low, closing",
+        "styles": [
+          {
+            "key": "bullet-time-freeze-orbit",
+            "label": "bullet-time-freeze-orbit 冻结环绕",
+            "media": "./media/bullet-time-freeze-orbit.mp4?v=1784437314794"
+          },
+          {
+            "key": "dutch-roll-to-level",
+            "label": "dutch-roll-to-level 斜角滚正",
+            "media": "./media/dutch-roll-to-level.mp4?v=1784437314796"
+          },
+          {
+            "key": "slow-push-in",
+            "label": "slow-push-in 慢推压迫",
+            "media": "./media/slow-push-in.mp4?v=1784437314801"
+          },
+          {
+            "key": "pull-back-isolation",
+            "label": "pull-back-isolation 拉远孤立",
+            "media": "./media/pull-back-isolation.mp4?v=1784437314803"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/bullet-time-freeze-orbit.mp4?v=1784437314794",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/tension-camera-moves/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/tension-camera-moves/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+          "./demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+          "./demos/camera/tension-camera-moves/PullBackIsolation.tsx",
+          "./demos/camera/tension-camera-moves/SlowPushIn.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/tension-camera-moves/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/tension-camera-moves/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/tension-camera-moves/demo.tsx",
+          "sha256": "eb012d5e9bde96349835dec1f7dc9e9ce40c967254e09905579ea7cc9432f13c",
+          "bytes": 7071
+        },
+        {
+          "file": "upstream/tension-camera-moves/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/tension-camera-moves/prompt.md",
+          "sha256": "9c07ea2e28c5acfd7065c15439ad20e8110886b1c1f0c2c892a622b4697d43b1",
+          "bytes": 6307
+        },
+        {
+          "file": "upstream/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+          "url": "https://getshotpack.com/demos/camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+          "sha256": "eb012d5e9bde96349835dec1f7dc9e9ce40c967254e09905579ea7cc9432f13c",
+          "bytes": 7071
+        },
+        {
+          "file": "upstream/tension-camera-moves/DutchRollToLevel.tsx",
+          "url": "https://getshotpack.com/demos/camera/tension-camera-moves/DutchRollToLevel.tsx",
+          "sha256": "600f4a4dc6cb4eb33ef172780eca321cb8254a5893ede63616c799b34bfa4226",
+          "bytes": 4234
+        },
+        {
+          "file": "upstream/tension-camera-moves/PullBackIsolation.tsx",
+          "url": "https://getshotpack.com/demos/camera/tension-camera-moves/PullBackIsolation.tsx",
+          "sha256": "88b9dea8c5c9bf60fcd6c7e6fdffd78e9621b14b1090b2aa8d6de66a4ddbf68c",
+          "bytes": 4623
+        },
+        {
+          "file": "upstream/tension-camera-moves/SlowPushIn.tsx",
+          "url": "https://getshotpack.com/demos/camera/tension-camera-moves/SlowPushIn.tsx",
+          "sha256": "e3cb891cf75d5b547c92ca4b4cf0616db0e8734a7767d86e733c161a59300739",
+          "bytes": 3057
+        }
+      ]
+    },
+    {
+      "id": "terminal-3d",
+      "official": {
+        "id": "terminal-3d",
+        "tier": "free",
+        "core": true,
+        "category": "camera",
+        "subcategory": null,
+        "tags": [
+          "camera"
+        ],
+        "summary": "Three terminal windows scattered through 3D space; the camera flies between windows with a sinusoidal pull-back mid-flight, and at each window a typewriter taps out a command while results slide out line by line — a spatial narrative flow of command execution",
+        "duration": "~6.0s (180f @ 30fps; three stops of ~1.6s hold + 0.85s flight each)",
+        "energy": "Medium (flight provides dynamism, typing provides rhythm; overall a steady technical narrative)",
+        "styles": [
+          {
+            "key": "terminal-3d",
+            "label": "terminal-3d",
+            "media": "./media/terminal-3d.mp4?v=1785600000000"
+          }
+        ],
+        "preview": "https://r2.getshotpack.com/media/terminal-3d.mp4?v=1785600000000",
+        "poster": null,
+        "card": "https://getshotpack.com/demos/camera/terminal-3d/prompt.md",
+        "tsx": "https://getshotpack.com/demos/camera/terminal-3d/demo.tsx",
+        "tsxFiles": [
+          "./demos/camera/terminal-3d/Terminal3D.tsx"
+        ],
+        "prompt": "https://getshotpack.com/demos/camera/terminal-3d/prompt.md",
+        "unlock": null
+      },
+      "files": [
+        {
+          "file": "upstream/terminal-3d/demo.tsx",
+          "url": "https://getshotpack.com/demos/camera/terminal-3d/demo.tsx",
+          "sha256": "d7aba4ef495f3b7ad05b68ab58e1e7ddd70fea4720ce5b4682d4d6d788e08200",
+          "bytes": 9356
+        },
+        {
+          "file": "upstream/terminal-3d/prompt.md",
+          "url": "https://getshotpack.com/demos/camera/terminal-3d/prompt.md",
+          "sha256": "6e34d7fd18833122f87cefbb6211d48ec1252b92cd31b16cba0885e18de58606",
+          "bytes": 3896
+        },
+        {
+          "file": "upstream/terminal-3d/Terminal3D.tsx",
+          "url": "https://getshotpack.com/demos/camera/terminal-3d/Terminal3D.tsx",
+          "sha256": "d7aba4ef495f3b7ad05b68ab58e1e7ddd70fea4720ce5b4682d4d6d788e08200",
+          "bytes": 9356
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "bytes": 3874,
+      "file": "_fixtures/Motion.tsx",
+      "url": "https://getshotpack.com/demos/_fixtures/Motion.tsx",
+      "sha256": "c37b6992469717a1e63767a9d56166528545e4631f82955dca31c68c7212b1b2"
+    },
+    {
+      "bytes": 4331,
+      "file": "_fixtures/Fixtures.tsx",
+      "url": "https://getshotpack.com/demos/_fixtures/Fixtures.tsx",
+      "sha256": "37ffff0b2c49b983abd2d2223eb2016f4c0247aaa88298b54b62b1791e616594"
+    },
+    {
+      "bytes": 5601,
+      "file": "_textures/live-layout.json",
+      "url": "https://getshotpack.com/demos/_textures/live-layout.json",
+      "sha256": "cad8d82113001e3ee7bf798b18e8346e08c9a3e30fb7324be6a5c75c1110aae8"
+    }
+  ]
+}

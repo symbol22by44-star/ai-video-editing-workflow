@@ -1,0 +1,44 @@
+[
+  {
+    "text": "你是盖房子的",
+    "startMs": 0,
+    "endMs": 1420,
+    "confidence": 1,
+    "timestampMs": 710
+  },
+  {
+    "text": "然后你没有工程师",
+    "startMs": 1420,
+    "endMs": 3160,
+    "confidence": 1,
+    "timestampMs": 2290
+  },
+  {
+    "text": "没有工人",
+    "startMs": 3160,
+    "endMs": 4700,
+    "confidence": 1,
+    "timestampMs": 3930
+  },
+  {
+    "text": "没有设计师",
+    "startMs": 4700,
+    "endMs": 5940,
+    "confidence": 1,
+    "timestampMs": 5320
+  },
+  {
+    "text": "没有自己买地",
+    "startMs": 7420,
+    "endMs": 8860,
+    "confidence": 1,
+    "timestampMs": 8140
+  },
+  {
+    "text": "没有自己的楼盘",
+    "startMs": 8860,
+    "endMs": 10400,
+    "confidence": 1,
+    "timestampMs": 9630
+  }
+]

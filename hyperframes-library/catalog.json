@@ -1,0 +1,1450 @@
+{
+  "version": "0.1",
+  "components": [
+    {
+      "id": "carousel-path-1",
+      "revision": "273ef5a525178f5314645075827570258d5865a2",
+      "name": "Path Carousel 1",
+      "kind": "block",
+      "category": "图片轮播",
+      "description": "Image cards ride an open bezier path (arc, V, diagonal, wave, S-curve) with depth scaling and tangent rotation (Path style 1); 24 image slots.",
+      "suitableFor": [
+        "产品图库",
+        "画廊与案例展示",
+        "多张照片的快节奏片段"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/blocks/carousel-path-1",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry/blocks/carousel-path-1/registry-item.json",
+        "commit": "273ef5a525178f5314645075827570258d5865a2",
+        "cliVersion": "0.10.0",
+        "path": "components/carousel-path-1/273ef5a525178f5314645075827570258d5865a2/original",
+        "sha256": "d375bcd2ccd2bdecfc831677d77479f86db703d13e363e37faf7b890f94dafba",
+        "importedAt": "2026-11-30T03:43:29.971Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "files": [
+          {
+            "path": "carousel-path-1.html",
+            "target": "compositions/carousel-path-1.html",
+            "type": "hyperframes:composition"
+          },
+          {
+            "path": "assets/carousel-images/artist-bob-seger.jpg",
+            "target": "assets/carousel-images/artist-bob-seger.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/223d162eed10f08f.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-dire-straits.jpg",
+            "target": "assets/carousel-images/artist-dire-straits.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/5964f78a6c7c55f7.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-faces.jpg",
+            "target": "assets/carousel-images/artist-faces.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/e402bbb823b45122.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-little-feat.jpg",
+            "target": "assets/carousel-images/artist-little-feat.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/25fe4d416b4e318e.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+            "target": "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/5360277ad88fe1d4.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-sea-level.jpg",
+            "target": "assets/carousel-images/artist-sea-level.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/2726d9a6cdc429df.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-taj-mahal.jpg",
+            "target": "assets/carousel-images/artist-taj-mahal.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/9e4c4f735ff68582.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-tool.jpg",
+            "target": "assets/carousel-images/artist-tool.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/76ac64af4487c9f1.jpg"
+          },
+          {
+            "path": "assets/carousel-images/artist-van-morrison.jpg",
+            "target": "assets/carousel-images/artist-van-morrison.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/f21ff2ce3281c61a.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-10-songs.jpg",
+            "target": "assets/carousel-images/pl-10-songs.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/4361229f4648df3d.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-bangers.jpg",
+            "target": "assets/carousel-images/pl-bangers.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/636f8577be7b9849.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-bhindi-bhagee.jpg",
+            "target": "assets/carousel-images/pl-bhindi-bhagee.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/74d11304a8ac596c.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-chb-2.jpg",
+            "target": "assets/carousel-images/pl-chb-2.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/dc265f0c99df9596.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-chb.jpg",
+            "target": "assets/carousel-images/pl-chb.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/830389dd85314cef.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-homework.jpg",
+            "target": "assets/carousel-images/pl-homework.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/bba30166a86960c3.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-sleeping.jpg",
+            "target": "assets/carousel-images/pl-sleeping.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/5cd0712a041701c7.jpg"
+          },
+          {
+            "path": "assets/carousel-images/pl-y2k.jpg",
+            "target": "assets/carousel-images/pl-y2k.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/e92ca3af976fb9bf.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-back-together.jpg",
+            "target": "assets/carousel-images/track-back-together.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/9e4f27a7562be618.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+            "target": "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/4d4530bd67c951b4.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-cleaning-windows.jpg",
+            "target": "assets/carousel-images/track-cleaning-windows.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/28b5685774692ce0.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+            "target": "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/368947470dbc62d2.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+            "target": "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/28b5685774692ce0.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-far-east-man.jpg",
+            "target": "assets/carousel-images/track-far-east-man.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/c7e4be702908c77a.jpg"
+          },
+          {
+            "path": "assets/carousel-images/track-funky-shit.jpg",
+            "target": "assets/carousel-images/track-funky-shit.jpg",
+            "type": "hyperframes:asset",
+            "url": "https://static.heygen.ai/hyperframes-oss/registry-assets/4ddd90caa12fe2bd.jpg"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/carousel-path-1/273ef5a525178f5314645075827570258d5865a2/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": []
+      },
+      "parameters": {
+        "official": [
+          {
+            "id": "image1",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 1",
+            "description": "Image on card 1 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-bob-seger.jpg"
+          },
+          {
+            "id": "image2",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 2",
+            "description": "Image on card 2 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-dire-straits.jpg"
+          },
+          {
+            "id": "image3",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 3",
+            "description": "Image on card 3 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-faces.jpg"
+          },
+          {
+            "id": "image4",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 4",
+            "description": "Image on card 4 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-little-feat.jpg"
+          },
+          {
+            "id": "image5",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 5",
+            "description": "Image on card 5 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-north-mississippi-allstars.jpg"
+          },
+          {
+            "id": "image6",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 6",
+            "description": "Image on card 6 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-sea-level.jpg"
+          },
+          {
+            "id": "image7",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 7",
+            "description": "Image on card 7 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-taj-mahal.jpg"
+          },
+          {
+            "id": "image8",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 8",
+            "description": "Image on card 8 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-tool.jpg"
+          },
+          {
+            "id": "image9",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 9",
+            "description": "Image on card 9 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/artist-van-morrison.jpg"
+          },
+          {
+            "id": "image10",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 10",
+            "description": "Image on card 10 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-10-songs.jpg"
+          },
+          {
+            "id": "image11",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 11",
+            "description": "Image on card 11 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-bangers.jpg"
+          },
+          {
+            "id": "image12",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 12",
+            "description": "Image on card 12 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-bhindi-bhagee.jpg"
+          },
+          {
+            "id": "image13",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 13",
+            "description": "Image on card 13 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-chb-2.jpg"
+          },
+          {
+            "id": "image14",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 14",
+            "description": "Image on card 14 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-chb.jpg"
+          },
+          {
+            "id": "image15",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 15",
+            "description": "Image on card 15 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-homework.jpg"
+          },
+          {
+            "id": "image16",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 16",
+            "description": "Image on card 16 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-sleeping.jpg"
+          },
+          {
+            "id": "image17",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 17",
+            "description": "Image on card 17 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/pl-y2k.jpg"
+          },
+          {
+            "id": "image18",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 18",
+            "description": "Image on card 18 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-back-together.jpg"
+          },
+          {
+            "id": "image19",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 19",
+            "description": "Image on card 19 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-bitter-with-the-sweet.jpg"
+          },
+          {
+            "id": "image20",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 20",
+            "description": "Image on card 20 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-cleaning-windows.jpg"
+          },
+          {
+            "id": "image21",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 21",
+            "description": "Image on card 21 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg"
+          },
+          {
+            "id": "image22",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 22",
+            "description": "Image on card 22 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-dweller-on-the-threshold.jpg"
+          },
+          {
+            "id": "image23",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 23",
+            "description": "Image on card 23 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-far-east-man.jpg"
+          },
+          {
+            "id": "image24",
+            "type": "image",
+            "role": "content",
+            "label": "Card image 24",
+            "description": "Image on card 24 of 24. Any aspect; it is fitted into the card box.",
+            "portrays": [
+              "subject_image"
+            ],
+            "default": "assets/carousel-images/track-funky-shit.jpg"
+          },
+          {
+            "id": "speed",
+            "type": "number",
+            "role": "style",
+            "label": "Speed",
+            "description": "Time scale of the carousel motion. 1 = the designed pace.",
+            "default": 1,
+            "min": 0.25,
+            "max": 3,
+            "step": 0.05
+          },
+          {
+            "id": "background",
+            "type": "color",
+            "role": "style",
+            "label": "Background",
+            "description": "Composition ground.",
+            "default": "#EDEDEF"
+          }
+        ],
+        "sourceCandidates": {
+          "text": [],
+          "image": [
+            "assets/carousel-images/artist-bob-seger.jpg",
+            "assets/carousel-images/artist-dire-straits.jpg",
+            "assets/carousel-images/artist-faces.jpg",
+            "assets/carousel-images/artist-little-feat.jpg",
+            "assets/carousel-images/artist-north-mississippi-allstars.jpg",
+            "assets/carousel-images/artist-sea-level.jpg",
+            "assets/carousel-images/artist-taj-mahal.jpg",
+            "assets/carousel-images/artist-tool.jpg",
+            "assets/carousel-images/artist-van-morrison.jpg",
+            "assets/carousel-images/pl-10-songs.jpg",
+            "assets/carousel-images/pl-bangers.jpg",
+            "assets/carousel-images/pl-bhindi-bhagee.jpg",
+            "assets/carousel-images/pl-chb-2.jpg",
+            "assets/carousel-images/pl-chb.jpg",
+            "assets/carousel-images/pl-homework.jpg",
+            "assets/carousel-images/pl-sleeping.jpg",
+            "assets/carousel-images/pl-y2k.jpg",
+            "assets/carousel-images/track-back-together.jpg",
+            "assets/carousel-images/track-bitter-with-the-sweet.jpg",
+            "assets/carousel-images/track-cleaning-windows.jpg",
+            "assets/carousel-images/track-dixie-chicken-live-at-the-rainbow-theatre-london-u.jpg",
+            "assets/carousel-images/track-dweller-on-the-threshold.jpg",
+            "assets/carousel-images/track-far-east-man.jpg",
+            "assets/carousel-images/track-funky-shit.jpg"
+          ],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/carousel-path-1.html"
+          ],
+          "font": [
+            "compositions/carousel-path-1.html"
+          ],
+          "position": [
+            "compositions/carousel-path-1.html"
+          ],
+          "size": [
+            "compositions/carousel-path-1.html"
+          ],
+          "duration": [
+            "compositions/carousel-path-1.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": [
+          "24 个图像位、运动速度、背景色为官方变量。构图、卡片大小和圆角可在派生稿调整。",
+          "随附样图仅保留作官方预览。正式剪辑需核对授权或替换为已获授权的图片。"
+        ]
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/carousel-path-1/273ef5a525178f5314645075827570258d5865a2/previews/58392b4f-42fd-430c-b096-f4cf7fcaacc1/composition/index.html",
+        "video": "components/carousel-path-1/273ef5a525178f5314645075827570258d5865a2/previews/58392b4f-42fd-430c-b096-f4cf7fcaacc1/preview.mp4",
+        "thumbnail": "components/carousel-path-1/273ef5a525178f5314645075827570258d5865a2/previews/58392b4f-42fd-430c-b096-f4cf7fcaacc1/thumbnail.png",
+        "projectSha256": "f486467a2883d294e1345e00a5df52c6365c51a02d45b1a1ff22cd30b480ef80",
+        "videoSha256": "942ed2dbeb91c45fd26c2828c624d5efc870ce052780541c633c8af3a264556c",
+        "thumbnailSha256": "c9b1e36dbe5b10cfd0e4bd2b48e2c36bc9410a0b38083130abdd1bb129291494",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "180",
+          "durationSeconds": 6
+        },
+        "logs": "logs/2026-11-30T03-45-48-099Z-preview-06456600"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "wireframe-portal-title",
+      "revision": "273ef5a525178f5314645075827570258d5865a2",
+      "name": "Wireframe Portal Title",
+      "kind": "block",
+      "category": "三维标题",
+      "description": "A wireframe portal bursts open, the title comes through, then its letters swap into a second phrase.",
+      "suitableFor": [
+        "章节开场",
+        "企业宣传标题",
+        "赛事与科技主题标题"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/blocks/wireframe-portal-title",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry/blocks/wireframe-portal-title/registry-item.json",
+        "commit": "273ef5a525178f5314645075827570258d5865a2",
+        "cliVersion": "0.10.0",
+        "path": "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/original",
+        "sha256": "6ad9a1a63f59bea1e28e0a6061a0633c6420eb4e64dbef215db444a746f8e31c",
+        "importedAt": "2026-11-30T03:43:29.112Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/clipper-lib@6.4.2/clipper.js",
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+          "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.module.js",
+          "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/"
+        ],
+        "files": [
+          {
+            "path": "wireframe-portal-title.html",
+            "target": "compositions/wireframe-portal-title/wireframe-portal-title.html",
+            "type": "hyperframes:composition"
+          },
+          {
+            "path": "assets/fonts/Geist-Bold.ttf",
+            "target": "compositions/wireframe-portal-title/assets/fonts/Geist-Bold.ttf",
+            "type": "hyperframes:asset"
+          },
+          {
+            "path": "assets/fonts/Geist-Regular.ttf",
+            "target": "compositions/wireframe-portal-title/assets/fonts/Geist-Regular.ttf",
+            "type": "hyperframes:asset"
+          },
+          {
+            "path": "assets/fonts/Geist-SemiBold.ttf",
+            "target": "compositions/wireframe-portal-title/assets/fonts/Geist-SemiBold.ttf",
+            "type": "hyperframes:asset"
+          },
+          {
+            "path": "assets/fonts/Geist-OFL.txt",
+            "target": "compositions/wireframe-portal-title/assets/fonts/Geist-OFL.txt",
+            "type": "hyperframes:asset"
+          },
+          {
+            "path": "SKILL.md",
+            "target": "compositions/wireframe-portal-title/SKILL.md",
+            "type": "hyperframes:asset"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/clipper-lib@6.4.2/clipper.js",
+            "path": "_runtime/clipper-lib@6.4.2/clipper.js",
+            "sha256": "a650c6946682edc1a64016f6553eeb5c32ce45eb7ca0ad5d8221961af011d97c"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.module.js",
+            "path": "_runtime/three@0.181.2/build/three.module.js",
+            "sha256": "1bb0b770bac5da2b59b21aa5fff4c547eeb864d4e408e4c36fbc6ced1dce0e9e"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/loaders/FontLoader.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/loaders/FontLoader.js",
+            "sha256": "a8d78ab85e596ef6c274023ee165520000f010011553dbfafe5c966387aca3d8"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/loaders/TTFLoader.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/loaders/TTFLoader.js",
+            "sha256": "1dcf427b59394d48c20f85d88e744b0f7d2c81f37614e8a81ae82cbfca91849a"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/EffectComposer.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/EffectComposer.js",
+            "sha256": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/RenderPass.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/RenderPass.js",
+            "sha256": "fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/ShaderPass.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/ShaderPass.js",
+            "sha256": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/OutputPass.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/OutputPass.js",
+            "sha256": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/lines/LineSegments2.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/lines/LineSegments2.js",
+            "sha256": "5d707b4e6056945b3b34cd8291b6afe16c913f6b1e8eac7b6d6892f41c45c26d"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/lines/LineSegmentsGeometry.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/lines/LineSegmentsGeometry.js",
+            "sha256": "471f0a954a0c9c59d3d151392f424142a9164a722802f63b371971378a84a1b1"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/lines/LineMaterial.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/lines/LineMaterial.js",
+            "sha256": "8450d827153d2509e43513cd123df786d7c8c7cdbfd4c7eea4c9e1621f2a7fb5"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.core.js",
+            "path": "_runtime/three@0.181.2/build/three.core.js",
+            "sha256": "03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/libs/opentype.module.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/libs/opentype.module.js",
+            "sha256": "6897287898532ec3b9e33e1db73bdd9fd3c6131101ea0c0f62da000a0584b2fb"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/shaders/CopyShader.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/shaders/CopyShader.js",
+            "sha256": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/MaskPass.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/MaskPass.js",
+            "sha256": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/postprocessing/Pass.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/postprocessing/Pass.js",
+            "sha256": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+          },
+          {
+            "url": "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/shaders/OutputShader.js",
+            "path": "_runtime/three@0.181.2/examples/jsm/shaders/OutputShader.js",
+            "sha256": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": [
+          "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/original/compositions/wireframe-portal-title/assets/fonts/Geist-OFL.txt"
+        ]
+      },
+      "parameters": {
+        "official": [
+          {
+            "id": "title",
+            "type": "string",
+            "label": "Title",
+            "default": "BREAKTHROUGH",
+            "maxLength": 18
+          },
+          {
+            "id": "replacementPhrase",
+            "type": "string",
+            "label": "3D replacement phrase (auto layout)",
+            "default": "Lets do this sir!",
+            "description": "Every word is preserved. Whole-word line wrapping and type size adapt to the 3D frame."
+          },
+          {
+            "id": "phraseDuration",
+            "type": "number",
+            "label": "Phrase transition duration (s)",
+            "default": 1.85,
+            "min": 0.65,
+            "max": 2.9,
+            "step": 0.05,
+            "unit": "s",
+            "description": "Total time for the letter transition, including the stagger. Lower is faster. The opening and white return keep their original timing."
+          },
+          {
+            "id": "phraseEasing",
+            "type": "number",
+            "label": "Transition easing (1 gentle – 8 snap)",
+            "default": 8,
+            "min": 1,
+            "max": 8,
+            "step": 0.25,
+            "description": "Higher values keep the beginning slow and concentrate acceleration at the letter swap, then settle gently. 4 is the default."
+          },
+          {
+            "id": "settleGlitch",
+            "type": "number",
+            "label": "Letter settle glitch strength",
+            "default": 0.2,
+            "min": 0,
+            "max": 4,
+            "step": 0.05,
+            "description": "Scales the deterministic block glitch and letter jitter around swap and settling. 0 disables it; 4 makes it strongest."
+          },
+          {
+            "id": "depthFog",
+            "type": "boolean",
+            "label": "Depth fog (early fade always on)",
+            "default": true,
+            "description": "Dims receding outlines into the dark scene. Early opacity fades remain active when fog is off."
+          },
+          {
+            "id": "subtitle",
+            "type": "string",
+            "label": "Subtitle",
+            "default": "HYPERFRAMES PORTAL TITLE",
+            "maxLength": 48
+          },
+          {
+            "id": "accent",
+            "type": "color",
+            "label": "Accent",
+            "default": "#F5C518"
+          },
+          {
+            "id": "burstChaos",
+            "type": "number",
+            "label": "Burst chaos (0-2)",
+            "default": 1,
+            "min": 0,
+            "max": 2,
+            "step": 0.01
+          }
+        ],
+        "sourceCandidates": {
+          "text": [
+            "compositions/wireframe-portal-title/wireframe-portal-title.html"
+          ],
+          "image": [],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/wireframe-portal-title/wireframe-portal-title.html"
+          ],
+          "font": [
+            "compositions/wireframe-portal-title/wireframe-portal-title.html"
+          ],
+          "position": [
+            "compositions/wireframe-portal-title/wireframe-portal-title.html"
+          ],
+          "size": [
+            "compositions/wireframe-portal-title/wireframe-portal-title.html"
+          ],
+          "duration": [
+            "compositions/wireframe-portal-title/wireframe-portal-title.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/clipper-lib@6.4.2/clipper.js",
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+          "https://cdn.jsdelivr.net/npm/three@0.181.2/build/three.module.js",
+          "https://cdn.jsdelivr.net/npm/three@0.181.2/examples/jsm/"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": [
+          "可设主标题、替换字句、副标题、强调色、字句切换时长、缓动、抖动、景深雾和散开强度。",
+          "原始三维字形由 Geist TTF 生成。该版本未提供外部 3D 模型替换变量。"
+        ]
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/previews/eefeeacf-7c16-4347-9dec-b4b18c3e95c6/composition/index.html",
+        "video": "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/previews/eefeeacf-7c16-4347-9dec-b4b18c3e95c6/preview.mp4",
+        "thumbnail": "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/previews/eefeeacf-7c16-4347-9dec-b4b18c3e95c6/thumbnail.png",
+        "projectSha256": "ac04402e9e751821f180eba6db99d6cb50f5ffd7cc9763950f53d0b8cf1f05aa",
+        "videoSha256": "aefeabd0333345339c04e9788a86c35514800c981f5b93986d2249a5f87709e1",
+        "thumbnailSha256": "4d9c8db613f55cab35d65da8714d0bb57f7f2aeca3f6e943761355753a144103",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "240",
+          "durationSeconds": 8
+        },
+        "lintNotes": [
+          "CLI 扫描到原版 Clipper 的 Miller–Rabin 素性测试使用随机数，本动画使用的多边形几何和时间轴没有调用该测试。"
+        ],
+        "logs": "logs/2026-11-30T03-47-58-029Z-preview-12ba466f"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "cursor-annotate",
+      "revision": "273ef5a525178f5314645075827570258d5865a2",
+      "name": "Annotate Cursor",
+      "kind": "component",
+      "category": "标注与高亮",
+      "description": "A marker pen glides onto the frame and hand-draws a loose loop, an underline, or an arrow around a region, the ink laid exactly under its nib, then lifts and leaves.",
+      "suitableFor": [
+        "圈出文档要点",
+        "标注页面按钮",
+        "为视频画面添加下划线或箭头"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/components/cursor-annotate",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry/components/cursor-annotate/registry-item.json",
+        "commit": "273ef5a525178f5314645075827570258d5865a2",
+        "cliVersion": "0.10.0",
+        "path": "components/cursor-annotate/273ef5a525178f5314645075827570258d5865a2/original",
+        "sha256": "84d4706bc8e0bd05369ef02211def852e9e6ec9327b1862b8c025f22f6e7666a",
+        "importedAt": "2026-11-30T03:43:28.923Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "http://www.w3.org/2000/svg"
+        ],
+        "files": [
+          {
+            "path": "cursor-annotate.html",
+            "target": "compositions/components/cursor-annotate.html",
+            "type": "hyperframes:snippet"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/cursor-annotate/273ef5a525178f5314645075827570258d5865a2/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": []
+      },
+      "parameters": {
+        "official": [
+          {
+            "id": "shape",
+            "type": "enum",
+            "role": "style",
+            "label": "Mark",
+            "default": "circle",
+            "options": [
+              {
+                "value": "circle",
+                "label": "Loose loop"
+              },
+              {
+                "value": "underline",
+                "label": "Underline"
+              },
+              {
+                "value": "arrow",
+                "label": "Arrow"
+              }
+            ]
+          },
+          {
+            "id": "color",
+            "type": "color",
+            "role": "style",
+            "label": "Ink",
+            "default": "#f43f5e"
+          },
+          {
+            "id": "target_x",
+            "type": "number",
+            "role": "layout",
+            "label": "Region left",
+            "default": 40,
+            "min": 0,
+            "max": 95,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "id": "target_y",
+            "type": "number",
+            "role": "layout",
+            "label": "Region top",
+            "default": 38,
+            "min": 0,
+            "max": 95,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "id": "target_w",
+            "type": "number",
+            "role": "layout",
+            "label": "Region width",
+            "default": 20,
+            "min": 2,
+            "max": 90,
+            "step": 1,
+            "unit": "%"
+          },
+          {
+            "id": "target_h",
+            "type": "number",
+            "role": "layout",
+            "label": "Region height",
+            "default": 16,
+            "min": 2,
+            "max": 90,
+            "step": 1,
+            "unit": "%"
+          }
+        ],
+        "sourceCandidates": {
+          "text": [],
+          "image": [],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/components/cursor-annotate.html"
+          ],
+          "font": [],
+          "position": [
+            "compositions/components/cursor-annotate.html"
+          ],
+          "size": [
+            "compositions/components/cursor-annotate.html"
+          ],
+          "duration": [
+            "compositions/components/cursor-annotate.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "http://www.w3.org/2000/svg"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": [
+          "支持形状、墨水颜色、标注区域的 X/Y 和宽高。预览使用官方演示宿主。",
+          "生产中的画面内容来自调用它的宿主。需要配置到不同文档或视频时，由宿主提供画面并按目标位置预览。"
+        ]
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/cursor-annotate/273ef5a525178f5314645075827570258d5865a2/previews/0e650f8b-e0cf-4fce-a621-68df64b115b9/composition/index.html",
+        "video": "components/cursor-annotate/273ef5a525178f5314645075827570258d5865a2/previews/0e650f8b-e0cf-4fce-a621-68df64b115b9/preview.mp4",
+        "thumbnail": "components/cursor-annotate/273ef5a525178f5314645075827570258d5865a2/previews/0e650f8b-e0cf-4fce-a621-68df64b115b9/thumbnail.png",
+        "projectSha256": "9818a668c03201e948a0d4489544a04993d1c51f3237a07d89736adc635d9420",
+        "videoSha256": "409c5cd78066926d26ee01016d72b9ec6f7d15c266ed6d35df0957bcf1f8d564",
+        "thumbnailSha256": "a943dd9c2fb8b92870e669196c64244e91cd20302e811efc58eff5b5ac5b046b",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "99",
+          "durationSeconds": 3.3
+        },
+        "logs": "logs/2026-11-30T03-45-03-736Z-preview-ca01816b"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "nyc-paris-flight",
+      "revision": "273ef5a525178f5314645075827570258d5865a2",
+      "name": "NYC Paris Flight",
+      "kind": "block",
+      "category": "地图与航线",
+      "description": "Apple-style realistic map animation with a plane flying from New York to Paris, marker circle, landing pop, and sound effects.",
+      "suitableFor": [
+        "旅行航线",
+        "跨国业务介绍",
+        "地图地理转场"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/blocks/nyc-paris-flight",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry/blocks/nyc-paris-flight/registry-item.json",
+        "commit": "273ef5a525178f5314645075827570258d5865a2",
+        "cliVersion": "0.10.0",
+        "path": "components/nyc-paris-flight/273ef5a525178f5314645075827570258d5865a2/original",
+        "sha256": "ff8a0e89de1fd27ce82bac58b21e3a9079d2c33bce6681b1de18c442a35b3adb",
+        "importedAt": "2026-11-30T03:43:28.578Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "files": [
+          {
+            "path": "nyc-paris-flight.html",
+            "target": "compositions/nyc-paris-flight.html",
+            "type": "hyperframes:composition"
+          },
+          {
+            "path": "assets/map-nyc-paris.png",
+            "target": "assets/map-nyc-paris.png",
+            "type": "hyperframes:asset"
+          },
+          {
+            "path": "assets/sfx-mix.wav",
+            "target": "assets/sfx-mix.wav",
+            "type": "hyperframes:asset"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/nyc-paris-flight/273ef5a525178f5314645075827570258d5865a2/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": []
+      },
+      "parameters": {
+        "official": [],
+        "sourceCandidates": {
+          "text": [
+            "compositions/nyc-paris-flight.html"
+          ],
+          "image": [
+            "assets/map-nyc-paris.png",
+            "compositions/nyc-paris-flight.html"
+          ],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/nyc-paris-flight.html"
+          ],
+          "font": [
+            "compositions/nyc-paris-flight.html"
+          ],
+          "position": [
+            "compositions/nyc-paris-flight.html"
+          ],
+          "size": [
+            "compositions/nyc-paris-flight.html"
+          ],
+          "duration": [
+            "compositions/nyc-paris-flight.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": [
+          "可在派生稿替换城市文字、地图 PNG 与 WAV。更换城市需重算端点、贝塞尔路径和镜头定位。",
+          "保留官方纽约至巴黎内容与随附音效。真实路线制作需另配地理参考，并核对底图和音频授权。"
+        ]
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/nyc-paris-flight/273ef5a525178f5314645075827570258d5865a2/previews/353dbb54-2334-4986-b5bc-10e829063be3/composition/index.html",
+        "video": "components/nyc-paris-flight/273ef5a525178f5314645075827570258d5865a2/previews/353dbb54-2334-4986-b5bc-10e829063be3/preview.mp4",
+        "thumbnail": "components/nyc-paris-flight/273ef5a525178f5314645075827570258d5865a2/previews/353dbb54-2334-4986-b5bc-10e829063be3/thumbnail.png",
+        "projectSha256": "cfe520a3cd1664e71ddd0e46c5eb134cdeb0c72a77d4d92f7ef3b070453967ca",
+        "videoSha256": "08588eafcc7c42112dbc94ee2cf4e00aec96bbba84dd5dd2c7b6576dcb5d9ccf",
+        "thumbnailSha256": "7d1e7bd04776a68de7921a07288622dc4e4aef8c57529e1591e2cb13f0d8093a",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "180",
+          "durationSeconds": 6
+        },
+        "logs": "logs/2026-11-30T03-45-03-951Z-preview-d8de6981"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "bar-chart-race",
+      "revision": "273ef5a525178f5314645075827570258d5865a2",
+      "name": "Bar Chart Race",
+      "kind": "block",
+      "category": "图表与数据",
+      "description": "Ranked bars grow and overtake each other as a time series advances, with the axis rescaling as values climb and the accent handing over to whoever leads",
+      "suitableFor": [
+        "时间序列排名",
+        "行业份额变化",
+        "多组统计数据比较"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/blocks/bar-chart-race",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry/blocks/bar-chart-race/registry-item.json",
+        "commit": "273ef5a525178f5314645075827570258d5865a2",
+        "cliVersion": "0.10.0",
+        "path": "components/bar-chart-race/273ef5a525178f5314645075827570258d5865a2/original",
+        "sha256": "a809b7cdf12de6f906ecb5e8645ec4a46b3ba4702bffda54712d0f0cd417bbde",
+        "importedAt": "2026-11-30T03:43:27.933Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "files": [
+          {
+            "path": "bar-chart-race.html",
+            "target": "compositions/bar-chart-race.html",
+            "type": "hyperframes:composition"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/bar-chart-race/273ef5a525178f5314645075827570258d5865a2/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": []
+      },
+      "parameters": {
+        "official": [
+          {
+            "id": "title",
+            "type": "string",
+            "label": "Title",
+            "default": "Streaming Subscribers by Service"
+          },
+          {
+            "id": "subtitle",
+            "type": "string",
+            "label": "Subtitle",
+            "default": "Ranked by reported subscribers"
+          },
+          {
+            "id": "periods",
+            "type": "string",
+            "label": "Period labels (comma separated)",
+            "default": "2019, 2020, 2021, 2022, 2023, 2024"
+          },
+          {
+            "id": "series",
+            "type": "string",
+            "label": "Series (one per line: Name: v1, v2, ...)",
+            "default": "Northwind: 42, 58, 71, 96, 118, 131\nCobalt: 30, 46, 68, 92, 126, 168\nFerry: 55, 62, 66, 70, 74, 79\nMarlow: 18, 33, 52, 61, 88, 104\nAster: 25, 28, 44, 58, 63, 72\nPell: 12, 20, 39, 47, 55, 90\nQuill: 8, 11, 15, 24, 40, 66\nDunmore: 35, 37, 38, 40, 42, 44"
+          },
+          {
+            "id": "barCount",
+            "type": "number",
+            "label": "Bars shown",
+            "default": 6,
+            "min": 3,
+            "max": 12,
+            "step": 1
+          },
+          {
+            "id": "periodDuration",
+            "type": "number",
+            "label": "Seconds per period",
+            "default": 2,
+            "min": 0.4,
+            "max": 6,
+            "step": 0.1
+          },
+          {
+            "id": "valuePrefix",
+            "type": "string",
+            "label": "Value prefix",
+            "default": "$"
+          },
+          {
+            "id": "valueSuffix",
+            "type": "string",
+            "label": "Value suffix",
+            "default": "M"
+          },
+          {
+            "id": "valueDecimals",
+            "type": "number",
+            "label": "Value decimals",
+            "default": 0,
+            "min": 0,
+            "max": 3,
+            "step": 1
+          },
+          {
+            "id": "accent",
+            "type": "color",
+            "label": "Leader accent",
+            "default": "#c8452d"
+          }
+        ],
+        "sourceCandidates": {
+          "text": [
+            "compositions/bar-chart-race.html"
+          ],
+          "image": [],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/bar-chart-race.html"
+          ],
+          "font": [
+            "compositions/bar-chart-race.html"
+          ],
+          "position": [
+            "compositions/bar-chart-race.html"
+          ],
+          "size": [
+            "compositions/bar-chart-race.html"
+          ],
+          "duration": [
+            "compositions/bar-chart-race.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": [
+          "可设标题、副标题、时期、各组数值、条目数量、时期切换时间、数值格式和强调色。",
+          "替换数据时按时期补齐各系列，并审核数值量级、标签可读性和动画总时长。"
+        ]
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/bar-chart-race/273ef5a525178f5314645075827570258d5865a2/previews/e05a060a-ec1e-44f3-90bd-117f669a9c96/composition/index.html",
+        "video": "components/bar-chart-race/273ef5a525178f5314645075827570258d5865a2/previews/e05a060a-ec1e-44f3-90bd-117f669a9c96/preview.mp4",
+        "thumbnail": "components/bar-chart-race/273ef5a525178f5314645075827570258d5865a2/previews/e05a060a-ec1e-44f3-90bd-117f669a9c96/thumbnail.png",
+        "projectSha256": "b0e04301c2270fb4303b9a01911df2d6a43528c5787ccbd30ba919c509c36993",
+        "videoSha256": "54db7420b146aa34a225b31e17a24085301faba2c48b69c764555f0ce0caf15a",
+        "thumbnailSha256": "cb608ee3b0483566e7516c916dc79f0dc00562b6e7fb89f505e0e6fd4fe85770",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "360",
+          "durationSeconds": 12
+        },
+        "logs": "logs/2026-11-30T03-45-47-856Z-preview-fc0cbf75"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "lt-color-block",
+      "revision": "273ef5a525178f5314645075827570258d5865a2",
+      "name": "Lower Third — Color Block",
+      "kind": "block",
+      "category": "人物名条",
+      "description": "High-energy lower third: bold accent-color block slides in with overshoot, condensed name + mono role",
+      "suitableFor": [
+        "访谈人物署名",
+        "专家身份介绍",
+        "播客片段"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/blocks/lt-color-block",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry/blocks/lt-color-block/registry-item.json",
+        "commit": "273ef5a525178f5314645075827570258d5865a2",
+        "cliVersion": "0.10.0",
+        "path": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/original",
+        "sha256": "08640ad1661fa436f93e322866083cfa834eca2c3b3b3516b838bff07971f5cf",
+        "importedAt": "2026-11-30T03:42:48.860Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "files": [
+          {
+            "path": "lt-color-block.html",
+            "target": "compositions/lt-color-block.html",
+            "type": "hyperframes:composition"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": []
+      },
+      "parameters": {
+        "official": [],
+        "sourceCandidates": {
+          "text": [],
+          "image": [],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/lt-color-block.html"
+          ],
+          "font": [
+            "compositions/lt-color-block.html"
+          ],
+          "position": [
+            "compositions/lt-color-block.html"
+          ],
+          "size": [
+            "compositions/lt-color-block.html"
+          ],
+          "duration": [
+            "compositions/lt-color-block.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": [
+          "姓名、身份文字位于 #lt-name 和 #lt-role。色块、字体和下三分之一位置可在派生稿的 CSS 中调整。",
+          "官方清单未暴露变量。调整片段时长时需同时核对 GSAP 关键帧和 data-duration。"
+        ]
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/de82957a-1931-4d59-9ba6-e5a9b4dcdf3d/composition/index.html",
+        "video": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/de82957a-1931-4d59-9ba6-e5a9b4dcdf3d/preview.mp4",
+        "thumbnail": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/de82957a-1931-4d59-9ba6-e5a9b4dcdf3d/thumbnail.png",
+        "projectSha256": "3a0bfd5ad84460c3f6391c920b2c6cbc5be89a6dbcc41cf8c18ad8ec17413b56",
+        "videoSha256": "68261220902cddef8b2a7d39969246cd97285489d5d01d9551a8b404696a8db3",
+        "thumbnailSha256": "d2b1ebdea503a0fe29816bbca5830c0aa1d84589605eb848d94cf0003a0fae89",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "144",
+          "durationSeconds": 4.8
+        },
+        "logs": "logs/2026-11-30T03-44-53-984Z-preview-1850e0ae"
+      },
+      "review": {
+        "status": "pending"
+      }
+    }
+  ]
+}

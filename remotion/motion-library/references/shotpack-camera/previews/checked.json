@@ -1,0 +1,93 @@
+[
+  {
+    "id": "SP-Basic3DScene",
+    "fps": 30,
+    "durationInFrames": 180,
+    "frame": 72,
+    "file": "SP-Basic3DScene.png"
+  },
+  {
+    "id": "SP-CursorFlyover",
+    "fps": 30,
+    "durationInFrames": 180,
+    "frame": 129,
+    "file": "SP-CursorFlyover.png"
+  },
+  {
+    "id": "SP-GrazeFaceTour",
+    "fps": 30,
+    "durationInFrames": 150,
+    "frame": 80,
+    "file": "SP-GrazeFaceTour.png"
+  },
+  {
+    "id": "SP-OverheadTabletopDrop",
+    "fps": 30,
+    "durationInFrames": 141,
+    "frame": 106,
+    "file": "SP-OverheadTabletopDrop.png"
+  },
+  {
+    "id": "SP-TiltReveal",
+    "fps": 30,
+    "durationInFrames": 144,
+    "frame": 76,
+    "file": "SP-TiltReveal.png"
+  },
+  {
+    "id": "SP-DroneDiveLanding",
+    "fps": 30,
+    "durationInFrames": 150,
+    "frame": 92,
+    "file": "SP-DroneDiveLanding.png"
+  },
+  {
+    "id": "SP-ExplodedView",
+    "fps": 30,
+    "durationInFrames": 150,
+    "frame": 94,
+    "file": "SP-ExplodedView.png"
+  },
+  {
+    "id": "SP-SteepTiltGlide",
+    "fps": 30,
+    "durationInFrames": 120,
+    "frame": 60,
+    "file": "SP-SteepTiltGlide.png"
+  },
+  {
+    "id": "SP-BulletTimeFreezeOrbit",
+    "fps": 30,
+    "durationInFrames": 150,
+    "frame": 77,
+    "file": "SP-BulletTimeFreezeOrbit.png"
+  },
+  {
+    "id": "SP-DutchRollToLevel",
+    "fps": 30,
+    "durationInFrames": 140,
+    "frame": 54,
+    "file": "SP-DutchRollToLevel.png"
+  },
+  {
+    "id": "SP-PullBackIsolation",
+    "fps": 30,
+    "durationInFrames": 150,
+    "frame": 80,
+    "file": "SP-PullBackIsolation.png"
+  },
+  {
+    "id": "SP-SlowPushIn",
+    "fps": 30,
+    "durationInFrames": 150,
+    "frame": 92,
+    "file": "SP-SlowPushIn.png"
+  },
+  {
+    "id": "SP-Terminal3D",
+    "fps": 30,
+    "durationInFrames": 180,
+    "frame": 94,
+    "file": "SP-Terminal3D.png"
+  }
+]

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>视频导演台</title>
+  <link rel="stylesheet" href="/board.css">
+  <script src="/board.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="identity"><div class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></div><strong>视频导演台</strong><span>V2.0</span></div>
+    <nav aria-label="工作区">
+      <button type="button" class="nav active" data-page="board" aria-current="page">时间轴</button>
+      <button type="button" class="nav" data-page="assets">资产库</button>
+      <button type="button" class="nav" data-page="review">方案审核</button>
+    </nav>
+    <button class="button outline" id="export" type="button">导出方案 <span aria-hidden="true">↓</span></button>
+  </header>
+  <main>
+    <div id="notice" class="notice" role="status" hidden></div>
+    <section class="summary" aria-labelledby="project-title">
+      <div><div id="project-meta" class="meta"></div><h1 id="project-title">正在读取方案</h1><p id="project-goal"></p></div>
+      <div class="project-state" id="project-state"></div>
+    </section>
+    <noscript>请在浏览器中启用 JavaScript 查看和编辑导演方案。</noscript>
+    <section id="page-board" class="desk" hidden>
+      <div class="timeline-panel panel" aria-label="多轨时间轴">
+        <div class="panel-heading">
+          <div><h2>导演时间轴</h2><span class="muted" id="timeline-summary"></span></div>
+          <div class="tools"><label class="toggle"><input id="active-tracks" type="checkbox"> 仅显示有内容的轨道</label><button class="button compact outline" type="button" id="zoom-out" aria-label="缩小时间轴">−</button><button class="button compact outline" type="button" id="zoom-in" aria-label="放大时间轴">+</button></div>
+        </div>
+        <div class="timeline-scroll" id="timeline-scroll"><div id="timeline-grid" class="timeline-grid"></div></div>
+        <div class="timeline-footer"><span id="current-frame" class="time">00:00.000</span><label for="seek" class="sr-only">播放位置</label><input type="range" min="0" value="0" id="seek"><span id="end-frame" class="time muted"></span></div>
+        <section class="selection" aria-labelledby="selection-title">
+          <div class="small-heading"><h3 id="selection-title">当前镜头</h3><button id="edit-shot" class="button outline" type="button">修改设计</button></div>
+          <div id="shot-detail"></div>
+        </section>
+      </div>
+      <aside class="inspector panel" aria-label="预览和镜头定位">
+        <div class="panel-heading"><div><h2>画面预览</h2><span class="muted" id="preview-caption">选择镜头或素材预览</span></div></div>
+        <div class="preview-toolbar" id="preview-toolbar"></div>
+        <div class="video-well"><video id="preview-video" controls playsinline preload="metadata" aria-label="画面预览"></video></div>
+        <div id="shot-rail" class="shot-rail"></div>
+      </aside>
+    </section>
+    <section id="page-assets" class="panel subpage" hidden>
+      <div class="panel-heading"><div><h2>资产库</h2><span id="asset-count" class="muted"></span></div>
+        <div class="tools"><label class="sr-only" for="asset-type">资产分类</label><select id="asset-type"><option value="">所有分类</option></select><label class="sr-only" for="asset-search">搜资产</label><input id="asset-search" type="search" placeholder="搜索名称、引擎或标签"></div></div>
+      <div id="assets-list" class="assets-grid"></div><div class="page-nav" id="assets-pager"></div>
+    </section>
+    <section id="page-review" class="review-layout" hidden><div class="panel subpage" id="review-main"></div><aside class="panel subpage" id="review-side"></aside></section>
+  </main>
+  <dialog id="modal" aria-labelledby="dialog-title"><form id="modal-form"><div class="small-heading"><h2 id="dialog-title"></h2><button type="button" id="close-dialog" class="button compact outline" aria-label="关闭">×</button></div><div id="modal-body"></div><p class="form-error" id="modal-error" role="alert" hidden></p><div class="form-actions"><button type="button" id="cancel" class="button outline">取消</button><button id="submit" class="button primary" type="submit">保存</button></div></form></dialog>
+</body>
+</html>

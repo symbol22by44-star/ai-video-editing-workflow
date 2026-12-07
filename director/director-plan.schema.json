@@ -1,0 +1,136 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Video Director plan 2.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "revision", "project", "timeline", "creative_direction", "design_spec", "chapters", "emotion_curve", "shots", "tracks", "cues", "assets", "time_mapping", "reviews", "approval", "revision_history"],
+  "properties": {
+    "schema_version": {"const": "2.0"},
+    "revision": {"type": "integer", "minimum": 1},
+    "project": {"$ref": "#/$defs/project"},
+    "timeline": {"$ref": "#/$defs/timeline"},
+    "creative_direction": {"$ref": "#/$defs/direction"},
+    "design_spec": {"$ref": "#/$defs/fileRef"},
+    "chapters": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/chapter"}},
+    "emotion_curve": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/emotion"}},
+    "shots": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/shot"}},
+    "tracks": {"type": "array", "minItems": 14, "maxItems": 14, "items": {"$ref": "#/$defs/track"}},
+    "cues": {"type": "array", "items": {"$ref": "#/$defs/cue"}},
+    "assets": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/asset"}},
+    "time_mapping": {"$ref": "#/$defs/mapping"},
+    "reviews": {"type": "object", "additionalProperties": false, "required": ["planning"], "properties": {"planning": {"type": "array", "minItems": 10, "maxItems": 10, "items": {"$ref": "#/$defs/rating"}}}},
+    "approval": {"$ref": "#/$defs/approval"},
+    "revision_history": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/history"}}
+  },
+  "$defs": {
+    "id": {"type": "string", "minLength": 1, "maxLength": 100, "pattern": "^[A-Za-z0-9][A-Za-z0-9_.:-]*$"},
+    "text": {"type": "string", "minLength": 1, "maxLength": 6000},
+    "version": {"type": "string", "minLength": 1, "maxLength": 120},
+    "hash": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "frame": {"type": "integer", "minimum": 0, "maximum": 864000},
+    "ms": {"type": "integer", "minimum": 0, "maximum": 86400000},
+    "srtIds": {"type": "array", "items": {"type": "integer", "minimum": 1}, "uniqueItems": true},
+    "trackId": {"enum": ["aroll", "subtitles", "bgm", "music_ops", "broll", "emphasis", "remotion", "hyperframes", "documents_data", "map", "sfx", "ambience", "transitions", "voice_gaps"]},
+    "fileRef": {"type": "object", "additionalProperties": false, "required": ["path", "sha256"], "properties": {"path": {"$ref": "#/$defs/text"}, "sha256": {"$ref": "#/$defs/hash"}}},
+    "project": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "title", "brand", "theme", "audience", "statement", "brand_asset_id"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "title": {"$ref": "#/$defs/text"}, "brand": {"$ref": "#/$defs/text"}, "theme": {"$ref": "#/$defs/text"}, "audience": {"$ref": "#/$defs/text"}, "statement": {"$ref": "#/$defs/text"}, "brand_asset_id": {"type": ["string", "null"]},
+        "native_packaging": {"type": "array", "items": {"type": "object", "additionalProperties": false,
+          "required": ["id", "track", "asset_id", "start_frame", "end_frame"],
+          "properties": {"id": {"$ref": "#/$defs/id"}, "asset_id": {"$ref": "#/$defs/id"},
+            "track": {"enum": ["background", "outro", "brand", "disclaimer", "frame", "transitions"]},
+            "start_frame": {"$ref": "#/$defs/frame"}, "end_frame": {"$ref": "#/$defs/frame"}}}}}
+    },
+    "timeline": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "width", "height", "fps", "duration_frames"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "width": {"type": "integer", "minimum": 240, "maximum": 7680}, "height": {"type": "integer", "minimum": 240, "maximum": 7680}, "fps": {"type": "integer", "minimum": 12, "maximum": 120}, "duration_frames": {"type": "integer", "minimum": 2, "maximum": 864000}}
+    },
+    "direction": {
+      "type": "object", "additionalProperties": false,
+      "required": ["selected_id", "recommendation", "options"],
+      "properties": {"selected_id": {"$ref": "#/$defs/id"}, "recommendation": {"$ref": "#/$defs/text"}, "options": {"type": "array", "minItems": 1, "maxItems": 5, "items": {"$ref": "#/$defs/creativeOption"}}}
+    },
+    "creativeOption": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "name", "narration", "visual", "music", "emotion", "broll", "motion", "pacing", "memory_points"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "name": {"$ref": "#/$defs/text"}, "narration": {"$ref": "#/$defs/text"}, "visual": {"$ref": "#/$defs/text"}, "music": {"$ref": "#/$defs/text"}, "emotion": {"$ref": "#/$defs/text"}, "broll": {"$ref": "#/$defs/text"}, "motion": {"$ref": "#/$defs/text"}, "pacing": {"$ref": "#/$defs/text"}, "memory_points": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/text"}}}
+    },
+    "chapter": {
+      "type": "object", "additionalProperties": false, "required": ["id", "title", "function", "start_frame", "end_frame"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "title": {"$ref": "#/$defs/text"}, "function": {"$ref": "#/$defs/text"}, "start_frame": {"$ref": "#/$defs/frame"}, "end_frame": {"$ref": "#/$defs/frame"}}
+    },
+    "emotion": {
+      "type": "object", "additionalProperties": false, "required": ["frame", "intensity", "label"],
+      "properties": {"frame": {"$ref": "#/$defs/frame"}, "intensity": {"type": "integer", "minimum": 1, "maximum": 5}, "label": {"$ref": "#/$defs/text"}}
+    },
+    "decision": {
+      "type": "object", "additionalProperties": false, "required": ["status", "reason"],
+      "properties": {"status": {"enum": ["use", "hold", "pending"]}, "reason": {"$ref": "#/$defs/text"}}
+    },
+    "shot": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "start_frame", "end_frame", "chapter_id", "srt_ids", "function", "emotion", "driver", "primary_visual", "screen", "sound", "aroll", "decisions", "review"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "start_frame": {"$ref": "#/$defs/frame"}, "end_frame": {"$ref": "#/$defs/frame"}, "chapter_id": {"$ref": "#/$defs/id"}, "srt_ids": {"$ref": "#/$defs/srtIds"},
+        "function": {"$ref": "#/$defs/text"}, "emotion": {"$ref": "#/$defs/text"}, "driver": {"enum": ["voice", "information", "music", "transition", "ambience"]},
+        "primary_visual": {"enum": ["aroll", "broll", "emphasis", "remotion", "hyperframes", "documents_data", "map", "transitions", "hold"]},
+        "screen": {"$ref": "#/$defs/text"}, "sound": {"$ref": "#/$defs/text"}, "aroll": {"enum": ["full", "picture_in_picture", "replace", "hold"]},
+        "decisions": {"type": "object", "additionalProperties": false, "required": ["emphasis", "motion", "broll"], "properties": {"emphasis": {"$ref": "#/$defs/decision"}, "motion": {"$ref": "#/$defs/decision"}, "broll": {"$ref": "#/$defs/decision"}}},
+        "review": {"type": "object", "additionalProperties": false, "required": ["status", "score", "comment"], "properties": {"status": {"enum": ["pending", "accepted", "changes_requested"]}, "score": {"type": ["integer", "null"], "minimum": 1, "maximum": 10}, "comment": {"type": "string", "maxLength": 6000}}}
+      }
+    },
+    "track": {
+      "type": "object", "additionalProperties": false, "required": ["id", "events"],
+      "properties": {"id": {"$ref": "#/$defs/trackId"}, "events": {"type": "array", "items": {"$ref": "#/$defs/event"}}}
+    },
+    "event": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "start_frame", "end_frame", "title", "reason", "status", "shot_ids", "params"],
+      "properties": {
+        "id": {"$ref": "#/$defs/id"}, "start_frame": {"$ref": "#/$defs/frame"}, "end_frame": {"$ref": "#/$defs/frame"}, "title": {"$ref": "#/$defs/text"}, "reason": {"$ref": "#/$defs/text"},
+        "status": {"enum": ["planned", "ready", "prototype", "pending"]}, "shot_ids": {"type": "array", "items": {"$ref": "#/$defs/id"}, "uniqueItems": true},
+        "asset_id": {"$ref": "#/$defs/id"}, "srt_ids": {"$ref": "#/$defs/srtIds"}, "params": {"type": "object"}
+      }
+    },
+    "cue": {
+      "type": "object", "additionalProperties": false, "required": ["id", "event_id", "frame", "kind", "precision", "description"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "event_id": {"$ref": "#/$defs/id"}, "frame": {"$ref": "#/$defs/frame"}, "kind": {"enum": ["speech", "music", "motion", "sfx", "cut"]}, "precision": {"enum": ["srt_segment", "measured_audio", "observed_frame", "planned_frame"]}, "description": {"$ref": "#/$defs/text"}}
+    },
+    "asset": {"type": "object", "additionalProperties": false, "required": ["id", "revision"], "properties": {"id": {"$ref": "#/$defs/id"}, "revision": {"$ref": "#/$defs/version"}}},
+    "pair": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/frame"}},
+    "mappingSegment": {
+      "type": "object", "additionalProperties": false, "required": ["kind", "target_frames"],
+      "properties": {"kind": {"enum": ["source", "gap"]}, "target_frames": {"$ref": "#/$defs/pair"}, "source_frames": {"$ref": "#/$defs/pair"}, "source_anchor_frame": {"$ref": "#/$defs/frame"}, "gap_id": {"$ref": "#/$defs/id"}},
+      "if": {"properties": {"kind": {"const": "source"}}},
+      "then": {"required": ["source_frames"], "not": {"anyOf": [{"required": ["gap_id"]}, {"required": ["source_anchor_frame"]}]}},
+      "else": {"required": ["source_anchor_frame", "gap_id"], "not": {"required": ["source_frames"]}}
+    },
+    "mappingSubtitle": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_id", "target_id", "source_start_ms", "source_end_ms", "target_start_ms", "target_end_ms", "text"],
+      "properties": {"source_id": {"type": "integer", "minimum": 1}, "target_id": {"type": "integer", "minimum": 1}, "source_start_ms": {"$ref": "#/$defs/ms"}, "source_end_ms": {"$ref": "#/$defs/ms"}, "target_start_ms": {"$ref": "#/$defs/ms"}, "target_end_ms": {"$ref": "#/$defs/ms"}, "text": {"$ref": "#/$defs/text"}}
+    },
+    "mapping": {
+      "type": "object", "additionalProperties": false, "required": ["source_timeline_id", "target_timeline_id", "source_duration_frames", "segments", "subtitles", "music_gate"],
+      "properties": {
+        "source_timeline_id": {"$ref": "#/$defs/id"}, "target_timeline_id": {"$ref": "#/$defs/id"}, "source_duration_frames": {"$ref": "#/$defs/frame"},
+        "segments": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/mappingSegment"}}, "subtitles": {"type": "array", "items": {"$ref": "#/$defs/mappingSubtitle"}},
+        "music_gate": {"type": "object", "additionalProperties": false, "required": ["status"], "properties": {"status": {"enum": ["pending", "confirmed"]}, "by": {"$ref": "#/$defs/text"}, "evidence": {"$ref": "#/$defs/text"}}}
+      }
+    },
+    "rating": {
+      "type": "object", "additionalProperties": false, "required": ["id", "score", "evidence", "fix"],
+      "properties": {"id": {"$ref": "#/$defs/id"}, "score": {"type": ["integer", "null"], "minimum": 1, "maximum": 10}, "evidence": {"type": "string", "maxLength": 6000}, "fix": {"type": "string", "maxLength": 6000}}
+    },
+    "approval": {
+      "type": "object", "additionalProperties": false, "required": ["status"],
+      "properties": {"status": {"enum": ["draft", "approved", "changes_requested"]}, "by": {"$ref": "#/$defs/text"}, "at": {"$ref": "#/$defs/text"}, "note": {"$ref": "#/$defs/text"}, "revision": {"type": "integer", "minimum": 1}, "digest": {"$ref": "#/$defs/hash"}}
+    },
+    "history": {
+      "type": "object", "additionalProperties": false, "required": ["revision", "action", "by", "at"],
+      "properties": {"revision": {"type": "integer", "minimum": 1}, "action": {"enum": ["create", "revise", "approve", "return"]}, "by": {"$ref": "#/$defs/text"}, "at": {"$ref": "#/$defs/text"}, "note": {"$ref": "#/$defs/text"}}
+    }
+  }
+}

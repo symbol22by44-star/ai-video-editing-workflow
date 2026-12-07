@@ -1,0 +1,2085 @@
+{
+  "version": "0.1.0",
+  "components": [
+    {
+      "id": "KeywordFocus",
+      "title": "关键词强调",
+      "purpose": "用局部揭示突出一句话的核心词。",
+      "applicable": [
+        "术语引入",
+        "核心观点",
+        "关键限定词"
+      ],
+      "exclusions": [
+        "整句字幕",
+        "无信息增量的重复"
+      ],
+      "revision": 2,
+      "constraints": [],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "context": {
+            "default": "判断一个市场之前",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 28
+          },
+          "keyword": {
+            "default": "先统一口径",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 18
+          },
+          "detail": {
+            "default": "同一时间范围 · 同一统计单位",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 48
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "context": "判断一个市场之前",
+        "keyword": "先统一口径",
+        "detail": "同一时间范围 · 同一统计单位"
+      },
+      "studioComposition": "ML-KeywordFocus",
+      "preview": {
+        "video": "preview/renders/KeywordFocus.mp4",
+        "thumbnail": "preview/renders/KeywordFocus.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ContrastPair",
+      "title": "两项对照",
+      "purpose": "先展示参照，再揭示并列差异。",
+      "applicable": [
+        "概念辨析",
+        "条件差别",
+        "逻辑纠正"
+      ],
+      "exclusions": [
+        "两组以上",
+        "要求比较数量比例"
+      ],
+      "revision": 2,
+      "constraints": [],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "价格口径",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 26
+          },
+          "labelSize": {
+            "default": 31,
+            "type": "number",
+            "minimum": 31,
+            "maximum": 84
+          },
+          "first": {
+            "default": {
+              "label": "挂牌价",
+              "statement": "卖方公开报价"
+            },
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 14
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 25
+              }
+            },
+            "required": [
+              "label",
+              "statement"
+            ],
+            "additionalProperties": false
+          },
+          "second": {
+            "default": {
+              "label": "成交价",
+              "statement": "买卖双方约定价格"
+            },
+            "type": "object",
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 14
+              },
+              "statement": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 25
+              }
+            },
+            "required": [
+              "label",
+              "statement"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "价格口径",
+        "labelSize": 31,
+        "first": {
+          "label": "挂牌价",
+          "statement": "卖方公开报价"
+        },
+        "second": {
+          "label": "成交价",
+          "statement": "买卖双方约定价格"
+        }
+      },
+      "studioComposition": "ML-ContrastPair",
+      "preview": {
+        "video": "preview/renders/ContrastPair.mp4",
+        "thumbnail": "preview/renders/ContrastPair.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ListReveal",
+      "title": "逐项清单",
+      "purpose": "揭示同一层级的两至五条信息。",
+      "applicable": [
+        "核查要点",
+        "并列条件",
+        "注意事项"
+      ],
+      "exclusions": [
+        "强因果或时间顺序",
+        "超过五项"
+      ],
+      "revision": 2,
+      "constraints": [],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "签约前核对",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 24
+          },
+          "dimPrevious": {
+            "default": false,
+            "type": "boolean"
+          },
+          "items": {
+            "default": [
+              {
+                "title": "产权主体",
+                "detail": "核对登记身份及授权"
+              },
+              {
+                "title": "合同义务",
+                "detail": "确认服务范围和期限"
+              },
+              {
+                "title": "费用明细",
+                "detail": "确认计费和结算方式"
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 21
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 32
+                },
+                "revealAt": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 90
+                }
+              },
+              "required": [
+                "title"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "签约前核对",
+        "dimPrevious": false,
+        "items": [
+          {
+            "title": "产权主体",
+            "detail": "核对登记身份及授权"
+          },
+          {
+            "title": "合同义务",
+            "detail": "确认服务范围和期限"
+          },
+          {
+            "title": "费用明细",
+            "detail": "确认计费和结算方式"
+          }
+        ]
+      },
+      "studioComposition": "ML-ListReveal",
+      "preview": {
+        "video": "preview/renders/ListReveal.mp4",
+        "thumbnail": "preview/renders/ListReveal.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "NumberCounter",
+      "title": "核心数字",
+      "purpose": "展示单个具有口径及单位的数值变化。",
+      "applicable": [
+        "总量",
+        "差额",
+        "单项趋势结论"
+      ],
+      "exclusions": [
+        "多项比较",
+        "随时间分布"
+      ],
+      "revision": 2,
+      "constraints": [],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "label": {
+            "default": "样本总量",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 25
+          },
+          "from": {
+            "default": 0,
+            "type": "number",
+            "minimum": -1000000000000,
+            "maximum": 1000000000000
+          },
+          "value": {
+            "default": 12640,
+            "type": "number",
+            "minimum": -1000000000000,
+            "maximum": 1000000000000
+          },
+          "prefix": {
+            "default": "",
+            "type": "string",
+            "maxLength": 5
+          },
+          "unit": {
+            "default": "份",
+            "type": "string",
+            "maxLength": 8
+          },
+          "decimals": {
+            "default": 0,
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 4
+          },
+          "caption": {
+            "default": "示例数据",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 44
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "label": "样本总量",
+        "from": 0,
+        "value": 12640,
+        "prefix": "",
+        "unit": "份",
+        "decimals": 0,
+        "caption": "示例数据"
+      },
+      "studioComposition": "ML-NumberCounter",
+      "preview": {
+        "video": "preview/renders/NumberCounter.mp4",
+        "thumbnail": "preview/renders/NumberCounter.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "BarComparison",
+      "title": "条形对比",
+      "purpose": "用零起点和共同尺度比较两个至五个数值。",
+      "applicable": [
+        "同口径项目比较",
+        "同单位数量差异"
+      ],
+      "exclusions": [
+        "混合单位",
+        "负值",
+        "密集时间序列"
+      ],
+      "revision": 2,
+      "constraints": [
+        "maxValue 须大于零，且不小于任何一项。未指定时使用数据最大值，全零时使用 1。"
+      ],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "渠道成交对比",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 26
+          },
+          "caption": {
+            "default": "示例数据 · 同期、同口径",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 42
+          },
+          "items": {
+            "default": [
+              {
+                "label": "渠道 A",
+                "value": 72,
+                "emphasis": true
+              },
+              {
+                "label": "渠道 B",
+                "value": 53,
+                "emphasis": false
+              },
+              {
+                "label": "渠道 C",
+                "value": 34,
+                "emphasis": false
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                },
+                "value": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1000000000000
+                },
+                "emphasis": {
+                  "default": false,
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "label",
+                "value"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "unit": {
+            "default": "件",
+            "type": "string",
+            "maxLength": 8
+          },
+          "decimals": {
+            "default": 0,
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 3
+          },
+          "maxValue": {
+            "type": "number",
+            "exclusiveMinimum": 0,
+            "maximum": 1000000000000
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "渠道成交对比",
+        "caption": "示例数据 · 同期、同口径",
+        "items": [
+          {
+            "label": "渠道 A",
+            "value": 72,
+            "emphasis": true
+          },
+          {
+            "label": "渠道 B",
+            "value": 53,
+            "emphasis": false
+          },
+          {
+            "label": "渠道 C",
+            "value": 34,
+            "emphasis": false
+          }
+        ],
+        "unit": "件",
+        "decimals": 0
+      },
+      "studioComposition": "ML-BarComparison",
+      "preview": {
+        "video": "preview/renders/BarComparison.mp4",
+        "thumbnail": "preview/renders/BarComparison.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "ProcessFlow",
+      "title": "流程推进",
+      "purpose": "按执行顺序呈现步骤和连接。",
+      "applicable": [
+        "办事步骤",
+        "审核流程",
+        "服务交接"
+      ],
+      "exclusions": [
+        "并行分支",
+        "循环流程"
+      ],
+      "revision": 2,
+      "constraints": [],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "跨境设立流程",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 25
+          },
+          "steps": {
+            "default": [
+              {
+                "title": "确认经营范围",
+                "detail": "明确本地运营需求"
+              },
+              {
+                "title": "准备登记资料",
+                "detail": "整理主体与授权文件"
+              },
+              {
+                "title": "完成后续配置",
+                "detail": "对接财税和办公支持"
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 35
+                }
+              },
+              "required": [
+                "title"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "跨境设立流程",
+        "steps": [
+          {
+            "title": "确认经营范围",
+            "detail": "明确本地运营需求"
+          },
+          {
+            "title": "准备登记资料",
+            "detail": "整理主体与授权文件"
+          },
+          {
+            "title": "完成后续配置",
+            "detail": "对接财税和办公支持"
+          }
+        ]
+      },
+      "studioComposition": "ML-ProcessFlow",
+      "preview": {
+        "video": "preview/renders/ProcessFlow.mp4",
+        "thumbnail": "preview/renders/ProcessFlow.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "Timeline",
+      "title": "事件时间线",
+      "purpose": "沿时间轴逐个揭示日期与事件。",
+      "applicable": [
+        "项目进程",
+        "事件回顾",
+        "政策演进"
+      ],
+      "exclusions": [
+        "未知日期",
+        "无时间关系的并列项"
+      ],
+      "revision": 2,
+      "constraints": [
+        "日期用 YYYY-MM-DD，按非递减顺序排列。同日多事件可以按叙事排序。"
+      ],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "信息披露时间线",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 25
+          },
+          "events": {
+            "default": [
+              {
+                "date": "2026-01-12",
+                "title": "发布征求意见稿",
+                "detail": "示例时间与事件"
+              },
+              {
+                "date": "2026-02-09",
+                "title": "征集意见截止"
+              },
+              {
+                "date": "2026-03-20",
+                "title": "公布最终版本"
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "date": {
+                  "type": "string",
+                  "format": "date",
+                  "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$"
+                },
+                "title": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 20
+                },
+                "detail": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 35
+                }
+              },
+              "required": [
+                "date",
+                "title"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "信息披露时间线",
+        "events": [
+          {
+            "date": "2026-01-12",
+            "title": "发布征求意见稿",
+            "detail": "示例时间与事件"
+          },
+          {
+            "date": "2026-02-09",
+            "title": "征集意见截止"
+          },
+          {
+            "date": "2026-03-20",
+            "title": "公布最终版本"
+          }
+        ]
+      },
+      "studioComposition": "ML-Timeline",
+      "preview": {
+        "video": "preview/renders/Timeline.mp4",
+        "thumbnail": "preview/renders/Timeline.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "RelationshipDiagram",
+      "title": "关系图",
+      "purpose": "以有向连线展示节点间的具体关系。",
+      "applicable": [
+        "角色责任",
+        "服务对接",
+        "已知或明确标注的待核实关系"
+      ],
+      "exclusions": [
+        "不可核实的因果",
+        "复杂拓扑"
+      ],
+      "revision": 2,
+      "constraints": [
+        "节点 ID 唯一且位置不重叠。关系引用不同的现有节点，同方向仅一条。"
+      ],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "托管服务关系",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 25
+          },
+          "nodes": {
+            "default": [
+              {
+                "id": "owner",
+                "label": "房主",
+                "x": 0.22,
+                "y": 0.24,
+                "emphasis": false
+              },
+              {
+                "id": "agent",
+                "label": "托管团队",
+                "x": 0.5,
+                "y": 0.72,
+                "emphasis": true
+              },
+              {
+                "id": "tenant",
+                "label": "租客",
+                "x": 0.78,
+                "y": 0.24,
+                "emphasis": false
+              }
+            ],
+            "minItems": 2,
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "pattern": "^[a-zA-Z][a-zA-Z0-9_-]{0,23}$"
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 8
+                },
+                "x": {
+                  "type": "number",
+                  "minimum": 0.15,
+                  "maximum": 0.85
+                },
+                "y": {
+                  "type": "number",
+                  "minimum": 0.13,
+                  "maximum": 0.87
+                },
+                "emphasis": {
+                  "default": false,
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "id",
+                "label",
+                "x",
+                "y"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "edges": {
+            "default": [
+              {
+                "from": "owner",
+                "to": "agent",
+                "label": "委托管理",
+                "dashed": false
+              },
+              {
+                "from": "agent",
+                "to": "tenant",
+                "label": "本地对接",
+                "dashed": false
+              }
+            ],
+            "minItems": 1,
+            "maxItems": 7,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 24
+                },
+                "to": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 24
+                },
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 10
+                },
+                "dashed": {
+                  "default": false,
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "from",
+                "to"
+              ],
+              "additionalProperties": false
+            }
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "托管服务关系",
+        "nodes": [
+          {
+            "id": "owner",
+            "label": "房主",
+            "x": 0.22,
+            "y": 0.24,
+            "emphasis": false
+          },
+          {
+            "id": "agent",
+            "label": "托管团队",
+            "x": 0.5,
+            "y": 0.72,
+            "emphasis": true
+          },
+          {
+            "id": "tenant",
+            "label": "租客",
+            "x": 0.78,
+            "y": 0.24,
+            "emphasis": false
+          }
+        ],
+        "edges": [
+          {
+            "from": "owner",
+            "to": "agent",
+            "label": "委托管理",
+            "dashed": false
+          },
+          {
+            "from": "agent",
+            "to": "tenant",
+            "label": "本地对接",
+            "dashed": false
+          }
+        ]
+      },
+      "studioComposition": "ML-RelationshipDiagram",
+      "preview": {
+        "video": "preview/renders/RelationshipDiagram.mp4",
+        "thumbnail": "preview/renders/RelationshipDiagram.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "MediaFrame",
+      "title": "资料框",
+      "purpose": "包装既有图片或无声视频，并显示可选来源。",
+      "applicable": [
+        "已选定的实拍或资料",
+        "上下文插图"
+      ],
+      "exclusions": [
+        "未获授权的素材",
+        "把示意图冒充现场"
+      ],
+      "revision": 2,
+      "constraints": [
+        "src 为 public 下的相对路径；视频模式必须传 src。预览默认用内部示意图。"
+      ],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "区位资料",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 26
+          },
+          "caption": {
+            "default": "示例画面 · 城市轮廓",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 46
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 42
+          },
+          "src": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "kind": {
+            "default": "image",
+            "type": "string",
+            "enum": [
+              "image",
+              "video"
+            ]
+          },
+          "fit": {
+            "default": "contain",
+            "type": "string",
+            "enum": [
+              "contain",
+              "cover"
+            ]
+          },
+          "aspectRatio": {
+            "default": 1.65,
+            "type": "number",
+            "minimum": 0.85,
+            "maximum": 2.4
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "区位资料",
+        "caption": "示例画面 · 城市轮廓",
+        "kind": "image",
+        "fit": "contain",
+        "aspectRatio": 1.65
+      },
+      "studioComposition": "ML-MediaFrame",
+      "preview": {
+        "video": "preview/renders/MediaFrame.mp4",
+        "thumbnail": "preview/renders/MediaFrame.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "GreeceMap",
+      "title": "希腊地形定位图",
+      "purpose": "由地形轮廓推进到希腊及重点城市，依次揭示定位标注。",
+      "applicable": [
+        "希腊房产区位",
+        "雅典或其他希腊城市导入",
+        "旅行与企业落地解说"
+      ],
+      "exclusions": [
+        "精确导航",
+        "施工或地籍定位",
+        "将图中标注当作实际道路"
+      ],
+      "revision": 1,
+      "constraints": [
+        "标记使用经纬度，最多五处。箭头仅指向地理位置。底图为 1:50m 区域示意。"
+      ],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "希腊",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8
+          },
+          "subtitle": {
+            "default": "GREECE",
+            "type": "string",
+            "maxLength": 18
+          },
+          "markers": {
+            "default": [
+              {
+                "label": "塞萨洛尼基",
+                "longitude": 22.9444,
+                "latitude": 40.6401,
+                "side": "right",
+                "primary": false
+              },
+              {
+                "label": "雅典",
+                "longitude": 23.7275,
+                "latitude": 37.9838,
+                "side": "right",
+                "primary": true
+              },
+              {
+                "label": "伊拉克利翁",
+                "longitude": 25.1348,
+                "latitude": 35.3387,
+                "side": "right",
+                "primary": false
+              }
+            ],
+            "maxItems": 5,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "label": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 18
+                },
+                "longitude": {
+                  "type": "number",
+                  "minimum": 19.3,
+                  "maximum": 29.5
+                },
+                "latitude": {
+                  "type": "number",
+                  "minimum": 34.9,
+                  "maximum": 42.2
+                },
+                "side": {
+                  "default": "right",
+                  "type": "string",
+                  "enum": [
+                    "left",
+                    "right"
+                  ]
+                },
+                "primary": {
+                  "default": false,
+                  "type": "boolean"
+                }
+              },
+              "required": [
+                "label",
+                "longitude",
+                "latitude"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "showNeighbors": {
+            "default": true,
+            "type": "boolean"
+          },
+          "showRelief": {
+            "default": true,
+            "type": "boolean"
+          },
+          "cameraPush": {
+            "default": 0.09,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 0.14
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "希腊",
+        "subtitle": "GREECE",
+        "markers": [
+          {
+            "label": "塞萨洛尼基",
+            "longitude": 22.9444,
+            "latitude": 40.6401,
+            "side": "right",
+            "primary": false
+          },
+          {
+            "label": "雅典",
+            "longitude": 23.7275,
+            "latitude": 37.9838,
+            "side": "right",
+            "primary": true
+          },
+          {
+            "label": "伊拉克利翁",
+            "longitude": 25.1348,
+            "latitude": 35.3387,
+            "side": "right",
+            "primary": false
+          }
+        ],
+        "showNeighbors": true,
+        "showRelief": true,
+        "cameraPush": 0.09
+      },
+      "studioComposition": "ML-GreeceMap",
+      "preview": {
+        "video": "preview/renders/GreeceMap.mp4",
+        "thumbnail": "preview/renders/GreeceMap.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
+      "id": "DocumentHighlight",
+      "title": "文件聚焦",
+      "purpose": "在文件局部逐渐聚焦高亮信息。",
+      "applicable": [
+        "公告原文",
+        "合同或条款",
+        "资料举证"
+      ],
+      "exclusions": [
+        "扫描件中无法辨认的段落",
+        "未经裁切的敏感信息"
+      ],
+      "revision": 2,
+      "constraints": [
+        "src 为 public 下的相对路径。region 对应素材左上角坐标，pageAspect 须与裁好的页面一致。"
+      ],
+      "parameters": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "theme": {
+            "default": "maige",
+            "type": "string",
+            "enum": [
+              "editorial",
+              "maige",
+              "ivory"
+            ]
+          },
+          "accent": {
+            "type": "string",
+            "pattern": "^#[0-9a-fA-F]{6}$"
+          },
+          "x": {
+            "default": 0.5,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "y": {
+            "default": 0.48,
+            "type": "number",
+            "minimum": 0,
+            "maximum": 1
+          },
+          "maxWidth": {
+            "default": 0.84,
+            "type": "number",
+            "minimum": 0.25,
+            "maximum": 1
+          },
+          "scale": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.5,
+            "maximum": 1.35
+          },
+          "anchor": {
+            "default": "center",
+            "type": "string",
+            "enum": [
+              "top-left",
+              "top",
+              "top-right",
+              "left",
+              "center",
+              "right",
+              "bottom-left",
+              "bottom",
+              "bottom-right"
+            ]
+          },
+          "alignment": {
+            "default": "left",
+            "type": "string",
+            "enum": [
+              "left",
+              "center",
+              "right"
+            ]
+          },
+          "speed": {
+            "default": 1,
+            "type": "number",
+            "minimum": 0.6,
+            "maximum": 2.5
+          },
+          "staticLayout": {
+            "default": false,
+            "type": "boolean"
+          },
+          "title": {
+            "default": "定位资料中的关键条款",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 25
+          },
+          "caption": {
+            "default": "示例文档 · 服务交接",
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 48
+          },
+          "source": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 42
+          },
+          "src": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 240
+          },
+          "pageAspect": {
+            "default": 1.65,
+            "type": "number",
+            "minimum": 0.9,
+            "maximum": 2.25
+          },
+          "region": {
+            "default": {
+              "x": 0.07,
+              "y": 0.36,
+              "width": 0.86,
+              "height": 0.24
+            },
+            "type": "object",
+            "properties": {
+              "x": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "y": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 1
+              },
+              "width": {
+                "type": "number",
+                "minimum": 0.06,
+                "maximum": 1
+              },
+              "height": {
+                "type": "number",
+                "minimum": 0.035,
+                "maximum": 1
+              }
+            },
+            "required": [
+              "x",
+              "y",
+              "width",
+              "height"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "additionalProperties": false
+      },
+      "defaults": {
+        "theme": "maige",
+        "x": 0.5,
+        "y": 0.48,
+        "maxWidth": 0.84,
+        "scale": 1,
+        "anchor": "center",
+        "alignment": "left",
+        "speed": 1,
+        "staticLayout": false,
+        "title": "定位资料中的关键条款",
+        "caption": "示例文档 · 服务交接",
+        "pageAspect": 1.65,
+        "region": {
+          "x": 0.07,
+          "y": 0.36,
+          "width": 0.86,
+          "height": 0.24
+        }
+      },
+      "studioComposition": "ML-DocumentHighlight",
+      "preview": {
+        "video": "preview/renders/DocumentHighlight.mp4",
+        "thumbnail": "preview/renders/DocumentHighlight.png"
+      },
+      "review": {
+        "status": "pending"
+      }
+    }
+  ]
+}

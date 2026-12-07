@@ -1,0 +1,166 @@
+{
+  "version": 1,
+  "historyId": "337fd44f-cad3-478f-b4eb-109466fb1f84",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "LICENSE-HyperFrames.txt": {
+      "hash": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\42\\4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8"
+    },
+    "SKILL.md": {
+      "hash": "dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\dd\\dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b"
+    },
+    "_runtime/clipper-lib@6.4.2/clipper.js": {
+      "hash": "a650c6946682edc1a64016f6553eeb5c32ce45eb7ca0ad5d8221961af011d97c",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\a6\\a650c6946682edc1a64016f6553eeb5c32ce45eb7ca0ad5d8221961af011d97c"
+    },
+    "_runtime/three@0.181.2/examples/jsm/libs/opentype.module.js": {
+      "hash": "6897287898532ec3b9e33e1db73bdd9fd3c6131101ea0c0f62da000a0584b2fb",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\68\\6897287898532ec3b9e33e1db73bdd9fd3c6131101ea0c0f62da000a0584b2fb"
+    },
+    "_runtime/three@0.181.2/examples/jsm/lines/LineMaterial.js": {
+      "hash": "8450d827153d2509e43513cd123df786d7c8c7cdbfd4c7eea4c9e1621f2a7fb5",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\84\\8450d827153d2509e43513cd123df786d7c8c7cdbfd4c7eea4c9e1621f2a7fb5"
+    },
+    "_runtime/three@0.181.2/examples/jsm/lines/LineSegments2.js": {
+      "hash": "5d707b4e6056945b3b34cd8291b6afe16c913f6b1e8eac7b6d6892f41c45c26d",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\5d\\5d707b4e6056945b3b34cd8291b6afe16c913f6b1e8eac7b6d6892f41c45c26d"
+    },
+    "_runtime/three@0.181.2/examples/jsm/lines/LineSegmentsGeometry.js": {
+      "hash": "471f0a954a0c9c59d3d151392f424142a9164a722802f63b371971378a84a1b1",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\47\\471f0a954a0c9c59d3d151392f424142a9164a722802f63b371971378a84a1b1"
+    },
+    "_runtime/three@0.181.2/examples/jsm/loaders/FontLoader.js": {
+      "hash": "a8d78ab85e596ef6c274023ee165520000f010011553dbfafe5c966387aca3d8",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\a8\\a8d78ab85e596ef6c274023ee165520000f010011553dbfafe5c966387aca3d8"
+    },
+    "_runtime/three@0.181.2/examples/jsm/loaders/TTFLoader.js": {
+      "hash": "1dcf427b59394d48c20f85d88e744b0f7d2c81f37614e8a81ae82cbfca91849a",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\1d\\1dcf427b59394d48c20f85d88e744b0f7d2c81f37614e8a81ae82cbfca91849a"
+    },
+    "_runtime/three@0.181.2/examples/jsm/postprocessing/EffectComposer.js": {
+      "hash": "4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\4b\\4b8c855f28eed2570bed898adc0ab89c585a8a281ecb6d905c09d00697f9f50a"
+    },
+    "_runtime/three@0.181.2/examples/jsm/postprocessing/MaskPass.js": {
+      "hash": "7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\7c\\7cd08eee9d5d6f5578beaddbdcbe9c384f6873810af27f22ab7db3ceeb127aa3"
+    },
+    "_runtime/three@0.181.2/examples/jsm/postprocessing/OutputPass.js": {
+      "hash": "f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\f5\\f5b81c96e76b6b28b4b3ba8c41c4aeb982b1e03f3d82883242d951b2ab082fa2"
+    },
+    "_runtime/three@0.181.2/examples/jsm/postprocessing/Pass.js": {
+      "hash": "444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\44\\444b409c235ead986893c472e720da1b779a56985c7d10b279c7944b52bd61c5"
+    },
+    "_runtime/three@0.181.2/examples/jsm/postprocessing/RenderPass.js": {
+      "hash": "fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\fd\\fd91229aacc5830e3984b0f2bdefcf566163ea028f4c1f1ab233fa6665a133ac"
+    },
+    "_runtime/three@0.181.2/examples/jsm/postprocessing/ShaderPass.js": {
+      "hash": "e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\e2\\e2500a5913b26bbf5148ceaae644c6edcff06a18b01494ee37bf856353d2ab9d"
+    },
+    "_runtime/three@0.181.2/examples/jsm/shaders/CopyShader.js": {
+      "hash": "a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\a3\\a33057d5ac91c43304c186ac0e8816e62bb2ed471d3a00ff3018dfd5c0389718"
+    },
+    "_runtime/three@0.181.2/examples/jsm/shaders/OutputShader.js": {
+      "hash": "353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\35\\353479f77a8d7e2629d49ccac9fc2f5dbfdda5442e0adf867b00377a2fcb0cb2"
+    },
+    "assets/fonts/Geist-Bold.ttf": {
+      "hash": "f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\f0\\f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03"
+    },
+    "assets/fonts/Geist-OFL.txt": {
+      "hash": "930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\93\\930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137"
+    },
+    "assets/fonts/Geist-Regular.ttf": {
+      "hash": "09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\09\\09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901"
+    },
+    "assets/fonts/Geist-SemiBold.ttf": {
+      "hash": "4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\4c\\4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906"
+    },
+    "compositions/wireframe-portal-title/SKILL.md": {
+      "hash": "dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\dd\\dd25373ef29288d6484770a0e040095645c3b197428db772e1ce6fa0f3180b8b"
+    },
+    "compositions/wireframe-portal-title/assets/fonts/Geist-Bold.ttf": {
+      "hash": "f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\f0\\f032f37d12e82a37977fd1159c01e1a14415672244d2e6865d57e28c74886d03"
+    },
+    "compositions/wireframe-portal-title/assets/fonts/Geist-OFL.txt": {
+      "hash": "930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\93\\930853ee1daa68554d9e35c8a9175affb74f699fad9a5da6ee5ebe76379d9137"
+    },
+    "compositions/wireframe-portal-title/assets/fonts/Geist-Regular.ttf": {
+      "hash": "09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\09\\09af32bab931f1ccc6e4776c5c39c8ea6c0d59b096f6f6c2959b1fdf18df0901"
+    },
+    "compositions/wireframe-portal-title/assets/fonts/Geist-SemiBold.ttf": {
+      "hash": "4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\4c\\4c11a19d17e7a608f797e6a7e1f266778cc75510861f61063acaa2c0dec7c906"
+    },
+    "compositions/wireframe-portal-title/wireframe-portal-title.html": {
+      "hash": "a04675631fa044b80ff0a7ebe95493a205fe86bd91d6b23130f02162d8431b3c",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\a0\\a04675631fa044b80ff0a7ebe95493a205fe86bd91d6b23130f02162d8431b3c"
+    },
+    "dependency-manifests.json": {
+      "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\37\\37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "hyperframes.json": {
+      "hash": "c777f6a4dcb93591efbae5c2ddb89ae8bd746fa0f5dd0798f8acdd7c63c407b6",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\c7\\c777f6a4dcb93591efbae5c2ddb89ae8bd746fa0f5dd0798f8acdd7c63c407b6"
+    },
+    "hyperframes.lock.json": {
+      "hash": "c53f6b532d32c206a4c495fd90220806e889bf60c788c5f65dac41f9ceec7e32",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\c5\\c53f6b532d32c206a4c495fd90220806e889bf60c788c5f65dac41f9ceec7e32"
+    },
+    "index.html": {
+      "hash": "92cbe11846e26f28e4126933266d8e426b2f7363b9435479b3c2f9bc03cf6a7f",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\92\\92cbe11846e26f28e4126933266d8e426b2f7363b9435479b3c2f9bc03cf6a7f"
+    },
+    "install-receipt.json": {
+      "hash": "7f27115d03ce887399614141743ac12ee9abcf077401c620fe7632a6920643c9",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\7f\\7f27115d03ce887399614141743ac12ee9abcf077401c620fe7632a6920643c9"
+    },
+    "preview-host.json": {
+      "hash": "aa2215ea4b37c07aa40d4854d8f756e3e1496875c3495a6cdd710195b4ef3d5c",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\aa\\aa2215ea4b37c07aa40d4854d8f756e3e1496875c3495a6cdd710195b4ef3d5c"
+    },
+    "registry-item.json": {
+      "hash": "f6a71eb1e8255b452730b4986ecf6a825fd4556004c8c080b38bad6746606f55",
+      "content": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.cache\\history\\337fd44f-cad3-478f-b4eb-109466fb1f84\\blobs\\f6\\f6a71eb1e8255b452730b4986ecf6a825fd4556004c8c080b38bad6746606f55"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "a5ea5a4b-cd97-4c15-9d9b-534960b51151",
+      "completedAt": 1796010542939,
+      "output": "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\components\\wireframe-portal-title\\273ef5a525178f5314645075827570258d5865a2\\previews\\eefeeacf-7c16-4347-9dec-b4b18c3e95c6\\preview.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

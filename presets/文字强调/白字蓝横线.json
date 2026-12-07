@@ -1,0 +1,12 @@
+{
+  "type": "emphasis_text",
+  "treatment": "underline",
+  "font": "../麦哥套装/Aa研宋.ttf",
+  "color": "#ffffff",
+  "accent": "#006edd",
+  "size": 0.86,
+  "x": 0.07,
+  "y": 0.62,
+  "entrance": "settle",
+  "fade": false
+}

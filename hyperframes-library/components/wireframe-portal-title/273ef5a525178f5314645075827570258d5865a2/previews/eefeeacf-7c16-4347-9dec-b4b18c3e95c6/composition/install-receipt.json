@@ -1,0 +1,22 @@
+{
+  "ok": true,
+  "name": "wireframe-portal-title",
+  "type": "hyperframes:block",
+  "typeDir": "blocks",
+  "written": [
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\wireframe-portal-title-8fQiAL\\compositions\\wireframe-portal-title\\wireframe-portal-title.html",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\wireframe-portal-title-8fQiAL\\compositions\\wireframe-portal-title\\assets\\fonts\\Geist-Bold.ttf",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\wireframe-portal-title-8fQiAL\\compositions\\wireframe-portal-title\\assets\\fonts\\Geist-Regular.ttf",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\wireframe-portal-title-8fQiAL\\compositions\\wireframe-portal-title\\assets\\fonts\\Geist-SemiBold.ttf",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\wireframe-portal-title-8fQiAL\\compositions\\wireframe-portal-title\\assets\\fonts\\Geist-OFL.txt",
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\wireframe-portal-title-8fQiAL\\compositions\\wireframe-portal-title\\SKILL.md"
+  ],
+  "preserved": [],
+  "installed": [
+    "wireframe-portal-title"
+  ],
+  "snippet": "<div data-composition-id=\"wireframe-portal-title\" data-composition-src=\"compositions/wireframe-portal-title/wireframe-portal-title.html\" data-duration=\"8\" data-width=\"1920\" data-height=\"1080\"></div>",
+  "clipboardCopied": false,
+  "variablesApplied": [],
+  "warnings": []
+}

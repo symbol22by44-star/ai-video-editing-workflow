@@ -1,0 +1,13 @@
+{
+  "type": "emphasis_text",
+  "treatment": "badge",
+  "font": "../麦哥套装/Aa研宋.ttf",
+  "font_scale": 0.076,
+  "color": "#ffffff",
+  "accent": "#0060e8",
+  "size": 0.75,
+  "centered": true,
+  "bottom": 0.875,
+  "entrance": "soft_lift",
+  "fade": false
+}

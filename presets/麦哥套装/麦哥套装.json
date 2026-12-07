@@ -1,0 +1,28 @@
+{
+  "content_type": "opinion",
+  "chapter_style": "bottom_progress",
+  "accent": "#0060E8",
+  "reframe_y": 0.18,
+  "logo": "品牌标识.png",
+  "logo_entrance": "mg_slide",
+  "logo_layout": {
+    "x": 0.6694,
+    "y": 0.0233,
+    "size": 0.2922
+  },
+  "disclaimer": "免责声明.png",
+  "font": "Aa研宋.ttf",
+  "chapters": [
+    {
+      "title": "谁是开发商？"
+    },
+    {
+      "title": "查团队与项目",
+      "match": "我说他是开发商吗"
+    },
+    {
+      "title": "开发商还是中介",
+      "match": "但是说自己是开发商"
+    }
+  ]
+}

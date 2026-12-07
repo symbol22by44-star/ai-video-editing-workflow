@@ -1,0 +1,18 @@
+{
+  "name": "apivita-outro-motion",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "audio": "node make-audio.mjs",
+    "studio": "remotion studio index.tsx --public-dir=public",
+    "render": "remotion render index.tsx ApivitaOutro APIVITA-outro.mp4 --public-dir=public --codec=h264 --is-production=false"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.544",
+    "@remotion/media": "4.0.544",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.544",
+    "zod": "4.6.7"
+  }
+}

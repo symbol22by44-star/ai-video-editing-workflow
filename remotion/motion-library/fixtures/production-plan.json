@@ -1,0 +1,16 @@
+{
+  "plan": {
+    "skill_version": "0.1",
+    "timeline": {"fps":30,"width":1080,"height":1440,"version":"example","durationInFrames":120},
+    "scenes": [{
+      "id":"MOTION_001","decision":"USE_MOTION","component_type":"BarComparison","component_id":"BarComparison",
+      "srt_ids":[12,13],"start_frame":0,"end_frame":120,
+      "layout":{"anchor":"center","x_norm":0.5,"y_norm":0.52,"max_width_norm":0.84},
+      "params":{
+        "title":"同期签约量对比","caption":"示例数据 · 同期、同口径","unit":"件","theme":"maige",
+        "items":[{"label":"渠道 A","value":35,"emphasis":true},{"label":"渠道 B","value":22}]
+      },
+      "motion":{"speed":1.1,"exit":{"type":"FADE_OUT","start_frame_local":110,"duration_frames":10}}
+    }]
+  }
+}

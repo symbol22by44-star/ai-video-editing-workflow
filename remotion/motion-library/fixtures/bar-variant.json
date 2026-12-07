@@ -1,0 +1,1 @@
+{"title":"交付周期对比","caption":"参数演示 · 自定义共同刻度","items":[{"label":"方案 A","value":0,"emphasis":false},{"label":"方案 B","value":12.5,"emphasis":true},{"label":"方案 C","value":20,"emphasis":false}],"unit":"天","maxValue":25,"decimals":1,"theme":"ivory","x":0.56,"y":0.64,"scale":0.84,"maxWidth":0.76,"alignment":"right","speed":1.6}

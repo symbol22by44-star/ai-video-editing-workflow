@@ -1,0 +1,16 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/hyperframes.json",
+  "registry": "https://raw.githubusercontent.com/heygen-com/hyperframes/273ef5a525178f5314645075827570258d5865a2/registry",
+  "paths": {
+    "blocks": "compositions",
+    "components": "compositions/components",
+    "assets": "assets"
+  },
+  "registryItems": [
+    {
+      "name": "nyc-paris-flight",
+      "type": "hyperframes:block",
+      "target": "compositions/nyc-paris-flight.html"
+    }
+  ]
+}

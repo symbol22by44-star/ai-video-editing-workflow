@@ -1,0 +1,9 @@
+{
+  "type": "glow_text",
+  "font": "../麦哥套装/Aa研宋.ttf",
+  "color": "#87A8EA",
+  "glow": "#2E51CF",
+  "x": 0.08,
+  "y": 0.64,
+  "size": 0.84
+}
