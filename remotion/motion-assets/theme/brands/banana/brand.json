@@ -1,0 +1,66 @@
+{
+  "version": "1.0.0",
+  "review": "pending",
+  "profile": {
+    "id": "banana",
+    "name": "BANANA · 个人账号",
+    "style": "banana-editorial",
+    "locks": [
+      "color",
+      "font",
+      "brand.mark"
+    ],
+    "projectPaths": [
+      "frame",
+      "motion.speed",
+      "motion.easing",
+      "motion.enter",
+      "motion.hold",
+      "motion.exit",
+      "mood"
+    ],
+    "tokens": {
+      "color": {
+        "background": "#F8F7F2",
+        "surface": "#FFF0B8",
+        "text": "#242424",
+        "muted": "#85847D",
+        "accent": "#F5C842",
+        "onAccent": "#242424",
+        "line": "#E7E5DD"
+      },
+      "font": {
+        "heading": "Source Han Sans SC, Noto Sans CJK SC, Microsoft YaHei",
+        "body": "Source Han Sans SC, Noto Sans CJK SC, Microsoft YaHei",
+        "mono": "Inter, Bahnschrift"
+      },
+      "brand": {
+        "mark": "BANANA"
+      }
+    }
+  },
+  "palette": {
+    "solidMaterial": "#D9A21B"
+  },
+  "artDirection": {
+    "paperRatio": [
+      60,
+      30,
+      10
+    ],
+    "surfaces": [
+      "warm-paper",
+      "yellow-poster",
+      "matte-lab"
+    ],
+    "geometry": [
+      "circle",
+      "arc",
+      "line",
+      "square",
+      "triangle"
+    ],
+    "graphicStroke": 3
+  },
+  "purpose": "个人账号的编辑式视觉系统"
+}

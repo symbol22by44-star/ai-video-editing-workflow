@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>动效档案台</title>
+  <link rel="stylesheet" href="/style.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="top"><a href="/" class="wordmark">MOTION <span>ARCHIVE</span></a><a href="/curves.html" target="_blank" rel="noopener">关键帧曲线 ↗</a><span id="batch" class="batch"></span></header>
+  <section id="theme-controls" class="theme-controls" aria-label="全局主题"></section>
+  <main>
+    <aside aria-label="动效分类">
+      <h1>动效档案台</h1>
+      <nav id="categories"></nav>
+      <details class="sources"><summary>来源与授权</summary><div id="sources"></div></details>
+    </aside>
+    <section class="browser" aria-label="资产列表">
+      <div class="bar">
+        <label class="search"><span>搜索</span><input id="query" type="search" placeholder="编号、动效名或关键词"></label>
+        <label class="select"><span>状态</span><select id="state"><option value="">全部</option><option value="pending">实验待审</option><option value="approved">正式</option><option value="reference">外部参考</option><option value="rejected">退回</option></select></label>
+      </div>
+      <p id="count" class="count" aria-live="polite"></p>
+      <div id="grid" class="grid"></div>
+    </section>
+    <section id="detail" class="inspector" aria-label="动效详情" hidden></section>
+  </main>
+  <template id="tile">
+    <button class="tile" type="button">
+      <span class="poster"></span><span class="tile-text"><span class="tile-id"></span><strong></strong><span class="status"></span></span>
+    </button>
+  </template>
+</body>
+</html>

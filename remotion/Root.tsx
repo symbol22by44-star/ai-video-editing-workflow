@@ -6,6 +6,9 @@ import {MaigeLogoReveal, MaigeLogoRevealDemo} from "./MaigeLogoReveal";
 import {MaigeAgencyPromotion, MaigeAgencyResponsibility} from "./MaigeAgencyMotion";
 import {AgencyPromotionRefined, AgencyResponsibilityRefined} from "./MaigeAgencyEditorial";
 import {MaigeMotionPilot} from "./motion/MaigeMotionPilot";
+import {MaigeYieldGap} from "./MaigeYieldGap";
+import {MaigeYieldDemo} from "./MaigeYieldDemo";
+import {ChenGuorenPack} from "./ChenGuorenPack";
 
 export const Root = () => (
   <>
@@ -98,6 +101,48 @@ export const Root = () => (
         accent: "#0066DF",
         avatar: "maige-reveal-portrait-1.jpg",
       }}
+    />
+    <Composition
+      id="MaigeYieldGap"
+      component={MaigeYieldGap}
+      width={1080}
+      height={1440}
+      fps={30}
+      durationInFrames={240}
+      schema={z.object({
+        kicker: z.string(),
+        title: z.string(),
+        promisedLabel: z.string(),
+        actualLabel: z.string(),
+        closing: z.string(),
+        accent: z.string(),
+        transparent: z.boolean(),
+      })}
+      defaultProps={{
+        kicker: "希腊 · 酒店份额 · 年化收益",
+        title: "承诺与实际的差距",
+        promisedLabel: "卖方承诺",
+        actualLabel: "希腊实际",
+        closing: "3.5% 从哪来？",
+        accent: "#0060E8",
+        transparent: false,
+      }}
+    />
+    <Composition
+      id="MaigeYieldDemo"
+      component={MaigeYieldDemo}
+      width={1080}
+      height={1440}
+      fps={30}
+      durationInFrames={795}
+    />
+    <Composition
+      id="ChenGuorenPack"
+      component={ChenGuorenPack}
+      width={1080}
+      height={1920}
+      fps={30}
+      durationInFrames={1110}
     />
     <Composition
       id="MaigeLogoRevealDemo"

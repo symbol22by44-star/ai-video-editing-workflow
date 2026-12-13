@@ -1,0 +1,22 @@
+{
+  "id": "REF-10-003",
+  "name": "Freeze Frame Brackets",
+  "category": "10",
+  "sourceId": "opus",
+  "url": "https://govindusasanka.github.io/opus-motion-library/motion/freeze-frame-brackets/",
+  "author": "Govindu Sasanka",
+  "license": "MIT 代码；示例外部素材逐项核对",
+  "file": "01-external/10-focus/30-freeze-frame-brackets/source/freeze-frame-brackets.tsx",
+  "thumbnail": "01-external/10-focus/30-freeze-frame-brackets/preview.jpg",
+  "sourceFiles": [
+    "01-external/10-focus/30-freeze-frame-brackets/source/freeze-frame-brackets.tsx"
+  ],
+  "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+  "verification": {
+    "http": 200,
+    "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/freeze-frame-brackets/",
+    "title": "Freeze-frame brackets — free visual effect for Remotion &amp; React | Opus Motion",
+    "note": ""
+  },
+  "offlinePreview": "still"
+}

@@ -1,0 +1,60 @@
+{
+  "color": {
+    "background": "#172127",
+    "surface": "#25353D",
+    "text": "#F3F6F7",
+    "muted": "#B8C8CA",
+    "accent": "#63CDBC",
+    "onAccent": "#122C26",
+    "line": "#4B6066"
+  },
+  "font": {
+    "heading": "Microsoft YaHei",
+    "body": "Microsoft YaHei",
+    "mono": "Consolas"
+  },
+  "layout": {
+    "titleScale": 1,
+    "density": 1,
+    "letterSpacing": 0
+  },
+  "shape": {
+    "radius": 12,
+    "border": 1
+  },
+  "material": {
+    "finish": "matte",
+    "grain": 0.025
+  },
+  "light": {
+    "glow": 0.14,
+    "shadow": 0.25
+  },
+  "camera": {
+    "perspective": 1100,
+    "tilt": 29,
+    "yaw": -18,
+    "depth": 108
+  },
+  "motion": {
+    "speed": 1,
+    "easing": "editorial",
+    "enter": 0.95,
+    "hold": 2.6,
+    "exit": 0.42
+  },
+  "mood": {
+    "tone": "steady",
+    "intensity": 0.5
+  },
+  "brand": {
+    "mark": "",
+    "logo": ""
+  },
+  "frame": {
+    "ratio": "16:9",
+    "safeX": 0.065,
+    "safeTop": 0.075,
+    "safeBottom": 0.08
+  }
+}

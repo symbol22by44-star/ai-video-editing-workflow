@@ -1,0 +1,2 @@
+﻿# HyperFrames 归档快照按 SHA-256 校验原始字节，不能被 git 转换行尾。
+hyperframes-library/components/** -text

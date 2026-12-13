@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "status": "pending",
+  "scopes": {
+    "cover": {"layout":"poster-or-paper", "maxLines":2, "focus":"one-statement"},
+    "identity": {"placement":"masthead-or-small-corner", "token":"brand.mark"},
+    "captions": {"maxLines":2, "maxHanPerLine":16, "ink":"color.text", "background":"color.background", "shareSafeAreaWithMotion":true},
+    "broll": {"preview":"MG-03-001", "sourceLabelRequired":true, "respectSourceColor":true},
+    "source": {"placement":"below-media-or-same-column", "verifiedTitleRequired":true},
+    "progress": {"geometry":"thin-rule-and-active-segment", "bindToConfirmedChapterTime":true},
+    "data": {"preview":"MG-01-002", "baseline":"zero-for-length-encoding", "requireUnitAndSource":true},
+    "diagram": {"preview":"MG-07-001", "order":"inputs-relationships-conclusion"},
+    "depth": {"preview":"MG-06-002", "shadow":"one-direction"},
+    "evidence": {"layout":"original-text-plus-selected-clause", "retainAttribution":true},
+    "focus": {"preview":"MG-10-002", "simultaneousMainTargets":1},
+    "transition": {"mode":"match-line-or-aperture", "priority":"preserve-continuity"},
+    "outro": {"layout":"quiet-wordmark-and-one-action", "minReadingSeconds":1.5}
+  },
+  "keywordEmphasis": [
+    {"role":"观点", "treatment":"极简字报，两条基线"},
+    {"role":"关键概念", "treatment":"暖白底石墨加粗"},
+    {"role":"定义", "treatment":"术语加粗，解释共享左边线"},
+    {"role":"数字", "treatment":"等宽数字与单位同列"},
+    {"role":"比较", "treatment":"共同零点或并排对照"},
+    {"role":"条件", "treatment":"标出完整条件与限定语"},
+    {"role":"因果", "treatment":"符号身份稳定，箭头按叙述顺序出现"},
+    {"role":"步骤", "treatment":"方块节点沿同一网格对齐"},
+    {"role":"转折", "treatment":"几何遮罩沿边界揭示新语句"},
+    {"role":"结论", "treatment":"短句落在单一黄色块"},
+    {"role":"证据引用", "treatment":"原文局部标注，来源贴近资料"},
+    {"role":"提醒与风险", "treatment":"保留警示文字，按语义加辅助色"}
+  ]
+}

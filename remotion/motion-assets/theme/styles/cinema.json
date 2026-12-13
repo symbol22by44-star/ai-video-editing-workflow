@@ -1,0 +1,45 @@
+{
+  "id": "cinema",
+  "name": "电影叙事",
+  "tokens": {
+    "color": {
+      "background": "#201E23",
+      "surface": "#371F2D",
+      "text": "#F8F0E7",
+      "muted": "#D5BECA",
+      "accent": "#E59399",
+      "onAccent": "#361A22",
+      "line": "#774A58"
+    },
+    "font": {
+      "heading": "SimSun"
+    },
+    "layout": {
+      "titleScale": 1.06,
+      "letterSpacing": 0.025
+    },
+    "shape": {
+      "radius": 7
+    },
+    "material": {
+      "finish": "paper",
+      "grain": 0.07
+    },
+    "light": {
+      "glow": 0.3,
+      "shadow": 0.53
+    },
+    "camera": {
+      "tilt": 31,
+      "yaw": -12,
+      "depth": 112
+    },
+    "motion": {
+      "speed": 0.78,
+      "easing": "editorial",
+      "enter": 1.32,
+      "hold": 3.1,
+      "exit": 0.65
+    }
+  }
+}

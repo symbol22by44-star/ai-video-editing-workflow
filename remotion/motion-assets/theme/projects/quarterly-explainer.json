@@ -1,0 +1,16 @@
+{
+  "id": "quarterly-explainer",
+  "name": "季度复盘（示例项目）",
+  "client": "maige",
+  "style": "finance",
+  "tokens": {
+    "motion": {
+      "speed": 0.87,
+      "hold": 3.1
+    },
+    "mood": {
+      "tone": "reflective",
+      "intensity": 0.36
+    }
+  }
+}

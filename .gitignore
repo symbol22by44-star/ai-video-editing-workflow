@@ -1,6 +1,7 @@
 .deps/
 .tools/
 .cache/
+.remotion/
 .venv/
 __pycache__/
 node_modules/

@@ -1,0 +1,29 @@
+{
+  "id": "studio-demo",
+  "name": "澄光设计（示例客户）",
+  "style": "minimal",
+  "locks": [
+    "brand.mark"
+  ],
+  "projectPaths": [
+    "color",
+    "font",
+    "layout",
+    "shape",
+    "material",
+    "light",
+    "camera",
+    "motion",
+    "mood",
+    "frame"
+  ],
+  "tokens": {
+    "color": {
+      "accent": "#525AE4",
+      "onAccent": "#FFFFFF"
+    },
+    "brand": {
+      "mark": "澄光设计"
+    }
+  }
+}

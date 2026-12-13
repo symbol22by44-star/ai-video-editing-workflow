@@ -1,0 +1,22 @@
+{
+  "id": "REF-04-001",
+  "name": "Doc Highlight Evidence",
+  "category": "04",
+  "sourceId": "opus",
+  "url": "https://govindusasanka.github.io/opus-motion-library/motion/doc-highlight-evidence/",
+  "author": "Govindu Sasanka",
+  "license": "MIT 代码；示例外部素材逐项核对",
+  "file": "01-external/04-document/10-doc-highlight-evidence/source/doc-highlight-evidence.tsx",
+  "thumbnail": "01-external/04-document/10-doc-highlight-evidence/preview.jpg",
+  "sourceFiles": [
+    "01-external/04-document/10-doc-highlight-evidence/source/doc-highlight-evidence.tsx"
+  ],
+  "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+  "verification": {
+    "http": 200,
+    "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/doc-highlight-evidence/",
+    "title": "Document highlight evidence — free document animation for Remotion &amp; React | Opus Motion",
+    "note": ""
+  },
+  "offlinePreview": "still"
+}

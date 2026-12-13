@@ -1,0 +1,13 @@
+{
+  "id":"MG-10-001","name":"证据聚光","category":"10","subcategory":"遮罩聚焦与引线注释",
+  "description":"先扫到资料中一条条件，再沿引线显示解释。",
+  "suitable":["政策条件","房产合同摘要","数据口径解释"],"unsuitable":["多条同时比较","需保留原文件逐字版式的证据"],
+  "keywords":["局部重点","遮罩","引线","聚光","条款"],"defaultSeconds":5.2,
+  "ratios":["3:4","9:16","16:9"],"inputs":["三组字段和值","目标行","解释标题与正文"],
+  "contentParameters":["title","documentTitle","rows","targetRow","callout","detail","theme","ratio","seconds"],
+  "lockedParameters":["角色配色对应关系","遮罩几何","阅读顺序","引线节奏","入退场缓动","字体层级与安全区"],
+  "attention":"中","engine":"remotion","render":"30 fps / H.264 MP4","dependencies":["Remotion 4.0.544","React 19","Zod 4","系统中文无衬线"],
+  "source":"RemotionUI / Callout Spotlight，动作方法参考。本组件为本项目独立实现。",
+  "license":"参考代码 MIT；项目内样板使用独立示例文字与绘图",
+  "status":"pending","version":"1.0.0"
+}

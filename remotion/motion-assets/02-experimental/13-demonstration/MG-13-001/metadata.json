@@ -1,0 +1,18 @@
+{
+  "id": "MG-13-001",
+  "name": "AI 粗剪时间轴演示",
+  "category": "13",
+  "description": "从字幕定位重复表达，同步剪掉口播与字幕区间，让后续片段接回并保留合理气口。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "stageMode": "full-frame",
+  "defaultContext": {"client": "banana"},
+  "defaultSeconds": 3.667,
+  "ratios": ["9:16"],
+  "keywords": ["演示动画", "AI 粗剪", "字幕", "时间轴", "气口"],
+  "contentParameters": ["title", "ratio", "seconds"],
+  "sharedInputs": ["public/banana/source-han-sans-cn.woff2"],
+  "suitable": ["解释基于字幕的自动粗剪和音画同步"],
+  "source": "本项目自制的操作示意"
+}

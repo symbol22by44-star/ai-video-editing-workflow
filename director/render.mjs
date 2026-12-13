@@ -164,7 +164,7 @@ function buildAmbience(project, output) {
   return file;
 }
 
-function postSound(project, visuals, output) {
+export function postSound(project, visuals, output) {
   const {plan, registry} = project;
   const samples = Math.round(plan.timeline.duration_frames / plan.timeline.fps * rate);
   const tracks = new Map();
@@ -179,8 +179,17 @@ function postSound(project, visuals, output) {
       notes.push({id: event.id, status: 'held', reason: '尚未确认和候选区间一致的实际动作落位。', observed});
       continue;
     }
-    const pathToSound = registry.entries.find(({id}) => id === event.asset_id).path;
-    const excerpt = binaryRun(FFMPEG, ['-v', 'error', '-i', pathToSound, '-t', '0.22', '-ac', '2', '-ar', rate, '-f', 'f32le', '-']);
+    const pathToSound = registry.entries.find(({id}) => id === event.asset_id)?.path;
+    if (!pathToSound) throw new Error(`音效 ${event.id} 未登记音频路径`);
+    const sourceIn = event.params.source_in_ms ?? 0;
+    const duration = event.params.source_duration_ms ?? 220;
+    const peakDb = event.params.peak_dbfs ?? -32;
+    if (!Number.isFinite(sourceIn) || sourceIn < 0 || !Number.isFinite(duration) ||
+        duration < 1 || duration > 60000 || !Number.isFinite(peakDb)) {
+      throw new Error(`音效 ${event.id} 的源入点、时长或峰值无效`);
+    }
+    const excerpt = binaryRun(FFMPEG, ['-v', 'error', '-ss', (sourceIn / 1000).toFixed(6), '-i', pathToSound,
+      '-t', (duration / 1000).toFixed(6), '-ac', '2', '-ar', rate, '-f', 'f32le', '-']);
     const count = Math.floor(excerpt.length / 8);
     let peak = 0;
     let at = 0;
@@ -190,7 +199,7 @@ function postSound(project, visuals, output) {
     }
     const start = Math.round(frame / plan.timeline.fps * rate) - at;
     if (!peak || start < 0 || start + count > samples) throw new Error(`音效 ${event.id} 空白或超出可放区间`);
-    const target = Math.max(-54, Math.min(-16, event.params.peak_dbfs ?? -32));
+    const target = Math.max(-54, Math.min(-16, peakDb));
     const gain = 10 ** (target / 20) / peak;
     const role = event.params.sound_track ?? 'sfx';
     if (!['sfx', 'transition_sfx', 'outro_audio'].includes(role)) throw new Error(`音效事件 ${event.id} 的轨道类型不支持 ${role}`);
@@ -202,6 +211,7 @@ function postSound(project, visuals, output) {
     }
     notes.push({id: event.id, status: 'applied', track: role, at_frame: frame, peak_sample: start + at,
       target_peak_dbfs: target, source_transient_samples: at, scene: related?.id ?? null,
+      source_in_ms: sourceIn, source_requested_duration_ms: duration, source_rendered_duration_ms: count * 1000 / rate,
       sync_delta_ms: Number(((start + at) * 1000 / rate - frame * 1000 / plan.timeline.fps).toFixed(3)), observed});
   }
   const stems = {};

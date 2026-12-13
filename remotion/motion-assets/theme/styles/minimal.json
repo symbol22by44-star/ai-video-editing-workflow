@@ -1,0 +1,48 @@
+{
+  "id": "minimal",
+  "name": "Apple 极简",
+  "tokens": {
+    "color": {
+      "background": "#EDF0F4",
+      "surface": "#FCFCFD",
+      "text": "#171C25",
+      "muted": "#475569",
+      "accent": "#476BDA",
+      "onAccent": "#FFFFFF",
+      "line": "#C8D1E1"
+    },
+    "font": {
+      "heading": "DengXian",
+      "body": "Microsoft YaHei"
+    },
+    "layout": {
+      "titleScale": 1.12,
+      "density": 0.86,
+      "letterSpacing": -0.035
+    },
+    "shape": {
+      "radius": 31,
+      "border": 0
+    },
+    "material": {
+      "finish": "matte",
+      "grain": 0
+    },
+    "light": {
+      "glow": 0,
+      "shadow": 0.13
+    },
+    "camera": {
+      "perspective": 1550,
+      "tilt": 22,
+      "yaw": -10,
+      "depth": 123
+    },
+    "motion": {
+      "speed": 1.06,
+      "easing": "smooth",
+      "enter": 0.8,
+      "hold": 2.7
+    }
+  }
+}

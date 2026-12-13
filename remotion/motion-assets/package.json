@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "type": "module",
+  "imports": {
+    "#banana-scenes": "./theme/brands/banana/remotion/scenes.tsx"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "MG-04-001",
+  "name": "文件条款标注",
+  "category": "04",
+  "description": "保留三行资料文字，突出一条证据并并列显示解释。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "defaultContext": {},
+  "keywords": [
+    "文件条款标注",
+    "Doc Highlight Evidence",
+    "多客户"
+  ],
+  "defaultSeconds": 4.6,
+  "ratios": [
+    "16:9",
+    "3:4",
+    "9:16"
+  ],
+  "contentParameters": [
+    "title",
+    "subtitle",
+    "document",
+    "lines",
+    "focus",
+    "note",
+    "source",
+    "seconds",
+    "ratio"
+  ],
+  "lockedParameters": [
+    "条款顺序",
+    "从原文到解释的揭示次序"
+  ],
+  "suitable": [
+    "保留三行资料文字，突出一条证据并并列显示解释。"
+  ],
+  "source": "Doc Highlight Evidence",
+  "license": "项目独立实现；参考许可见原归档。"
+}

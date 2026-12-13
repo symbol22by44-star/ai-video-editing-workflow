@@ -1,0 +1,51 @@
+{
+  "id": "MG-06-002",
+  "name": "BANANA｜网格立体构成",
+  "category": "06",
+  "description": "哑光形体落入同一世界坐标网格，球体跨过不同高度。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "stageMode": "full-frame",
+  "requiredClient": "banana",
+  "defaultContext": {
+    "client": "banana"
+  },
+  "keywords": [
+    "BANANA",
+    "个人账号",
+    "网格立体构成",
+    "现代编辑设计"
+  ],
+  "defaultSeconds": 5.1,
+  "ratios": [
+    "9:16",
+    "3:4"
+  ],
+  "contentParameters": [
+    "title",
+    "subtitle",
+    "seconds",
+    "ratio"
+  ],
+  "lockedParameters": [
+    "品牌系统与关键词焦点",
+    "网格与阅读层级",
+    "现场构图及关键运动顺序"
+  ],
+  "suitable": [
+    "哑光形体落入同一世界坐标网格，球体跨过不同高度。"
+  ],
+  "sharedInputs": [
+    "motion-assets/theme/brands/banana/remotion",
+    "motion-assets/theme/brands/banana/brand.json",
+    "motion-assets/theme/brands/banana/typography.json",
+    "motion-assets/theme/brands/banana/motion.json",
+    "motion-assets/theme/styles/banana-editorial.json",
+    "public/fonts/inter-400.woff2",
+    "public/fonts/inter-600.woff2",
+    "public/fonts/inter-800.woff2",
+    "public/banana/source-han-sans-cn.woff2"
+  ],
+  "source": "BANANA 设计参考 03、06"
+}

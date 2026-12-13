@@ -1,0 +1,35 @@
+{
+  "id": "finance",
+  "name": "商务财经",
+  "tokens": {
+    "color": {
+      "background": "#20293C",
+      "surface": "#2E3D55",
+      "text": "#F5F8FC",
+      "muted": "#B9C9DD",
+      "accent": "#F2BD79",
+      "onAccent": "#241F1B",
+      "line": "#536B89"
+    },
+    "font": {
+      "heading": "Microsoft YaHei",
+      "body": "Microsoft YaHei"
+    },
+    "layout": {
+      "titleScale": 0.96,
+      "density": 1.16
+    },
+    "shape": {
+      "radius": 8
+    },
+    "material": {
+      "finish": "matte",
+      "grain": 0.018
+    },
+    "motion": {
+      "speed": 1.02,
+      "easing": "smooth",
+      "enter": 0.82
+    }
+  }
+}

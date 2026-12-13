@@ -1,0 +1,20 @@
+[
+  {
+    "client": "maige",
+    "style": "documentary",
+    "name": "麦哥 · 新闻纪录片",
+    "file": "variants/maige-documentary.mp4"
+  },
+  {
+    "client": "studio-demo",
+    "style": "minimal",
+    "name": "澄光设计 · Apple 极简",
+    "file": "variants/studio-demo-minimal.mp4"
+  },
+  {
+    "client": "lab-demo",
+    "style": "future",
+    "name": "远岚科技 · 科技未来",
+    "file": "variants/lab-demo-future.mp4"
+  }
+]

@@ -3,8 +3,9 @@ import json
 import shutil
 import sys
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from zipfile import ZIP_DEFLATED, ZipFile
+from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT), str(ROOT / '.deps'), str(ROOT / 'auto-video-editor')]
@@ -99,7 +100,7 @@ def native_visual_layers(project, draft, events, fps, total_frames):
     tracks, occupied = {}, {}
     for item in sorted(events, key=lambda row: row['start_frame']):
         role = item['track']
-        if role not in ('background', 'outro', 'brand', 'disclaimer', 'frame', 'transitions'):
+        if role not in ('background', 'outro', 'brand', 'disclaimer', 'frame', 'transitions', 'source_label'):
             raise ValueError(f'原生预设轨道不支持 {role}')
         start, end = item['start_frame'], item['end_frame']
         if not 0 <= start < end <= total_frames or start < occupied.get(role, 0):
@@ -110,6 +111,13 @@ def native_visual_layers(project, draft, events, fps, total_frames):
             tracks[role] = new_track(f'{name}｜剪映原预设')
         preset = Path(item['preset'])
         document = visual_preset(preset)
+        if role == 'source_label':
+            placeholder = item['placeholder']
+            if not any(isinstance(node.get('content'), str) and node['content'].startswith('{')
+                       and json.loads(node['content']).get('text') == placeholder
+                       for node in native.visit(document)):
+                raise ValueError(f'素材来源预设 {preset.parent.parent.name} 缺少文字槽 {placeholder}')
+            native.replace_text(document, placeholder, item['title'])
         length = micro(end, fps) - micro(start, fps)
         segment, = document['tracks'][0]['segments']
         if segment['source_timerange']['duration'] + micro(1, fps) < length:
@@ -164,7 +172,7 @@ def write_package(payload, folder):
     captions = [{'start': cue['target_start_ms'] / 1000, 'end': cue['target_end_ms'] / 1000, 'text': cue['text']}
                 for cue in payload['subtitles']]
     export_composed_draft(Path(payload['picture']), stems, captions, project, width=timeline['width'], height=timeline['height'],
-                          fps=fps, total=total, source_volume=0)
+                          fps=fps, total=total, source_volume=0, finalize=False)
     draft = native.read_json(project / 'draft_content.json')
     duration = micro(timeline['duration_frames'], fps)
     if abs(draft['duration'] - duration) > 1000:
@@ -201,29 +209,31 @@ def write_package(payload, folder):
             elif track['name'] in render_indices:
                 segment['render_index'] = render_indices[track['name']]
     native.write_json(project / 'draft_content.json', draft)
-    _finish_draft(project, duration, has_captions=bool(captions))
+    _finish_draft(project, duration, notes="先复核剪映打开后的本地资源和实际导出，再用于交付。")
     shutil.copy2(payload['plan'], project / 'director-plan.json')
     for name in ('time-mapping.json', 'retimed.srt', 'execution-plan.json', 'sfx_selection.json'):
         shutil.copy2(Path(payload['derived']) / name, project / name)
-    (project / '使用说明.txt').write_text('退出剪映。解压整个工程包后双击「双击导入.cmd」。\n'
-                                      '麦哥套装、原生字体强调、视觉素材、口播字幕与声音均为独立编辑轨。\n'
-                                      '先复核剪映打开后的本地资源和实际导出，再用于交付。\n', encoding='utf-8')
     archive = folder / 'V2.0_剪映工程.zip'
     with ZipFile(archive, 'x', ZIP_DEFLATED, compresslevel=3) as package:
         for file in sorted(project.rglob('*')):
             if file.is_file():
-                package.write(file, file.relative_to(folder))
+                if file.suffix.lower() in {'.mp4', '.mov', '.m4a', '.mp3', '.jpg', '.png', '.webp'}:
+                    package.write(file, file.relative_to(folder), compress_type=ZIP_STORED)
+                else:
+                    package.write(file, file.relative_to(folder))
     # Check relocation against a separate local scratch index. The active Jianying project is untouched.
-    scratch = folder / 'relocation-check'
-    with ZipFile(archive) as package:
-        if package.testzip() is not None:
-            raise ValueError('草稿压缩包的 CRC 校验失败')
-        package.extractall(scratch / 'unpacked')
-    with patch.object(draft_install, 'ensure_editor_closed'):
-        installed = draft_install.install(scratch / 'unpacked' / project.name, scratch / 'installed')
-    relocated = native.read_json(installed / 'draft_content.json')
-    if relocated['duration'] != duration or len(relocated['tracks']) != len(draft['tracks']):
-        raise ValueError('草稿搬移验证未通过')
+    with TemporaryDirectory(dir=folder.resolve(), prefix='relocation-check-') as check:
+        scratch = Path(check).resolve()
+        if scratch.parent != folder.resolve():
+            raise ValueError('校验目录超出交付目录')
+        with ZipFile(archive) as package:
+            # extractall reads every member to EOF and validates its CRC in this same pass.
+            package.extractall(scratch / 'unpacked')
+        with patch.object(draft_install, 'ensure_editor_closed'):
+            installed = draft_install.install(scratch / 'unpacked' / project.name, scratch / 'installed')
+        relocated = native.read_json(installed / 'draft_content.json')
+        if relocated['duration'] != duration or len(relocated['tracks']) != len(draft['tracks']):
+            raise ValueError('草稿搬移验证未通过')
     native.write_json(folder / 'jianying-qc.json', {'draft': str(project), 'archive': str(archive),
                       'duration_us': duration, 'tracks': len(draft['tracks']), 'native_highlights': len(covers),
                       'track_names': [track['name'] for track in draft['tracks']],

@@ -1,0 +1,36 @@
+{
+  "id": "documentary",
+  "name": "新闻纪录片",
+  "tokens": {
+    "color": {
+      "background": "#212A28",
+      "surface": "#34413B",
+      "text": "#F4F2E9",
+      "muted": "#BFCBC2",
+      "accent": "#DBBA72",
+      "onAccent": "#2A2214",
+      "line": "#65776C"
+    },
+    "font": {
+      "heading": "Microsoft YaHei",
+      "body": "Microsoft YaHei"
+    },
+    "layout": {
+      "titleScale": 0.98,
+      "density": 1.07
+    },
+    "shape": {
+      "radius": 5
+    },
+    "material": {
+      "finish": "paper",
+      "grain": 0.045
+    },
+    "motion": {
+      "speed": 0.91,
+      "easing": "editorial",
+      "enter": 1.12,
+      "hold": 2.7
+    }
+  }
+}

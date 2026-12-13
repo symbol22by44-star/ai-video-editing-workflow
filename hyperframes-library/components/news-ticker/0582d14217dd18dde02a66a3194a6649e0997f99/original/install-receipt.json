@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "name": "news-ticker",
+  "type": "hyperframes:block",
+  "typeDir": "blocks",
+  "written": [
+    "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.work\\news-ticker-2zILoJ\\compositions\\news-ticker.html"
+  ],
+  "preserved": [],
+  "installed": [
+    "news-ticker"
+  ],
+  "snippet": "<div data-composition-id=\"news-ticker\" data-composition-src=\"compositions/news-ticker.html\" data-duration=\"7\" data-width=\"1920\" data-height=\"1080\"></div>",
+  "clipboardCopied": false,
+  "variablesApplied": [],
+  "warnings": []
+}

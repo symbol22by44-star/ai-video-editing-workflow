@@ -7,6 +7,7 @@ import re
 import shutil
 import subprocess
 from dataclasses import dataclass, asdict
+from functools import lru_cache
 from pathlib import Path
 from typing import Iterable
 
@@ -36,6 +37,10 @@ class ClipSegment:
     @property
     def duration(self) -> float:
         return self.output_duration if self.output_duration is not None else self.source_duration / self.speed
+
+    @property
+    def duration_us(self) -> int:
+        return round(self.duration * 1_000_000)
 
     @property
     def source_duration(self) -> float:
@@ -106,13 +111,26 @@ def discover_videos(input_dir: Path) -> list[Path]:
     )
 
 
-def probe(path: Path) -> dict:
+@lru_cache(maxsize=256)
+def _probe_json(path: Path, stamp: tuple[int, ...]) -> str:
+    """Cache only immutable output. Rewritten media has a different stat signature."""
     result = run_command([
-        "ffprobe", "-v", "error", "-show_entries", "format=duration:stream=index,codec_type,codec_name,width,height",
+        "ffprobe", "-v", "error", "-show_entries",
+        "format=duration,size:stream=index,codec_type,codec_name,width,height,r_frame_rate,channels,sample_rate",
         "-of", "json", str(path)
     ])
+    return result.stdout
+
+
+def probe(path: Path) -> dict:
+    path = Path(path).resolve()
     try:
-        return json.loads(result.stdout)
+        stat = path.stat()
+    except OSError as exc:
+        raise PipelineError(f"无法读取素材：{path}") from exc
+    stamp = (stat.st_dev, stat.st_ino, stat.st_size, stat.st_mtime_ns, stat.st_ctime_ns)
+    try:
+        return json.loads(_probe_json(path, stamp))
     except json.JSONDecodeError as exc:
         raise PipelineError(f"ffprobe 返回了无法解析的数据：{path}") from exc
 
@@ -146,11 +164,10 @@ def detect_keep_segments(path: Path, *, silence_db: float, silence_duration: flo
     total = duration_of(path)
     if not has_audio(path):
         return [ClipSegment(str(path), 0.0, total, "no-audio")]
-    result = subprocess.run([
-        "ffmpeg", "-hide_banner", "-i", str(path), "-af",
+    result = run_command([
+        "ffmpeg", "-hide_banner", "-nostdin", "-i", str(path), "-map", "0:a:0", "-af",
         f"silencedetect=noise={silence_db}dB:d={silence_duration}", "-f", "null", "-"
-    ], text=True, capture_output=True, encoding="utf-8", errors="replace", check=False,
-       creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0)
+    ])
     silences = parse_silences((result.stderr or "") + (result.stdout or ""))
     keep: list[ClipSegment] = []
     cursor = 0.0
@@ -164,13 +181,19 @@ def detect_keep_segments(path: Path, *, silence_db: float, silence_duration: flo
     return keep or [ClipSegment(str(path), 0.0, total, "fallback")]
 
 
-def load_plan(path: Path, input_dir: Path) -> list[ClipSegment]:
+def read_plan(path: Path) -> dict:
     try:
-        data = json.loads(path.read_text(encoding="utf-8"))
+        data = json.loads(path.read_text(encoding="utf-8-sig"))
     except (OSError, json.JSONDecodeError) as exc:
         raise PipelineError(f"无法读取 plan 文件：{path}") from exc
     if not isinstance(data, dict):
         raise PipelineError("plan 顶层必须是 JSON 对象")
+    return data
+
+
+def load_plan(path: Path, input_dir: Path, *, data: dict | None = None) -> list[ClipSegment]:
+    if data is None:
+        data = read_plan(path)
     items = data.get("clips", data.get("segments", []))
     if not isinstance(items, list):
         raise PipelineError("plan 的 clips/segments 必须是列表")
@@ -219,15 +242,17 @@ def escape_subtitle_path(path: Path) -> str:
     return value.replace("\\", "/").replace(":", r"\:").replace("'", r"\'")
 
 
+def ass_time(seconds: float) -> str:
+    seconds, centis = divmod(round(seconds * 100), 100)
+    minutes, seconds = divmod(seconds, 60)
+    hours, minutes = divmod(minutes, 60)
+    return f"{hours}:{minutes:02d}:{seconds:02d}.{centis:02d}"
+
+
 def write_title_track(path: Path, seg: ClipSegment, index: int, total: int,
                       width: int, height: int, heading: str = "") -> None:
     """Create a local ASS title track timed to the rendered segment."""
-    def clock(value: float) -> str:
-        centis = round(value * 100)
-        seconds, cs = divmod(centis, 100)
-        minutes, seconds = divmod(seconds, 60)
-        hours, minutes = divmod(minutes, 60)
-        return f"{hours}:{minutes:02d}:{seconds:02d}.{cs:02d}"
+    end = ass_time(seg.duration)
 
     def safe(value: str) -> str:
         return value.replace("\\", "").replace("{", "").replace("}", "").replace("\n", " ")
@@ -239,8 +264,8 @@ def write_title_track(path: Path, seg: ClipSegment, index: int, total: int,
         f"Style: Title,{subtitle_font()},{round(width*.057)},&H00FFFFFF,&H00FFFFFF,&H002A2318,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,8,30,30,{round(height*.10)},1\n"
         f"Style: Meta,{subtitle_font()},{round(width*.031)},&H0034E9FF,&H0034E9FF,&H002A2318,&H80000000,0,0,0,0,100,100,0,0,1,1,1,8,30,30,{round(height*.052)},1\n"
         "[Events]\nFormat: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n"
-        f"Dialogue: 0,0:00:00.00,{clock(seg.duration)},Title,,0,0,0,,{safe(seg.title)}\n"
-        f"Dialogue: 0,0:00:00.00,{clock(seg.duration)},Meta,,0,0,0,,{safe(heading)}  |  {index:02d}/{total:02d}\n",
+        f"Dialogue: 0,0:00:00.00,{end},Title,,0,0,0,,{safe(seg.title)}\n"
+        f"Dialogue: 0,0:00:00.00,{end},Meta,,0,0,0,,{safe(heading)}  |  {index:02d}/{total:02d}\n",
         encoding="utf-8")
 
 
@@ -248,6 +273,10 @@ def fill_frame_filter(width: int, height: int, reframe_y: float = 0) -> str:
     crop_y = f"clip((ih-oh)/2+oh*{reframe_y},0,ih-oh)"
     return (f"scale={width}:{height}:force_original_aspect_ratio=increase:force_divisible_by=2,"
             f"crop={width}:{height}:y='{crop_y}',setsar=1")
+
+
+def _audio_filter(seg: ClipSegment) -> str:
+    return f"atrim=start={seg.start}:end={seg.end},asetpts=PTS-STARTPTS,atempo={seg.speed}"
 
 
 def render_segment(seg: ClipSegment, target: Path, *, width: int, height: int, fps: int,
@@ -263,13 +292,13 @@ def render_segment(seg: ClipSegment, target: Path, *, width: int, height: int, f
     if subtitle:
         require_subtitles()
         vf += f",subtitles=filename='{escape_subtitle_path(subtitle)}'"
-    source_has_audio = has_audio(Path(seg.source)) and not mute_source and not seg.loop
+    source_has_audio = not mute_source and not seg.loop and has_audio(Path(seg.source))
     args = ["ffmpeg", "-y", "-hide_banner", "-loglevel", "error", "-i", seg.source]
     if not source_has_audio:
         args.extend(["-f", "lavfi", "-t", f"{seg.duration:.3f}", "-i",
                      "anullsrc=channel_layout=stereo:sample_rate=48000"])
     if source_has_audio:
-        args.extend(["-af", f"atrim=start={seg.start}:end={seg.end},asetpts=PTS-STARTPTS,atempo={seg.speed}"])
+        args.extend(["-af", _audio_filter(seg)])
     args.extend(["-map", "0:v:0", "-map", "0:a:0" if source_has_audio else "1:a:0",
                  "-vf", vf, "-c:v", "libx264", "-preset", "medium", "-crf", str(crf),
                  "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", audio_bitrate, "-ar", "48000",
@@ -309,36 +338,111 @@ def _srt_time(seconds: float) -> str:
     return f"{hours:02d}:{minutes:02d}:{secs:02d},{millis:03d}"
 
 
-def transcribe_to_srt(video: Path, target: Path, *, model_name: str = "small", device: str = "cpu",
-                      caption_width: int | None = None) -> None:
-    """Transcribe one file with the optional local faster-whisper package."""
+_ASR_WATERMARKS = (
+    "字幕by索兰娅", "字幕由", "请不吝点赞", "明镜与点点", "订阅我的频道",
+    "订阅频道", "感谢观看", "谢谢观看", "打赏",
+)
+
+
+def _drop_asr_hallucination(items: list) -> list:
+    """剔除 Whisper 在无语音音频上生成的固定水印句与重复循环。"""
+    cleaned = []
+    for item in items:
+        text = (item.text or "").strip()
+        if not text:
+            continue
+        if not any(ch.isalnum() or "\u4e00" <= ch <= "\u9fff" for ch in text):
+            continue
+        if any(mark in text for mark in _ASR_WATERMARKS):
+            continue
+        cleaned.append(item)
+    if len(cleaned) >= 3 and len({(item.text or "").strip() for item in cleaned}) == 1:
+        return []
+    return cleaned
+
+
+def load_whisper_model(model_name: str, device: str = "cpu"):
     try:
-        import numpy as np
         from faster_whisper import WhisperModel
     except ImportError as exc:
         raise PipelineError(
             "--transcribe 需要 faster-whisper；请执行 pip install -e .[transcribe]，或改用已有 --narration-subtitle。"
         ) from exc
-    sample_rate = 16000
+    return WhisperModel(model_name, device=device, compute_type="int8")
+
+
+ASR_RATE = 16000
+ASR_OUTPUT = ("-ac", "1", "-ar", str(ASR_RATE), "-f", "s16le", "pipe:1")
+
+
+def _read_pcm(video: Path, *filters: str) -> bytes:
     try:
-        pcm = subprocess.run(
+        return subprocess.run(
             ["ffmpeg", "-nostdin", "-v", "error", "-i", str(video), "-map", "0:a:0",
-             "-ac", "1", "-ar", str(sample_rate), "-f", "s16le", "-"],
+             *filters, *ASR_OUTPUT],
             capture_output=True, check=True,
             creationflags=subprocess.CREATE_NO_WINDOW if os.name == "nt" else 0,
         ).stdout
     except subprocess.CalledProcessError as exc:
         detail = exc.stderr.decode("utf-8", errors="replace").strip()
         raise PipelineError(f"无法读取转写音轨：{detail}") from exc
+
+
+def cut_pcm(segments: list[ClipSegment]) -> bytearray:
+    """Apply straight cuts in audio only. Round cumulative endpoints to avoid sample drift."""
+    pcm = bytearray()
+    cursor = 0
+    for seg in segments:
+        cursor += seg.duration_us
+        end = 2 * round(cursor * ASR_RATE / 1_000_000)
+        if not seg.loop and has_audio(Path(seg.source)):
+            audio = _read_pcm(Path(seg.source), "-af", _audio_filter(seg), "-t", f"{seg.duration:.6f}")
+            pcm.extend(memoryview(audio)[:end - len(pcm)])
+        # Fill silent clips and any short tail left by the time-stretch filter.
+        pcm.extend(bytes(end - len(pcm)))
+    return pcm
+
+
+def transcribe_to_srt(video: Path | list[ClipSegment], target: Path, *, model_name: str = "small",
+                      device: str = "cpu", caption_width: int | None = None) -> None:
+    """Transcribe a rendered file or the straight-cut audio of an editable draft."""
+    from .speech import write_captions
+    if isinstance(video, list):
+        name, pcm = "草稿时间轴", cut_pcm(video)
+    else:
+        name, pcm = video.name, _read_pcm(video)
+    print(f"[转写] {name}（模型 {model_name}，首次运行可能下载模型）")
+    captions = transcribe_pcm(pcm, load_whisper_model(model_name, device), caption_width)
+    if captions:
+        write_captions(target, captions)
+    else:
+        target.write_text("", encoding="utf-8")
+
+
+def transcribe_pcm(pcm: bytes | bytearray, model, caption_width: int | None = None) -> list[dict]:
+    """Decode mono 16 kHz s16le, sharing VAD, fallback and filtering across both callers."""
+    import numpy as np
+    from .speech import timed_caption_lines
+    if not pcm:
+        return []
     samples = np.frombuffer(pcm, dtype="<i2").astype(np.float32) / 32768
-    print(f"[转写] {video.name}（模型 {model_name}，首次运行可能下载模型）")
-    model = WhisperModel(model_name, device=device, compute_type="int8")
     parts, _ = model.transcribe(samples, vad_filter=True, word_timestamps=caption_width is not None)
-    from .speech import timed_caption_lines, write_captions
+    items = list(parts)
+    used_fallback = False
+    if not items:
+        # VAD 会把带底噪、配乐或远场收音的整段人声判成非语音，这里回退到全段识别。
+        print("[转写] VAD 未找到语音，改用全段识别重试")
+        parts, _ = model.transcribe(samples, vad_filter=False, word_timestamps=caption_width is not None)
+        items = list(parts)
+        used_fallback = True
+    items = _drop_asr_hallucination(items)
+    if not items:
+        print("[转写] 未检测到人声，本次不生成字幕（素材可能是纯 B-roll 或只有环境音）")
+        return []
     captions = []
-    duration = len(samples) / sample_rate
+    duration = len(samples) / ASR_RATE
     previous_end = 0.0
-    for item in parts:
+    for item in items:
         lines = timed_caption_lines(item.words, caption_width) if item.words and caption_width else []
         for caption in lines or [{"start": item.start, "end": item.end, "text": item.text.strip()}]:
             start, end = max(previous_end, caption["start"]), min(duration, caption["end"])
@@ -346,10 +450,13 @@ def transcribe_to_srt(video: Path, target: Path, *, model_name: str = "small", d
                 continue
             captions.append({"start": start, "end": end, "text": caption["text"]})
             previous_end = end
-    if captions:
-        write_captions(target, captions)
-    else:
-        target.write_text("", encoding="utf-8")
+    if used_fallback and captions:
+        # 回退识别若只吐出零星几个词（典型如纯配乐素材上的 "You"），按无口播处理。
+        spoken = sum(c["end"] - c["start"] for c in captions)
+        if len(captions) < 3 or spoken < 0.05 * duration:
+            print("[转写] 回退识别只有零星片段，判定为无口播，本次不生成字幕")
+            captions = []
+    return captions
 
 
 def manifest(segments: list[ClipSegment], output: Path) -> dict:

@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "name": "lt-color-block",
+  "type": "hyperframes:block",
+  "typeDir": "blocks",
+  "written": [
+    "D:\\新建文件夹\\OneDrive\\桌面\\动效skills\\hyperframes-library\\.work\\lt-color-block-Xw5sjR\\compositions\\lt-color-block.html"
+  ],
+  "preserved": [],
+  "installed": [
+    "lt-color-block"
+  ],
+  "snippet": "<div data-composition-id=\"lt-color-block\" data-composition-src=\"compositions/lt-color-block.html\" data-duration=\"4.8\" data-width=\"1920\" data-height=\"1080\"></div>",
+  "clipboardCopied": false,
+  "variablesApplied": [],
+  "warnings": []
+}

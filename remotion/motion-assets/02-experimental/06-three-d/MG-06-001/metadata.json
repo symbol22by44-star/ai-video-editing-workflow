@@ -1,0 +1,38 @@
+{
+  "id": "MG-06-001",
+  "name": "空间拆解",
+  "category": "06",
+  "description": "用三维视角分离三层组件，展示各层职责。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "defaultContext": {},
+  "keywords": [
+    "空间拆解",
+    "Exploded Stack",
+    "多客户"
+  ],
+  "defaultSeconds": 4.6,
+  "ratios": [
+    "16:9",
+    "3:4",
+    "9:16"
+  ],
+  "contentParameters": [
+    "title",
+    "subtitle",
+    "layers",
+    "seconds",
+    "ratio"
+  ],
+  "lockedParameters": [
+    "图层顺序",
+    "面板几何",
+    "拆解轴"
+  ],
+  "suitable": [
+    "用三维视角分离三层组件，展示各层职责。"
+  ],
+  "source": "Exploded Stack",
+  "license": "项目独立实现；参考许可见原归档。"
+}

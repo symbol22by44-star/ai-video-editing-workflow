@@ -1,0 +1,55 @@
+{
+  "id": "MG-03-001",
+  "name": "BANANA｜素材观察窗",
+  "category": "03",
+  "description": "圆角观察窗沿网格打开，随后接上素材来源和观察结论。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "stageMode": "full-frame",
+  "requiredClient": "banana",
+  "defaultContext": {
+    "client": "banana"
+  },
+  "keywords": [
+    "BANANA",
+    "个人账号",
+    "素材观察窗",
+    "现代编辑设计"
+  ],
+  "defaultSeconds": 5.4,
+  "ratios": [
+    "9:16",
+    "3:4"
+  ],
+  "contentParameters": [
+    "title",
+    "subtitle",
+    "media",
+    "mediaSeconds",
+    "source",
+    "seconds",
+    "ratio"
+  ],
+  "lockedParameters": [
+    "品牌系统与关键词焦点",
+    "网格与阅读层级",
+    "现场构图及关键运动顺序"
+  ],
+  "suitable": [
+    "圆角观察窗沿网格打开，随后接上素材来源和观察结论。"
+  ],
+  "sharedInputs": [
+    "motion-assets/theme/brands/banana/remotion",
+    "motion-assets/theme/brands/banana/brand.json",
+    "motion-assets/theme/brands/banana/typography.json",
+    "motion-assets/theme/brands/banana/motion.json",
+    "motion-assets/theme/styles/banana-editorial.json",
+    "public/fonts/inter-400.woff2",
+    "public/fonts/inter-600.woff2",
+    "public/fonts/inter-800.woff2",
+    "public/banana/earth-demo.mp4",
+    "public/banana/source-han-sans-cn.woff2"
+  ],
+  "source": "BANANA 设计参考 01、05"
+}

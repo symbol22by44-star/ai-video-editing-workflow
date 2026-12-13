@@ -1,0 +1,14 @@
+export type Role = 'camera'|'travel'|'reveal'|'focus'|'data'|'connect'|'settle'|'opacity'|'exit';
+type Family = 'Sine'|'Quad'|'Cubic'|'Quart'|'Quint'|'Expo'|'Circ';
+type Name<T extends string> = 'linear' | `ease${'In'|'Out'|'InOut'}${T}`;
+type SafeName = Name<Family>;
+type CurveName = Name<Family|'Back'|'Elastic'|'Bounce'>;
+export type Mode = 'editorial'|'smooth'|'snappy'|'directed'|({mode:'directed'} & Partial<Record<Role,SafeName>>);
+export type ActionProgress = (role:Role, delay?:number)=>number;
+export const roles:Readonly<Record<Role,SafeName>>;
+export const labels:Readonly<Record<Role,string>>;
+export const curveNames:readonly CurveName[];
+export const steadyNames:readonly SafeName[];
+export function curve(name:CurveName):(t:number)=>number;
+export function forAction(mode:Mode|undefined, role:Role, fallback:(t:number)=>number):(t:number)=>number;
+export function track(keys:readonly {at:number;value:number;easing?:CurveName}[],bounds?:[number,number]):(t:number)=>number;

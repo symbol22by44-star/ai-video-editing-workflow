@@ -1,0 +1,22 @@
+{
+  "id": "REF-06-002",
+  "name": "Exploded Stack",
+  "category": "06",
+  "sourceId": "opus",
+  "url": "https://govindusasanka.github.io/opus-motion-library/motion/exploded-stack/",
+  "author": "Govindu Sasanka",
+  "license": "MIT 代码；示例外部素材逐项核对",
+  "file": "01-external/06-three-d/17-exploded-stack/source/exploded-stack.tsx",
+  "thumbnail": "01-external/06-three-d/17-exploded-stack/preview.jpg",
+  "sourceFiles": [
+    "01-external/06-three-d/17-exploded-stack/source/exploded-stack.tsx"
+  ],
+  "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+  "verification": {
+    "http": 200,
+    "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/exploded-stack/",
+    "title": "Exploded stack (teardown 3D) — free 3D motion graphic for Remotion &amp; React | Opus Motion",
+    "note": ""
+  },
+  "offlinePreview": "still"
+}

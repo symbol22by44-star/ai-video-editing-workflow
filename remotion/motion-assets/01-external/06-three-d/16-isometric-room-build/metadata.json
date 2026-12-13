@@ -1,0 +1,22 @@
+{
+  "id": "REF-06-001",
+  "name": "Isometric Room Build",
+  "category": "06",
+  "sourceId": "opus",
+  "url": "https://govindusasanka.github.io/opus-motion-library/motion/isometric-room-build/",
+  "author": "Govindu Sasanka",
+  "license": "MIT 代码；示例外部素材逐项核对",
+  "file": "01-external/06-three-d/16-isometric-room-build/source/isometric-room-build.tsx",
+  "thumbnail": "01-external/06-three-d/16-isometric-room-build/preview.jpg",
+  "sourceFiles": [
+    "01-external/06-three-d/16-isometric-room-build/source/isometric-room-build.tsx"
+  ],
+  "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+  "verification": {
+    "http": 200,
+    "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/isometric-room-build/",
+    "title": "Isometric room build (3D furniture drop-in) — free 3D motion graphic for Remotion &amp; React | Opus Motion",
+    "note": ""
+  },
+  "offlinePreview": "still"
+}

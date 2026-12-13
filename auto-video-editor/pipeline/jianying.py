@@ -8,14 +8,10 @@ import time
 import uuid
 from pathlib import Path
 
-from .core import CAPTION_BACKGROUND_OPACITY, ClipSegment, PipelineError, duration_of, fill_frame_filter, run_command
+from .core import CAPTION_BACKGROUND_OPACITY, ClipSegment, PipelineError, duration_of, fill_frame_filter, has_audio, run_command
 
 
-def export_draft(segments: list[ClipSegment], destination: Path, *, width: int,
-                 height: int, fps: int, heading: str = "", music: Path | None = None,
-                 music_volume: float = .12, mute_source: bool = False,
-                 captions: list[dict] | None = None, reframe_y: float = 0) -> Path:
-    """Export native clips with an optional subtitle track timed to the output."""
+def _new_draft(destination: Path, width: int, height: int, fps: int):
     try:
         import pyJianYingDraft as draft
     except ImportError as exc:
@@ -24,10 +20,18 @@ def export_draft(segments: list[ClipSegment], destination: Path, *, width: int,
     if destination.exists():
         raise PipelineError(f"草稿目录已存在，请选择新目录：{destination}")
     destination.parent.mkdir(parents=True, exist_ok=True)
-    script = draft.DraftFolder(str(destination.parent)).create_draft(
-        destination.name, width, height, fps)
+    script = draft.DraftFolder(str(destination.parent)).create_draft(destination.name, width, height, fps)
     assets = destination / "assets"
     assets.mkdir()
+    return draft, destination, script, assets
+
+
+def export_draft(segments: list[ClipSegment], destination: Path, *, width: int,
+                 height: int, fps: int, heading: str = "", music: Path | None = None,
+                 music_volume: float = .12, mute_source: bool = False,
+                 captions: list[dict] | None = None, reframe_y: float = 0) -> Path:
+    """Export native clips with an optional subtitle track timed to the output."""
+    draft, destination, script, assets = _new_draft(destination, width, height, fps)
     script.append_tracks([
         draft.TrackSpec(draft.TrackType.video, "动作视频"),
         draft.TrackSpec(draft.TrackType.audio, "运动BGM"),
@@ -52,7 +56,7 @@ def export_draft(segments: list[ClipSegment], destination: Path, *, width: int,
             "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p",
             "-c:a", "aac", "-movflags", "+faststart", str(asset)])
         material = draft.VideoMaterial(str(asset))
-        total = round(seg.duration * 1_000_000)
+        total = seg.duration_us
         cycle = round(seg.source_duration / seg.speed * 1_000_000)
         used = 0
         while used < total:
@@ -94,19 +98,9 @@ def export_draft(segments: list[ClipSegment], destination: Path, *, width: int,
 
 def export_composed_draft(picture: Path, stems: dict[str, Path], captions: list[dict],
                           destination: Path, *, width: int, height: int, fps: int,
-                          total: float, source_volume: float = 1) -> Path:
+                          total: float, source_volume: float = 1, finalize: bool = True) -> Path:
     """Bake visual composition; keep timed narration, captions and mix stems editable."""
-    try:
-        import pyJianYingDraft as draft
-    except ImportError as exc:
-        raise PipelineError("剪映草稿需要 pip install '.[draft]'。") from exc
-    destination = destination.resolve()
-    if destination.exists():
-        raise PipelineError(f"草稿目录已存在，请选择新目录：{destination}")
-    destination.parent.mkdir(parents=True, exist_ok=True)
-    script = draft.DraftFolder(str(destination.parent)).create_draft(destination.name, width, height, fps)
-    assets = destination / "assets"
-    assets.mkdir()
+    draft, destination, script, assets = _new_draft(destination, width, height, fps)
     script.append_tracks([draft.TrackSpec(draft.TrackType.video, "合成画面")])
     video = assets / "picture.mp4"
     shutil.copy2(picture, video)
@@ -126,13 +120,10 @@ def export_composed_draft(picture: Path, stems: dict[str, Path], captions: list[
                            draft.Timerange(0, min(cursor, audio_material.duration))), name)
     _add_caption_track(draft, script, captions, cursor)
     script.save()
-    _finish_draft(destination, cursor)
-    (destination / "使用说明.txt").write_text(
-        "丰富元素剪映草稿\n退出剪映，保持 assets 与 JSON 在完整目录中，\n"
-        "使用 Auto Video Editor 的导入按钮或 --install-draft 导入。\n"
-        "双击导入.cmd 需要 Python。导入复制素材、重定位路径并备份索引。\n"
-        "画面已经合成；配音、口播字幕、配乐、音效分轨。详细限制见 效果说明.txt。\n",
-        encoding="utf-8")
+    if not finalize:
+        # Director adds native layers before assigning the final project ID and metadata.
+        return destination
+    _finish_draft(destination, cursor, notes="画面已合成，详见「效果说明.txt」。也可使用导入按钮或 --install-draft。")
     (destination / "效果说明.txt").write_text(
         "转场、滤镜、图标、标签、片段标题和特效已合成在画面轨道中。\n"
         "配音、口播字幕、配乐、提示音效可分别编辑。\n"
@@ -158,12 +149,26 @@ def _add_caption_track(draft, script, captions: list[dict] | None, timeline_end:
     return track is not None
 
 
-def _finish_draft(destination: Path, cursor: int, *, has_captions: bool = False) -> Path:
+def _mark_audio_streams(content: dict, destination: Path) -> None:
+    """剪映 11.x 的视频素材靠 has_audio 决定是否出声，旧版导出会漏掉这个字段。"""
+    for material in content.get("materials", {}).get("videos", []):
+        if material.get("has_audio") is not None:
+            continue
+        raw = material.get("path") or ""
+        candidate = Path(raw) if raw else None
+        if candidate is not None and not candidate.is_absolute():
+            candidate = destination / candidate
+        material["has_audio"] = has_audio(candidate) if candidate is not None and candidate.is_file() else True
+
+
+def _finish_draft(destination: Path, cursor: int, *, has_captions: bool = False,
+                  notes: str = "包内保存截取的动作素材，速度可在剪映里设置，文字可单独编辑。") -> Path:
     assets = destination / "assets"
     content_path = destination / "draft_content.json"
     content = json.loads(content_path.read_text(encoding="utf-8"))
     identity = str(uuid.uuid4()).upper()
     content.update(id=identity, name=destination.name)
+    _mark_audio_streams(content, destination)
     content_path.write_text(json.dumps(content, ensure_ascii=False), encoding="utf-8")
     meta_path = destination / "draft_meta_info.json"
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
@@ -174,19 +179,22 @@ def _finish_draft(destination: Path, cursor: int, *, has_captions: bool = False)
         tm_draft_create=stamp, tm_draft_modified=stamp,
         draft_timeline_materials_size=sum(p.stat().st_size for p in assets.iterdir()))
     meta_path.write_text(json.dumps(meta, ensure_ascii=False), encoding="utf-8")
-    shutil.copy2(Path(__file__).with_name("draft_install.py"), destination / "导入草稿.py")
     shutil.copy2(Path(__file__).with_name("draft_install.py"), destination / "install_draft.py")
+    (destination / "导入草稿.py").write_text(
+        "from install_draft import main\n\nif __name__ == '__main__':\n    main()\n", encoding="utf-8")
     (destination / "双击导入.cmd").write_text(
         '@echo off\r\ncd /d "%~dp0"\r\npython install_draft.py\r\npause\r\n', encoding="ascii")
-    tracks = "视频、标题、BGM、口播字幕" if has_captions else "视频、标题、BGM"
+    tracks = "、".join(t.get("name") or t["type"] for t in content["tracks"] if t["segments"])
+    if not tracks:
+        tracks = "视频、口播字幕" if has_captions else "视频"
     (destination / "使用说明.txt").write_text(
-        f"剪映可编辑草稿（{tracks}为独立轨道）\n"
+        f"剪映可编辑草稿\n有效轨道为{tracks}。\n"
         "1. 安装 Python 3.11+，退出剪映专业版。\n"
         "2. 解压整个文件夹，双击 双击导入.cmd。\n"
         "   自定义草稿位置：python 导入草稿.py --root \"你的草稿根目录\"\n"
         "3. 打开剪映，在本地草稿中找到本项目。不要使用媒体导入。\n"
         "导入脚本会复制素材、重定位路径、备份草稿索引，并避免覆盖同名项目。\n"
-        "仅截取的动作素材保留在包中；速度在剪映里设置，文字可以单独编辑。\n"
+        f"{notes}\n"
         "新版本剪映可能迁移工程格式，不保证所有版本均兼容。\n",
         encoding="utf-8")
     return destination

@@ -1,0 +1,33 @@
+{
+  "id": "lab-demo",
+  "name": "远岚科技（示例客户）",
+  "style": "future",
+  "locks": [
+    "brand.mark",
+    "font.mono"
+  ],
+  "projectPaths": [
+    "color",
+    "font",
+    "layout",
+    "shape",
+    "material",
+    "light",
+    "camera",
+    "motion",
+    "mood",
+    "frame"
+  ],
+  "tokens": {
+    "color": {
+      "accent": "#72EBCB",
+      "onAccent": "#0E3029"
+    },
+    "font": {
+      "mono": "Consolas"
+    },
+    "brand": {
+      "mark": "远岚科技"
+    }
+  }
+}

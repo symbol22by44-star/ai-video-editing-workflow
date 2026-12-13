@@ -1,0 +1,22 @@
+{
+  "id": "REF-11-001",
+  "name": "Comparison Table",
+  "category": "11",
+  "sourceId": "remotion-ui",
+  "url": "https://remotionui.com/docs/components/comparison-table",
+  "author": "RemotionUI",
+  "license": "MIT 代码；演示媒体及字体逐项核对",
+  "file": "01-external/11-comparison/31-comparison-table/source/index.tsx",
+  "thumbnail": "01-external/11-comparison/31-comparison-table/preview.webp",
+  "sourceFiles": [
+    "01-external/11-comparison/31-comparison-table/source/index.tsx"
+  ],
+  "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+  "verification": {
+    "http": 200,
+    "resolved_url": "https://remotionui.com/docs/components/comparison-table",
+    "title": "Comparison Table – Remotion Layout Component · RemotionUI",
+    "note": ""
+  },
+  "offlinePreview": "still"
+}

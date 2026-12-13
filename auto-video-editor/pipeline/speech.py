@@ -7,7 +7,7 @@ import re
 from pathlib import Path
 from xml.sax.saxutils import escape
 
-from .core import CAPTION_BACKGROUND_OPACITY, PipelineError, _srt_time, duration_of, subtitle_font
+from .core import CAPTION_BACKGROUND_OPACITY, PipelineError, _srt_time, ass_time, duration_of, subtitle_font
 
 VOICES = {
     "mature": "zh-CN-YunjianNeural",
@@ -158,12 +158,6 @@ def write_captions(path: Path, captions: list[dict]) -> None:
 
 
 def write_voice_ass(path: Path, captions: list[dict], width: int, height: int) -> None:
-    def clock(t):
-        cs = round(t * 100)
-        h, cs = divmod(cs, 360000)
-        m, cs = divmod(cs, 6000)
-        s, cs = divmod(cs, 100)
-        return f"{h}:{m:02d}:{s:02d}.{cs:02d}"
     size = max(12, round(min(width * .043, height * .065)))
     # ASS alpha measures transparency, the inverse of the background's opacity.
     background = f"&H{round(255 * (1 - CAPTION_BACKGROUND_OPACITY)):02X}000000"
@@ -177,7 +171,7 @@ def write_voice_ass(path: Path, captions: list[dict], width: int, height: int) -
     ]
     for c in captions:
         safe = c["text"].replace("\\", "").replace("{", "").replace("}", "").replace("\n", r"\N")
-        lines.append(f"Dialogue: 0,{clock(c['start'])},{clock(c['end'])},Voice,,0,0,0,,{safe}")
+        lines.append(f"Dialogue: 0,{ass_time(c['start'])},{ass_time(c['end'])},Voice,,0,0,0,,{safe}")
     path.write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 

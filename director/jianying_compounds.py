@@ -162,7 +162,16 @@ def native_layer(project, target, document, folder, render_index):
                     continue
                 prefix = '/JianyingPro/User Data/Cache/'
                 if prefix in value and not Path(value).exists():
-                    path = CACHE / value.split(prefix, 1)[1]
+                    relative = Path(value.split(prefix, 1)[1])
+                    path = CACHE / relative
+                    # The installed release may store the same native effect under a new cache hash.
+                    if not path.exists() and len(relative.parts) == 3 and relative.parts[0] == 'effect':
+                        resource = str(node.get('resource_id', ''))
+                        if resource.isdigit() and resource == relative.parts[1]:
+                            matches = [candidate for candidate in path.parent.glob('*')
+                                       if (candidate / 'sticker.config').is_file()]
+                            if len(matches) == 1:
+                                path = matches[0]
                     if path.exists():
                         node[key] = path.as_posix()
 

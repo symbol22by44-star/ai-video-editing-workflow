@@ -11,7 +11,7 @@ from pathlib import Path
 
 from .core import (
     DEFAULT_HEIGHT, DEFAULT_WIDTH,
-    PipelineError, add_music, concat_segments, detect_keep_segments, discover_videos,
+    PipelineError, add_music, detect_keep_segments, discover_videos, read_plan,
     has_audio, load_plan, manifest, render_segment, require_tools, transcribe_to_srt, write_title_track,
 )
 
@@ -124,15 +124,13 @@ def main(argv: list[str] | None = None) -> int:
         require_tools()
         if not args.input.exists():
             raise PipelineError(f"输入目录不存在：{args.input.resolve()}（请先创建并放入视频）")
-        videos = discover_videos(args.input)
-        if not videos:
-            raise PipelineError(f"输入目录没有视频文件：{args.input.resolve()}")
-        args.work = args.work / ("job-" + uuid.uuid4().hex[:12])
-        args.work.mkdir(parents=True, exist_ok=True)
-        args.output.parent.mkdir(parents=True, exist_ok=True)
+        data = read_plan(args.plan) if args.plan else {}
         if args.plan:
-            segments = load_plan(args.plan, args.input)
+            segments = load_plan(args.plan, args.input, data=data)
         else:
+            videos = discover_videos(args.input)
+            if not videos:
+                raise PipelineError(f"输入目录没有视频文件：{args.input.resolve()}")
             segments = []
             for video in videos:
                 print(f"[分析] {video.name}")
@@ -141,7 +139,6 @@ def main(argv: list[str] | None = None) -> int:
                                                      padding=args.keep_padding))
         if not segments:
             raise PipelineError("没有可渲染的片段")
-        data = json.loads(args.plan.read_text(encoding="utf-8")) if args.plan else {}
         config = settings(data, args.plan.resolve().parent if args.plan else Path.cwd())
         if args.packaging_plan:
             content = json.loads(args.packaging_plan.read_text(encoding="utf-8-sig"))
@@ -185,9 +182,7 @@ def main(argv: list[str] | None = None) -> int:
             raise PipelineError("--caption-width 需要 --transcribe 或全片字幕输入")
         if preset is not None and args.caption_width is None:
             args.caption_width = 10
-        if any(args.output.resolve() == Path(s.source).resolve() for s in segments):
-            raise PipelineError("输出不能覆盖源视频，请选择其他输出路径")
-        input_assets = [s.source for s in segments] + [x for x in (args.music, args.subtitle, args.plan) if x]
+        input_assets = list({s.source for s in segments}) + [x for x in (args.music, args.subtitle, args.plan) if x]
         input_assets += [narration[k] for k in ("audio", "text_file", "subtitles") if narration.get(k)]
         input_assets += [x[k] for x in config["elements"] + config["sound_effects"] for k in ("file", "font", "style_file") if x.get(k)]
         if preset is not None:
@@ -196,11 +191,10 @@ def main(argv: list[str] | None = None) -> int:
             input_assets.append(args.chapter_copy)
         if args.packaging_plan:
             input_assets.append(args.packaging_plan)
-        if any(args.output.resolve() == Path(x).resolve() for x in input_assets):
-            raise PipelineError("输出不能覆盖计划或输入素材")
-        if args.caption_width is not None and any(
-            args.output.with_suffix(".srt").resolve() == Path(x).resolve() for x in input_assets
-        ):
+        protected = {Path(x).resolve() for x in input_assets}
+        if args.output.resolve() in protected:
+            raise PipelineError("输出不能覆盖源视频、计划或输入素材")
+        if args.caption_width is not None and args.output.with_suffix(".srt").resolve() in protected:
             raise PipelineError("重排后的 SRT 不能覆盖输入素材，请指定另一个输出文件名")
         report = manifest(segments, args.output.resolve())
         report["reframe_y"] = reframe_y
@@ -208,28 +202,31 @@ def main(argv: list[str] | None = None) -> int:
             report["packaging_plan"] = str(args.packaging_plan.resolve())
         report["enhancements"] = config
         report_path = args.output.with_suffix(".manifest.json")
-        if any(report_path.resolve() == Path(x).resolve() for x in input_assets):
+        if report_path.resolve() in protected:
             raise PipelineError("剪辑报告不能覆盖计划或输入素材")
+        args.output.parent.mkdir(parents=True, exist_ok=True)
         report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"[计划] {len(segments)} 个片段，预计 {sum(x.duration for x in segments):.1f}s")
         if args.dry_run:
             print(f"[完成] 分析报告：{report_path}")
             return 0
-        if args.draft_only and not args.draft:
-            raise PipelineError("--draft-only 需要 --draft 目录")
-        if args.draft and not rich and not auto_transcribe:
-            if args.subtitle:
-                raise PipelineError("生成独立字幕轨请使用 --narration-subtitle 全片字幕")
+        if args.draft and args.subtitle:
+            raise PipelineError("生成独立字幕轨请使用 --narration-subtitle 全片字幕")
+
+        def native_draft(cues=None):
             from .jianying import export_draft
             folder = export_draft(segments, args.draft, width=args.width,
                 height=args.height, fps=args.fps, heading=args.heading,
                 music=args.music, music_volume=args.music_volume, mute_source=args.mute_source,
-                reframe_y=reframe_y)
+                reframe_y=reframe_y, captions=cues)
             print(f"[草稿] {folder}")
+
+        if args.draft and not rich and not auto_transcribe:
+            native_draft()
             if args.draft_only:
                 return 0
-        if args.draft and rich and args.subtitle:
-            raise PipelineError("丰富效果草稿请使用 narration.subtitles 全片字幕；旧版片段字幕尚不支持分轨")
+        args.work = args.work / ("job-" + uuid.uuid4().hex[:12])
+        args.work.mkdir(parents=True, exist_ok=False)
         voice, global_subtitle, captions = None, None, []
         if narration.get("audio"):
             voice = Path(narration["audio"])
@@ -240,24 +237,28 @@ def main(argv: list[str] | None = None) -> int:
                 voice=narration.get("voice", "mature"), rate=narration.get("rate", "+4%"), pitch=narration.get("pitch", "+0Hz"))
         if narration.get("subtitles"):
             global_subtitle = Path(narration["subtitles"])
-        rendered: list[Path] = []
-        for index, segment in enumerate(segments, 1):
-            target = args.work / f"segment_{index:04d}.mp4"
-            print(f"[渲染] {index}/{len(segments)} {Path(segment.source).name} {segment.start:.2f}-{segment.end:.2f}")
-            subtitle = args.subtitle
-            if segment.title and not subtitle:
-                subtitle = args.work / f"title_{index:04d}.ass"
-                write_title_track(subtitle, segment, index, len(segments), args.width, args.height, args.heading)
-            render_segment(segment, target, width=args.width, height=args.height, fps=args.fps,
-                           crf=args.crf, audio_bitrate="128k", subtitle=subtitle,
-                           mute_source=args.mute_source and not auto_transcribe, reframe_y=reframe_y)
-            rendered.append(target)
-        assembled = args.work / "assembled.mp4"
-        total = assemble(rendered, assembled, config["transition"], args.fps, args.crf)
+        audio_only = args.draft_only and auto_transcribe and not rich
+        if audio_only:
+            total = sum(s.duration_us for s in segments) / 1_000_000
+        else:
+            rendered: list[Path] = []
+            for index, segment in enumerate(segments, 1):
+                target = args.work / f"segment_{index:04d}.mp4"
+                print(f"[渲染] {index}/{len(segments)} {Path(segment.source).name} {segment.start:.2f}-{segment.end:.2f}")
+                subtitle = args.subtitle
+                if segment.title and not subtitle:
+                    subtitle = args.work / f"title_{index:04d}.ass"
+                    write_title_track(subtitle, segment, index, len(segments), args.width, args.height, args.heading)
+                render_segment(segment, target, width=args.width, height=args.height, fps=args.fps,
+                               crf=args.crf, audio_bitrate="128k", subtitle=subtitle,
+                               mute_source=args.mute_source and not auto_transcribe, reframe_y=reframe_y)
+                rendered.append(target)
+            assembled = args.work / "assembled.mp4"
+            total = assemble(rendered, assembled, config["transition"], args.fps, args.crf)
         if auto_transcribe:
             global_subtitle = args.work / "transcript.srt"
-            transcribe_to_srt(voice or assembled, global_subtitle, model_name=args.whisper_model, device=args.whisper_device,
-                              caption_width=args.caption_width)
+            transcribe_to_srt(segments if audio_only else voice or assembled, global_subtitle,
+                              model_name=args.whisper_model, device=args.whisper_device, caption_width=args.caption_width)
             if not global_subtitle.stat().st_size:
                 print("[字幕] 未识别到口播")
         if global_subtitle and (not auto_transcribe or global_subtitle.stat().st_size):
@@ -265,10 +266,11 @@ def main(argv: list[str] | None = None) -> int:
         if args.caption_width is not None:
             for caption in captions:
                 caption["text"] = wrap_caption_text(caption["text"], args.caption_width)
-        if voice and duration_of(voice) > total + .04:
+        voice_duration = duration_of(voice) if voice else None
+        if voice_duration is not None and voice_duration > total + .04:
             if narration.get("fit", "extend_last") == "error":
                 raise PipelineError("口播长于画面；请延长计划，或设置 narration.fit=extend_last")
-            total = math.ceil(duration_of(voice) * args.fps) / args.fps
+            total = math.ceil(voice_duration * args.fps) / args.fps
             extended = args.work / "extended.mp4"
             extend_picture(assembled, extended, total, args.fps, args.crf)
             assembled = extended
@@ -294,14 +296,15 @@ def main(argv: list[str] | None = None) -> int:
             assembled = decorated
         final = args.output
         if rich or auto_transcribe:
-            target = args.work / "draft-preview.mp4" if args.draft_only else final
             burned_subtitle = None
-            if captions:
+            if captions and not args.draft_only:
                 burned_subtitle = args.work / "narration.ass"
                 write_voice_ass(burned_subtitle, captions, args.width, args.height)
-            stems = mix_narration(assembled, target, args.work, total, voice=voice, music=args.music,
-                music_volume=args.music_volume, sounds=sounds, subtitles=burned_subtitle, crf=args.crf,
-                mute_source=args.mute_source)
+            # Native draft audio is made by export_draft. A composite draft only needs the stems.
+            if not audio_only:
+                stems = mix_narration(assembled, None if args.draft_only else final, args.work, total,
+                    voice=voice, music=args.music, music_volume=args.music_volume, sounds=sounds,
+                    subtitles=burned_subtitle, crf=args.crf, mute_source=args.mute_source)
             if args.draft and rich:
                 from .jianying import export_composed_draft
                 folder = export_composed_draft(assembled, stems, captions, args.draft,
@@ -309,11 +312,7 @@ def main(argv: list[str] | None = None) -> int:
                     source_volume=0 if args.mute_source else .15 if voice else 1)
                 print(f"[草稿] {folder}（视觉效果已合成，配音/字幕/音乐/音效独立）")
             elif args.draft:
-                from .jianying import export_draft
-                folder = export_draft(segments, args.draft, width=args.width, height=args.height,
-                    fps=args.fps, heading=args.heading, music=args.music, music_volume=args.music_volume,
-                    mute_source=args.mute_source, captions=captions, reframe_y=reframe_y)
-                print(f"[草稿] {folder}（剪辑片段与口播字幕分轨）")
+                native_draft(captions)
             if voice:
                 preview = final.with_name(final.stem + ".narration" + voice.suffix)
                 if preview.resolve() != voice.resolve():
@@ -338,7 +337,7 @@ def main(argv: list[str] | None = None) -> int:
         else:
             assembled.replace(final)
         report.update(final_duration=duration_of(final) if not args.draft_only else total,
-                      narration_duration=duration_of(voice) if voice else None,
+                      narration_duration=voice_duration,
                       visual_effects_baked_in_draft=rich and bool(args.draft))
         report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
         if not args.draft_only:

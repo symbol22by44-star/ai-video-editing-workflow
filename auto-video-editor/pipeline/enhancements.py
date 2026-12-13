@@ -786,7 +786,7 @@ def sound_track(items: list[dict], target: Path, work: Path, total: float):
     run_command(args)
 
 
-def mix_narration(picture: Path, target: Path, work: Path, total: float, *,
+def mix_narration(picture: Path, target: Path | None, work: Path, total: float, *,
                   voice: Path | None, music: Path | None, music_volume: float,
                   sounds: list[dict], subtitles: Path | None, crf: int,
                   mute_source: bool = False) -> dict[str, Path]:
@@ -813,6 +813,8 @@ def mix_narration(picture: Path, target: Path, work: Path, total: float, *,
         fx = work / "sound-effects.wav"
         sound_track(sounds, fx, work, total)
         stems["提示音效"] = fx
+    if target is None:
+        return stems
     args = ["ffmpeg", "-y", "-v", "error", "-i", str(picture)]
     source_volume = 0 if mute_source else .15 if voice else 1
     filters = [f"[0:a]volume={source_volume},apad,atrim=duration={total}[source]"]

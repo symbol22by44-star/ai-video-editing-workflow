@@ -1,0 +1,11 @@
+{
+  "title": "看到关键条件",
+  "documentTitle": "项目条件核对表",
+  "rows": [{"label":"项目用途","value":"以登记信息为准"},{"label":"申请期限","value":"受理后 30 日"},{"label":"补正材料","value":"按通知提交"}],
+  "targetRow": 2,
+  "callout": "留意时间起算点",
+  "detail": "从受理日起计算，先核对回执日期",
+  "theme":"maige",
+  "ratio":"3:4",
+  "seconds":5.2
+}

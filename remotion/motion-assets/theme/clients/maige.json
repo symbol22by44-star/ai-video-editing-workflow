@@ -1,0 +1,31 @@
+{
+  "id": "maige",
+  "name": "麦哥",
+  "style": "documentary",
+  "locks": [
+    "color.accent",
+    "color.onAccent",
+    "brand.mark"
+  ],
+  "projectPaths": [
+    "color",
+    "font",
+    "layout",
+    "shape",
+    "material",
+    "light",
+    "camera",
+    "motion",
+    "mood",
+    "frame"
+  ],
+  "tokens": {
+    "color": {
+      "accent": "#F2CF50",
+      "onAccent": "#20211E"
+    },
+    "brand": {
+      "mark": "麦哥"
+    }
+  }
+}

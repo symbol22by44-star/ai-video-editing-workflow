@@ -1,0 +1,43 @@
+{
+  "version": 1,
+  "grid": {
+    "portraitWidth": 1080,
+    "columns": 6,
+    "margin": 84,
+    "gutter": 18,
+    "baseline": 12
+  },
+  "type": {
+    "cover": 142,
+    "headline": 94,
+    "secondary": 44,
+    "body": 36,
+    "meta": 24,
+    "credit": 27,
+    "weights": {
+      "cover": 900,
+      "headline": 800,
+      "body": 500,
+      "meta": 600
+    },
+    "lineHeight": {
+      "display": 1.05,
+      "text": 1.35
+    },
+    "letterSpacing": -0.045
+  },
+  "fonts": {
+    "zh": "Source Han Sans SC",
+    "localFallback": "Microsoft YaHei",
+    "latin": "Inter",
+    "numbers": "Inter, Bahnschrift",
+    "fontFeatures": "tabular-nums"
+  },
+  "rules": {
+    "titleLines": 2,
+    "captionLines": 2,
+    "captionLineWidth": 16,
+    "captionPosition": "lower-safe",
+    "numberAlignment": "tabular"
+  }
+}

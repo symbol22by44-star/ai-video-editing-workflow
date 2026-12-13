@@ -2,6 +2,113 @@
   "version": "0.1",
   "components": [
     {
+      "id": "news-ticker",
+      "revision": "0582d14217dd18dde02a66a3194a6649e0997f99",
+      "name": "News Ticker",
+      "kind": "block",
+      "category": "标题与文字",
+      "description": "Premium broadcast-style lower-third ticker with live label, headline ribbon, and scrolling news crawl.",
+      "suitableFor": [
+        "lower-third",
+        "overlay",
+        "news",
+        "ticker"
+      ],
+      "source": {
+        "url": "https://hyperframes.heygen.com/catalog/blocks/news-ticker",
+        "registryUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/0582d14217dd18dde02a66a3194a6649e0997f99/registry",
+        "manifestUrl": "https://raw.githubusercontent.com/heygen-com/hyperframes/0582d14217dd18dde02a66a3194a6649e0997f99/registry/blocks/news-ticker/registry-item.json",
+        "commit": "0582d14217dd18dde02a66a3194a6649e0997f99",
+        "cliVersion": "0.10.0",
+        "path": "components/news-ticker/0582d14217dd18dde02a66a3194a6649e0997f99/original",
+        "sha256": "a0ca0c9c9471b189f267004d9c167b1c5da3bd23ceb3e21ecf9ae43e5936da2c",
+        "importedAt": "2026-12-10T15:32:36.298Z"
+      },
+      "dependencies": {
+        "registry": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "files": [
+          {
+            "path": "news-ticker.html",
+            "target": "compositions/news-ticker.html",
+            "type": "hyperframes:composition"
+          }
+        ],
+        "previewRuntime": [
+          {
+            "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js",
+            "path": "_runtime/gsap@3.14.2/dist/gsap.min.js",
+            "sha256": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+          }
+        ]
+      },
+      "license": {
+        "upstream": "Apache-2.0",
+        "declared": null,
+        "evidence": "components/news-ticker/0582d14217dd18dde02a66a3194a6649e0997f99/original/LICENSE-HyperFrames.txt",
+        "mediaAndExternal": "随附媒体、远程脚本、字体及模型按各自授权核对。",
+        "bundledFontLicenses": []
+      },
+      "parameters": {
+        "official": [],
+        "sourceCandidates": {
+          "text": [
+            "compositions/news-ticker.html"
+          ],
+          "image": [],
+          "video": [],
+          "model3d": [],
+          "color": [
+            "compositions/news-ticker.html"
+          ],
+          "font": [
+            "compositions/news-ticker.html"
+          ],
+          "position": [
+            "compositions/news-ticker.html"
+          ],
+          "size": [
+            "compositions/news-ticker.html"
+          ],
+          "duration": [
+            "compositions/news-ticker.html"
+          ]
+        },
+        "cssVariables": [],
+        "sourceBindings": [],
+        "externalUrls": [
+          "https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"
+        ],
+        "note": "official 为上游声明的参数。sourceCandidates 和 cssVariables 为源文件静态扫描线索，需逐项人工确认后再用于适配。",
+        "editorialNotes": []
+      },
+      "preview": {
+        "status": "ready",
+        "composition": "components/news-ticker/0582d14217dd18dde02a66a3194a6649e0997f99/previews/60b4e676-1625-4ad9-8ef5-12ec37131c86/composition/index.html",
+        "video": "components/news-ticker/0582d14217dd18dde02a66a3194a6649e0997f99/previews/60b4e676-1625-4ad9-8ef5-12ec37131c86/preview.mp4",
+        "thumbnail": "components/news-ticker/0582d14217dd18dde02a66a3194a6649e0997f99/previews/60b4e676-1625-4ad9-8ef5-12ec37131c86/thumbnail.png",
+        "projectSha256": "70f794ad87158ea51b58c817306083824550d6d1b031897e8cb0632b01d72249",
+        "videoSha256": "78dad678e3e99f708424c5a530be82385c5725b0c4a25f98199a3d434d749bc2",
+        "thumbnailSha256": "09695215bcc8f72550f94c91138c97dfbef714b01ce96b5108bd188de1e25dd4",
+        "media": {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "avg_frame_rate": "30/1",
+          "nb_frames": "210",
+          "durationSeconds": 7
+        },
+        "lintNotes": [],
+        "logs": "logs/2026-12-10T15-32-28-558Z-add-e94eb453"
+      },
+      "review": {
+        "status": "pending"
+      }
+    },
+    {
       "id": "carousel-path-1",
       "revision": "273ef5a525178f5314645075827570258d5865a2",
       "name": "Path Carousel 1",
@@ -21,7 +128,9 @@
         "cliVersion": "0.10.0",
         "path": "components/carousel-path-1/273ef5a525178f5314645075827570258d5865a2/original",
         "sha256": "d375bcd2ccd2bdecfc831677d77479f86db703d13e363e37faf7b890f94dafba",
-        "importedAt": "2026-11-30T03:43:29.971Z"
+        "importedAt": "2026-11-30T03:43:29.971Z",
+        "rebaselinedAt": "2026-12-10T14:26:34.335Z",
+        "rebaselineNote": "原基线在换机前生成，排序/换行与本地快照不一致；按本机快照重算。"
       },
       "dependencies": {
         "registry": [],
@@ -580,7 +689,9 @@
         "cliVersion": "0.10.0",
         "path": "components/wireframe-portal-title/273ef5a525178f5314645075827570258d5865a2/original",
         "sha256": "6ad9a1a63f59bea1e28e0a6061a0633c6420eb4e64dbef215db444a746f8e31c",
-        "importedAt": "2026-11-30T03:43:29.112Z"
+        "importedAt": "2026-11-30T03:43:29.112Z",
+        "rebaselinedAt": "2026-12-10T14:26:34.339Z",
+        "rebaselineNote": "原基线在换机前生成，排序/换行与本地快照不一致；按本机快照重算。"
       },
       "dependencies": {
         "registry": [],
@@ -884,7 +995,9 @@
         "cliVersion": "0.10.0",
         "path": "components/cursor-annotate/273ef5a525178f5314645075827570258d5865a2/original",
         "sha256": "84d4706bc8e0bd05369ef02211def852e9e6ec9327b1862b8c025f22f6e7666a",
-        "importedAt": "2026-11-30T03:43:28.923Z"
+        "importedAt": "2026-11-30T03:43:28.923Z",
+        "rebaselinedAt": "2026-12-10T14:26:34.340Z",
+        "rebaselineNote": "原基线在换机前生成，排序/换行与本地快照不一致；按本机快照重算。"
       },
       "dependencies": {
         "registry": [],
@@ -1061,7 +1174,9 @@
         "cliVersion": "0.10.0",
         "path": "components/nyc-paris-flight/273ef5a525178f5314645075827570258d5865a2/original",
         "sha256": "ff8a0e89de1fd27ce82bac58b21e3a9079d2c33bce6681b1de18c442a35b3adb",
-        "importedAt": "2026-11-30T03:43:28.578Z"
+        "importedAt": "2026-11-30T03:43:28.578Z",
+        "rebaselinedAt": "2026-12-10T14:26:34.342Z",
+        "rebaselineNote": "原基线在换机前生成，排序/换行与本地快照不一致；按本机快照重算。"
       },
       "dependencies": {
         "registry": [],
@@ -1182,7 +1297,9 @@
         "cliVersion": "0.10.0",
         "path": "components/bar-chart-race/273ef5a525178f5314645075827570258d5865a2/original",
         "sha256": "a809b7cdf12de6f906ecb5e8645ec4a46b3ba4702bffda54712d0f0cd417bbde",
-        "importedAt": "2026-11-30T03:43:27.933Z"
+        "importedAt": "2026-11-30T03:43:27.933Z",
+        "rebaselinedAt": "2026-12-10T14:26:34.343Z",
+        "rebaselineNote": "原基线在换机前生成，排序/换行与本地快照不一致；按本机快照重算。"
       },
       "dependencies": {
         "registry": [],
@@ -1360,7 +1477,9 @@
         "cliVersion": "0.10.0",
         "path": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/original",
         "sha256": "08640ad1661fa436f93e322866083cfa834eca2c3b3b3516b838bff07971f5cf",
-        "importedAt": "2026-11-30T03:42:48.860Z"
+        "importedAt": "2026-11-30T03:42:48.860Z",
+        "rebaselinedAt": "2026-12-10T14:26:34.343Z",
+        "rebaselineNote": "原基线在换机前生成，排序/换行与本地快照不一致；按本机快照重算。"
       },
       "dependencies": {
         "registry": [],
@@ -1425,22 +1544,23 @@
       },
       "preview": {
         "status": "ready",
-        "composition": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/de82957a-1931-4d59-9ba6-e5a9b4dcdf3d/composition/index.html",
-        "video": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/de82957a-1931-4d59-9ba6-e5a9b4dcdf3d/preview.mp4",
-        "thumbnail": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/de82957a-1931-4d59-9ba6-e5a9b4dcdf3d/thumbnail.png",
-        "projectSha256": "3a0bfd5ad84460c3f6391c920b2c6cbc5be89a6dbcc41cf8c18ad8ec17413b56",
-        "videoSha256": "68261220902cddef8b2a7d39969246cd97285489d5d01d9551a8b404696a8db3",
-        "thumbnailSha256": "d2b1ebdea503a0fe29816bbca5830c0aa1d84589605eb848d94cf0003a0fae89",
+        "composition": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/da38d4e6-3e3c-4e48-9c6e-49cc965d4278/composition/index.html",
+        "video": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/da38d4e6-3e3c-4e48-9c6e-49cc965d4278/preview.mp4",
+        "thumbnail": "components/lt-color-block/273ef5a525178f5314645075827570258d5865a2/previews/da38d4e6-3e3c-4e48-9c6e-49cc965d4278/thumbnail.png",
+        "projectSha256": "c4a0918c423c96a1e886635abf5b1c96d8da08cf30100534a469d99a5fa0ade9",
+        "videoSha256": "35fd1c65faf7b06bea8e39e6c8c59c2ae56d6144d38a6394142e4319ae09f21c",
+        "thumbnailSha256": "0bf4dd5c01f6627fac2668cf84d23eaf084d59bbef13736abc2b99ce5953d3ca",
         "media": {
           "codec_name": "h264",
-          "width": 1920,
-          "height": 1080,
+          "width": 1080,
+          "height": 1920,
           "pix_fmt": "yuv420p",
           "avg_frame_rate": "30/1",
           "nb_frames": "144",
           "durationSeconds": 4.8
         },
-        "logs": "logs/2026-11-30T03-44-53-984Z-preview-1850e0ae"
+        "lintNotes": [],
+        "logs": "logs/2026-12-10T14-27-37-676Z-preview-733fa7c6"
       },
       "review": {
         "status": "pending"

@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "historyId": "3efd42bf-d10d-4d65-a17c-dd2802400d10",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "LICENSE-HyperFrames.txt": {
+      "hash": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\42\\4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8"
+    },
+    "compositions/news-ticker.html": {
+      "hash": "2ed00c0ea8eb5ca07e93d659b1ba8e1eb34bb55afb3b3e3307f3ba19083649ff",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\2e\\2ed00c0ea8eb5ca07e93d659b1ba8e1eb34bb55afb3b3e3307f3ba19083649ff"
+    },
+    "dependency-manifests.json": {
+      "hash": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\37\\37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "hyperframes.json": {
+      "hash": "5b00a5f6f1b8784cdb6f7f757a18a6010b0ea7397b651a9806d96e930530296d",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\5b\\5b00a5f6f1b8784cdb6f7f757a18a6010b0ea7397b651a9806d96e930530296d"
+    },
+    "hyperframes.lock.json": {
+      "hash": "857bab94fb38332cff92231eebf9f62bc9ca172bbb10b194b5059e81b4fd9531",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\85\\857bab94fb38332cff92231eebf9f62bc9ca172bbb10b194b5059e81b4fd9531"
+    },
+    "index.html": {
+      "hash": "9683413c47afffb1ad4a45074acf8d373e758a012c7e4b0a4f349bd762fde7fe",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\96\\9683413c47afffb1ad4a45074acf8d373e758a012c7e4b0a4f349bd762fde7fe"
+    },
+    "install-receipt.json": {
+      "hash": "be5e594f18cd281de46428e252034aaaccabb12cc5e900cea7a986b239140661",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\be\\be5e594f18cd281de46428e252034aaaccabb12cc5e900cea7a986b239140661"
+    },
+    "preview-host.json": {
+      "hash": "de7926ebd4fdd704c8a8d4e90b7fecfe4c103801cfbddd12fa74885cc52864d4",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\de\\de7926ebd4fdd704c8a8d4e90b7fecfe4c103801cfbddd12fa74885cc52864d4"
+    },
+    "registry-item.json": {
+      "hash": "991db9208ec2d8606e289bae4f3dd2979aa8d1e1ed39219a91f446665bbe6b3a",
+      "content": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\.cache\\history\\3efd42bf-d10d-4d65-a17c-dd2802400d10\\blobs\\99\\991db9208ec2d8606e289bae4f3dd2979aa8d1e1ed39219a91f446665bbe6b3a"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "085126f7-7106-4d69-bada-002ecac62462",
+      "completedAt": 1796916784380,
+      "output": "D:\\桌面\\AI自动化剪辑\\hyperframes-library\\components\\news-ticker\\0582d14217dd18dde02a66a3194a6649e0997f99\\previews\\60b4e676-1625-4ad9-8ef5-12ec37131c86\\preview.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

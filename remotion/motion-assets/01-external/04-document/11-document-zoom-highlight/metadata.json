@@ -1,0 +1,22 @@
+{
+  "id": "REF-04-002",
+  "name": "Document Zoom Highlight",
+  "category": "04",
+  "sourceId": "opus",
+  "url": "https://govindusasanka.github.io/opus-motion-library/motion/document-zoom-highlight/",
+  "author": "Govindu Sasanka",
+  "license": "MIT 代码；示例外部素材逐项核对",
+  "file": "01-external/04-document/11-document-zoom-highlight/source/document-zoom-highlight.tsx",
+  "thumbnail": "01-external/04-document/11-document-zoom-highlight/preview.jpg",
+  "sourceFiles": [
+    "01-external/04-document/11-document-zoom-highlight/source/document-zoom-highlight.tsx"
+  ],
+  "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+  "verification": {
+    "http": 200,
+    "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/document-zoom-highlight/",
+    "title": "Document zoom + highlight — free document animation for Remotion &amp; React | Opus Motion",
+    "note": ""
+  },
+  "offlinePreview": "still"
+}

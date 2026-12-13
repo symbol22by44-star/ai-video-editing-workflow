@@ -1,0 +1,903 @@
+{
+  "sources": [
+    {
+      "id": "opus",
+      "name": "Opus Motion Library",
+      "author": "Govindu Sasanka",
+      "url": "https://github.com/GovinduSasanka/opus-motion-library",
+      "commit": "7bde15aa904671fb0a1a06c2d88e7012dbab2069",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "local": "01-external/upstream/opus-motion-library",
+      "categories": [
+        "01",
+        "02",
+        "05",
+        "06",
+        "09",
+        "10",
+        "11",
+        "12"
+      ],
+      "description": "图表、地图、镜头、动画字体和转场。"
+    },
+    {
+      "id": "remotion-ui",
+      "name": "RemotionUI",
+      "author": "RemotionUI",
+      "url": "https://github.com/riaz37/remotion-ui",
+      "commit": "c8f66d2636a6a878d2d70a0c9304b5b4590ec8d1",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "local": "01-external/upstream/remotion-ui",
+      "categories": [
+        "01",
+        "03",
+        "04",
+        "05",
+        "07",
+        "10",
+        "11"
+      ],
+      "description": "界面展示、图解、文字和局部聚光。"
+    },
+    {
+      "id": "effects",
+      "name": "Remotion Effects Library",
+      "author": "Vivek Agarwal",
+      "url": "https://github.com/vivmagarwal/remotion-effects-library",
+      "commit": "f2781731e10e5c764498704bbbac7ca9466f5866",
+      "license": "MIT 代码、提示词与工具；NASA 演示片段另见 public/ASSETS.md",
+      "local": "01-external/upstream/remotion-effects-library",
+      "categories": [
+        "09",
+        "10",
+        "12"
+      ],
+      "description": "调色焦点、视觉特效与转场。"
+    },
+    {
+      "id": "shotcraft",
+      "name": "Video Shotcraft",
+      "author": "Vincentwei1021",
+      "url": "https://github.com/Vincentwei1021/video-shotcraft",
+      "commit": "24243efc76d8b73f5d21345f3bd077eb68ad7777",
+      "license": "Apache-2.0；随附媒体逐项核对",
+      "local": "01-external/upstream/video-shotcraft",
+      "categories": [
+        "03",
+        "05",
+        "06",
+        "09",
+        "10",
+        "12"
+      ],
+      "description": "产品镜头、运镜、转场和剪辑衔接。"
+    },
+    {
+      "id": "shotpack",
+      "name": "Shotpack",
+      "author": "Shotpack",
+      "url": "https://www.getshotpack.com/animations",
+      "license": "免费公开示例与付费模板并存；依具体下载条目和使用条款",
+      "local": "../motion-library/references/shotpack-camera",
+      "categories": [
+        "03",
+        "05",
+        "06",
+        "10",
+        "12"
+      ],
+      "description": "链接已核对，关联项目已有 Camera & Space 源码归档；付费内容未下载。"
+    },
+    {
+      "id": "showcase",
+      "name": "Remotion Showcase",
+      "author": "Remotion AG 及各案例创作者",
+      "url": "https://www.remotion.dev/showcase",
+      "license": "各案例独立判断；展厅未授予统一下载或复用许可",
+      "categories": [],
+      "description": "保留官方展厅入口；等具体案例链接后按条归档。"
+    }
+  ],
+  "cases": [
+    {
+      "id": "REF-01-001",
+      "name": "Animated Bar Chart",
+      "category": "01",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/animated-bar-chart",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/01-data/01-animated-bar-chart/source/index.tsx",
+      "thumbnail": "01-external/01-data/01-animated-bar-chart/preview.webp",
+      "sourceFiles": [
+        "01-external/01-data/01-animated-bar-chart/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/animated-bar-chart",
+        "title": "Animated Bar Chart – Remotion Chart Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-01-002",
+      "name": "Line Chart Draw",
+      "category": "01",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/line-chart-draw",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/01-data/02-line-chart-draw/source/line-chart-draw.tsx",
+      "thumbnail": "01-external/01-data/02-line-chart-draw/preview.webp",
+      "sourceFiles": [
+        "01-external/01-data/02-line-chart-draw/source/line-chart-draw.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/line-chart-draw",
+        "title": "Line Chart Draw – Remotion Chart Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-01-003",
+      "name": "Bar Chart Race",
+      "category": "01",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/bar-chart-race",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/01-data/03-bar-chart-race/source/bar-chart-race.tsx",
+      "thumbnail": "01-external/01-data/03-bar-chart-race/preview.webp",
+      "sourceFiles": [
+        "01-external/01-data/03-bar-chart-race/source/bar-chart-race.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/bar-chart-race",
+        "title": "Bar Chart Race – Remotion Chart Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-02-001",
+      "name": "Map Flight",
+      "category": "02",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/map-flight",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/02-geography/04-map-flight/source/index.tsx",
+      "thumbnail": "01-external/02-geography/04-map-flight/preview.webp",
+      "sourceFiles": [
+        "01-external/02-geography/04-map-flight/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/map-flight",
+        "title": "Map Flight – Remotion Map &amp; Device Scene · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-02-002",
+      "name": "Map Route",
+      "category": "02",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/map-route",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/02-geography/05-map-route/source/map-route.tsx",
+      "thumbnail": "01-external/02-geography/05-map-route/preview.webp",
+      "sourceFiles": [
+        "01-external/02-geography/05-map-route/source/map-route.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/map-route",
+        "title": "Map Route – Remotion Map &amp; Device Scene · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-02-003",
+      "name": "Map Mask Reveal",
+      "category": "02",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/map-mask-reveal/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/02-geography/06-map-mask-reveal/source/map-mask-reveal.tsx",
+      "thumbnail": "01-external/02-geography/06-map-mask-reveal/preview.jpg",
+      "sourceFiles": [
+        "01-external/02-geography/06-map-mask-reveal/source/map-mask-reveal.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/map-mask-reveal/",
+        "title": "Map mask reveal — free animated map for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-03-001",
+      "name": "B Roll Stack",
+      "category": "03",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/b-roll-stack",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/03-media-space/07-b-roll-stack/source/index.tsx",
+      "thumbnail": "01-external/03-media-space/07-b-roll-stack/preview.webp",
+      "sourceFiles": [
+        "01-external/03-media-space/07-b-roll-stack/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/b-roll-stack",
+        "title": "B-Roll Stack – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-03-002",
+      "name": "Parallax Layers",
+      "category": "03",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/parallax-layers",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/03-media-space/08-parallax-layers/source/parallax-layers.tsx",
+      "thumbnail": "01-external/03-media-space/08-parallax-layers/preview.webp",
+      "sourceFiles": [
+        "01-external/03-media-space/08-parallax-layers/source/parallax-layers.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/parallax-layers",
+        "title": "Parallax Layers – Remotion Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-03-003",
+      "name": "Card Stack 3D",
+      "category": "03",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/card-stack-3d",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/03-media-space/09-card-stack-3d/source/index.tsx",
+      "thumbnail": "01-external/03-media-space/09-card-stack-3d/web-preview.png",
+      "sourceFiles": [
+        "01-external/03-media-space/09-card-stack-3d/source/index.tsx"
+      ],
+      "description": "公开交互预览的画面抽帧，仅作参考。源码同时已归档。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/card-stack-3d",
+        "title": "Card Stack 3d – Remotion 3D Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-04-001",
+      "name": "Doc Highlight Evidence",
+      "category": "04",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/doc-highlight-evidence/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/04-document/10-doc-highlight-evidence/source/doc-highlight-evidence.tsx",
+      "thumbnail": "01-external/04-document/10-doc-highlight-evidence/preview.jpg",
+      "sourceFiles": [
+        "01-external/04-document/10-doc-highlight-evidence/source/doc-highlight-evidence.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/doc-highlight-evidence/",
+        "title": "Document highlight evidence — free document animation for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-04-002",
+      "name": "Document Zoom Highlight",
+      "category": "04",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/document-zoom-highlight/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/04-document/11-document-zoom-highlight/source/document-zoom-highlight.tsx",
+      "thumbnail": "01-external/04-document/11-document-zoom-highlight/preview.jpg",
+      "sourceFiles": [
+        "01-external/04-document/11-document-zoom-highlight/source/document-zoom-highlight.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/document-zoom-highlight/",
+        "title": "Document zoom + highlight — free document animation for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-04-003",
+      "name": "Evidence Board",
+      "category": "04",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/evidence-board/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/04-document/12-evidence-board/source/evidence-board.tsx",
+      "thumbnail": "01-external/04-document/12-evidence-board/preview.jpg",
+      "sourceFiles": [
+        "01-external/04-document/12-evidence-board/source/evidence-board.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/evidence-board/",
+        "title": "Evidence board — free document animation for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-05-001",
+      "name": "Stroke To Fill Text",
+      "category": "05",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/stroke-to-fill-text",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/05-typography/13-stroke-to-fill-text/source/stroke-to-fill-text.tsx",
+      "thumbnail": "01-external/05-typography/13-stroke-to-fill-text/preview.webp",
+      "sourceFiles": [
+        "01-external/05-typography/13-stroke-to-fill-text/source/stroke-to-fill-text.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/stroke-to-fill-text",
+        "title": "Stroke to Fill Text – Remotion Text Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-05-002",
+      "name": "Liquid Text Morph",
+      "category": "05",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/liquid-text-morph",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/05-typography/14-liquid-text-morph/source/liquid-text-morph.tsx",
+      "thumbnail": "01-external/05-typography/14-liquid-text-morph/preview.webp",
+      "sourceFiles": [
+        "01-external/05-typography/14-liquid-text-morph/source/liquid-text-morph.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/liquid-text-morph",
+        "title": "Liquid Text Morph – Remotion Text Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-05-003",
+      "name": "Masked Slide Reveal",
+      "category": "05",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/masked-slide-reveal",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/05-typography/15-masked-slide-reveal/source/masked-slide-reveal.tsx",
+      "thumbnail": "01-external/05-typography/15-masked-slide-reveal/preview.png",
+      "sourceFiles": [
+        "01-external/05-typography/15-masked-slide-reveal/source/masked-slide-reveal.tsx"
+      ],
+      "description": "使用固定提交的公开组件，加本地演示文案渲染。源码原样归档。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/masked-slide-reveal",
+        "title": "Masked Slide Reveal – Remotion Text Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "local-render",
+      "preview": "01-external/05-typography/15-masked-slide-reveal/preview.mp4"
+    },
+    {
+      "id": "REF-06-001",
+      "name": "Isometric Room Build",
+      "category": "06",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/isometric-room-build/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/06-three-d/16-isometric-room-build/source/isometric-room-build.tsx",
+      "thumbnail": "01-external/06-three-d/16-isometric-room-build/preview.jpg",
+      "sourceFiles": [
+        "01-external/06-three-d/16-isometric-room-build/source/isometric-room-build.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/isometric-room-build/",
+        "title": "Isometric room build (3D furniture drop-in) — free 3D motion graphic for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-06-002",
+      "name": "Exploded Stack",
+      "category": "06",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/exploded-stack/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/06-three-d/17-exploded-stack/source/exploded-stack.tsx",
+      "thumbnail": "01-external/06-three-d/17-exploded-stack/preview.jpg",
+      "sourceFiles": [
+        "01-external/06-three-d/17-exploded-stack/source/exploded-stack.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/exploded-stack/",
+        "title": "Exploded stack (teardown 3D) — free 3D motion graphic for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-06-003",
+      "name": "Plan Tilt",
+      "category": "06",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/plan-tilt/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/06-three-d/18-plan-tilt/source/plan-tilt.tsx",
+      "thumbnail": "01-external/06-three-d/18-plan-tilt/preview.jpg",
+      "sourceFiles": [
+        "01-external/06-three-d/18-plan-tilt/source/plan-tilt.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/plan-tilt/",
+        "title": "Plan tilt to 3D — free 3D motion graphic for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-07-001",
+      "name": "Org Chart Build",
+      "category": "07",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/org-chart-build",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/07-diagram/19-org-chart-build/source/index.tsx",
+      "thumbnail": "01-external/07-diagram/19-org-chart-build/preview.webp",
+      "sourceFiles": [
+        "01-external/07-diagram/19-org-chart-build/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/org-chart-build",
+        "title": "Org Chart Build – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-07-002",
+      "name": "Data Flow Pipes",
+      "category": "07",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/data-flow-pipes",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/07-diagram/20-data-flow-pipes/source/index.tsx",
+      "thumbnail": "01-external/07-diagram/20-data-flow-pipes/preview.webp",
+      "sourceFiles": [
+        "01-external/07-diagram/20-data-flow-pipes/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/data-flow-pipes",
+        "title": "Data Flow Pipes – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-07-003",
+      "name": "Connector Lines",
+      "category": "07",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/connector-lines",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/07-diagram/21-connector-lines/source/connector-lines.tsx",
+      "thumbnail": "01-external/07-diagram/21-connector-lines/preview.webp",
+      "sourceFiles": [
+        "01-external/07-diagram/21-connector-lines/source/connector-lines.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/connector-lines",
+        "title": "Connector Lines – Remotion Shape Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-08-001",
+      "name": "Timeline Steps",
+      "category": "08",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/timeline-steps",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/08-timeline/22-timeline-steps/source/index.tsx",
+      "thumbnail": "01-external/08-timeline/22-timeline-steps/preview.webp",
+      "sourceFiles": [
+        "01-external/08-timeline/22-timeline-steps/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/timeline-steps",
+        "title": "Timeline Steps – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-08-002",
+      "name": "Calendar Month Fill",
+      "category": "08",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/calendar-month-fill",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/08-timeline/23-calendar-month-fill/source/index.tsx",
+      "thumbnail": "01-external/08-timeline/23-calendar-month-fill/preview.webp",
+      "sourceFiles": [
+        "01-external/08-timeline/23-calendar-month-fill/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/calendar-month-fill",
+        "title": "Calendar Month Fill – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-08-003",
+      "name": "Gantt Timeline",
+      "category": "08",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/gantt-timeline",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/08-timeline/24-gantt-timeline/source/gantt-timeline.tsx",
+      "thumbnail": "01-external/08-timeline/24-gantt-timeline/preview.webp",
+      "sourceFiles": [
+        "01-external/08-timeline/24-gantt-timeline/source/gantt-timeline.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/gantt-timeline",
+        "title": "Gantt Timeline – Remotion Chart Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-09-001",
+      "name": "Particle Field",
+      "category": "09",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/particle-field",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/09-particles/25-particle-field/source/particle-field.tsx",
+      "thumbnail": "01-external/09-particles/25-particle-field/preview.webp",
+      "sourceFiles": [
+        "01-external/09-particles/25-particle-field/source/particle-field.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/particle-field",
+        "title": "Particle Field – Remotion Animated Background · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-09-002",
+      "name": "Light Rays",
+      "category": "09",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/light-rays",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/09-particles/26-light-rays/source/light-rays.tsx",
+      "thumbnail": "01-external/09-particles/26-light-rays/preview.webp",
+      "sourceFiles": [
+        "01-external/09-particles/26-light-rays/source/light-rays.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/light-rays",
+        "title": "Light Rays – Remotion Animated Background · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-09-003",
+      "name": "Light Tunnel Bg",
+      "category": "09",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/light-tunnel-bg",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/09-particles/27-light-tunnel-bg/source/light-tunnel-bg.tsx",
+      "thumbnail": "01-external/09-particles/27-light-tunnel-bg/web-preview.png",
+      "sourceFiles": [
+        "01-external/09-particles/27-light-tunnel-bg/source/light-tunnel-bg.tsx"
+      ],
+      "description": "公开交互预览的画面抽帧，仅作参考。源码同时已归档。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/light-tunnel-bg",
+        "title": "Light Tunnel Background – Remotion Shader Effect · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-10-001",
+      "name": "Callout Spotlight",
+      "category": "10",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/callout-spotlight",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/10-focus/28-callout-spotlight/source/index.tsx",
+      "thumbnail": "01-external/10-focus/28-callout-spotlight/preview.webp",
+      "sourceFiles": [
+        "01-external/10-focus/28-callout-spotlight/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/callout-spotlight",
+        "title": "Callout Spotlight – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-10-002",
+      "name": "Focus Desaturate",
+      "category": "10",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/focus-desaturate/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/10-focus/29-focus-desaturate/source/focus-desaturate.tsx",
+      "thumbnail": "01-external/10-focus/29-focus-desaturate/preview.jpg",
+      "sourceFiles": [
+        "01-external/10-focus/29-focus-desaturate/source/focus-desaturate.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/focus-desaturate/",
+        "title": "Focus desaturate — free visual effect for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-10-003",
+      "name": "Freeze Frame Brackets",
+      "category": "10",
+      "sourceId": "opus",
+      "url": "https://govindusasanka.github.io/opus-motion-library/motion/freeze-frame-brackets/",
+      "author": "Govindu Sasanka",
+      "license": "MIT 代码；示例外部素材逐项核对",
+      "file": "01-external/10-focus/30-freeze-frame-brackets/source/freeze-frame-brackets.tsx",
+      "thumbnail": "01-external/10-focus/30-freeze-frame-brackets/preview.jpg",
+      "sourceFiles": [
+        "01-external/10-focus/30-freeze-frame-brackets/source/freeze-frame-brackets.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://govindusasanka.github.io/opus-motion-library/motion/freeze-frame-brackets/",
+        "title": "Freeze-frame brackets — free visual effect for Remotion &amp; React | Opus Motion",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-11-001",
+      "name": "Comparison Table",
+      "category": "11",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/comparison-table",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/11-comparison/31-comparison-table/source/index.tsx",
+      "thumbnail": "01-external/11-comparison/31-comparison-table/preview.webp",
+      "sourceFiles": [
+        "01-external/11-comparison/31-comparison-table/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/comparison-table",
+        "title": "Comparison Table – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-11-002",
+      "name": "Comparison Bars",
+      "category": "11",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/comparison-bars",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/11-comparison/32-comparison-bars/source/comparison-bars.tsx",
+      "thumbnail": "01-external/11-comparison/32-comparison-bars/preview.webp",
+      "sourceFiles": [
+        "01-external/11-comparison/32-comparison-bars/source/comparison-bars.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/comparison-bars",
+        "title": "Comparison Bars – Remotion Chart Animation · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-11-003",
+      "name": "Split Screen",
+      "category": "11",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/split-screen",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/11-comparison/33-split-screen/source/index.tsx",
+      "thumbnail": "01-external/11-comparison/33-split-screen/preview.webp",
+      "sourceFiles": [
+        "01-external/11-comparison/33-split-screen/source/index.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/split-screen",
+        "title": "Split Screen – Remotion Layout Component · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-12-001",
+      "name": "Zoom Through",
+      "category": "12",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/zoom-through",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/12-transitions/34-zoom-through/source/zoom-through.tsx",
+      "thumbnail": "01-external/12-transitions/34-zoom-through/preview.webp",
+      "sourceFiles": [
+        "01-external/12-transitions/34-zoom-through/source/zoom-through.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/zoom-through",
+        "title": "Zoom Through – Remotion Transition · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-12-002",
+      "name": "Frosted Glass Wipe",
+      "category": "12",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/frosted-glass-wipe",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/12-transitions/35-frosted-glass-wipe/source/frosted-glass-wipe.tsx",
+      "thumbnail": "01-external/12-transitions/35-frosted-glass-wipe/preview.webp",
+      "sourceFiles": [
+        "01-external/12-transitions/35-frosted-glass-wipe/source/frosted-glass-wipe.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/frosted-glass-wipe",
+        "title": "Frosted Glass Wipe – Remotion Transition · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    },
+    {
+      "id": "REF-12-003",
+      "name": "Spatial Push",
+      "category": "12",
+      "sourceId": "remotion-ui",
+      "url": "https://remotionui.com/docs/components/spatial-push",
+      "author": "RemotionUI",
+      "license": "MIT 代码；演示媒体及字体逐项核对",
+      "file": "01-external/12-transitions/36-spatial-push/source/spatial-push.tsx",
+      "thumbnail": "01-external/12-transitions/36-spatial-push/preview.webp",
+      "sourceFiles": [
+        "01-external/12-transitions/36-spatial-push/source/spatial-push.tsx"
+      ],
+      "description": "归档固定提交的公开参考，复用前核对其依赖与媒体授权。",
+      "verification": {
+        "http": 200,
+        "resolved_url": "https://remotionui.com/docs/components/spatial-push",
+        "title": "Spatial Push – Remotion Transition · RemotionUI",
+        "note": ""
+      },
+      "offlinePreview": "still"
+    }
+  ],
+  "pendingBatch": {
+    "requested": 36,
+    "received": 36,
+    "sourceArchived": 36,
+    "offlinePreview": 36,
+    "onlineOk": 36
+  }
+}

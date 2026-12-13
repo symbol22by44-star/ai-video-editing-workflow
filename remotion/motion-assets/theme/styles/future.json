@@ -1,0 +1,49 @@
+{
+  "id": "future",
+  "name": "科技未来",
+  "tokens": {
+    "color": {
+      "background": "#10142C",
+      "surface": "#202A4F",
+      "text": "#EEF5FF",
+      "muted": "#B9C6EB",
+      "accent": "#6CF5E0",
+      "onAccent": "#102D34",
+      "line": "#4863A0"
+    },
+    "font": {
+      "heading": "Microsoft YaHei",
+      "body": "Microsoft YaHei",
+      "mono": "Bahnschrift"
+    },
+    "layout": {
+      "titleScale": 1.06,
+      "density": 1.02
+    },
+    "shape": {
+      "radius": 16,
+      "border": 2
+    },
+    "material": {
+      "finish": "glass",
+      "grain": 0.015
+    },
+    "light": {
+      "glow": 0.65,
+      "shadow": 0.43
+    },
+    "camera": {
+      "perspective": 850,
+      "tilt": 35,
+      "yaw": -23,
+      "depth": 145
+    },
+    "motion": {
+      "speed": 1.19,
+      "easing": "snappy",
+      "enter": 0.88,
+      "hold": 2.5,
+      "exit": 0.38
+    }
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "banana-editorial",
+  "name": "BANANA · 现代编辑设计",
+  "tokens": {
+    "layout": {
+      "titleScale": 1.05,
+      "density": 0.96,
+      "letterSpacing": -0.045
+    },
+    "shape": {
+      "radius": 2,
+      "border": 1
+    },
+    "material": {
+      "finish": "paper",
+      "grain": 0.043
+    },
+    "light": {
+      "glow": 0,
+      "shadow": 0.19
+    },
+    "camera": {
+      "perspective": 1260,
+      "tilt": 37,
+      "yaw": -12,
+      "depth": 116
+    },
+    "motion": {
+      "speed": 1,
+      "easing": "editorial",
+      "enter": 1.17,
+      "hold": 1.75,
+      "exit": 0.32
+    },
+    "mood": {
+      "tone": "steady",
+      "intensity": 0.46
+    },
+    "frame": {
+      "ratio": "9:16",
+      "safeX": 0.078,
+      "safeTop": 0.063,
+      "safeBottom": 0.12
+    }
+  }
+}

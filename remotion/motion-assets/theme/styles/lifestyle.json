@@ -1,0 +1,37 @@
+{
+  "id": "lifestyle",
+  "name": "生活方式",
+  "tokens": {
+    "color": {
+      "background": "#F3E8DA",
+      "surface": "#FFF9F1",
+      "text": "#3C2C28",
+      "muted": "#685449",
+      "accent": "#B35B44",
+      "onAccent": "#FFFFFF",
+      "line": "#D8BDAB"
+    },
+    "font": {
+      "heading": "DengXian"
+    },
+    "layout": {
+      "titleScale": 1.08,
+      "density": 0.91
+    },
+    "shape": {
+      "radius": 25
+    },
+    "material": {
+      "finish": "paper",
+      "grain": 0.035
+    },
+    "light": {
+      "glow": 0,
+      "shadow": 0.1
+    },
+    "motion": {
+      "speed": 0.9,
+      "easing": "smooth"
+    }
+  }
+}

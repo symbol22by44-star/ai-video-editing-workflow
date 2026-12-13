@@ -1,0 +1,51 @@
+{
+  "id": "MG-05-001",
+  "name": "BANANA｜结构字报",
+  "category": "05",
+  "description": "以大字号和两条基线组织整幅黄黑字报，依次揭示关键词。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "stageMode": "full-frame",
+  "requiredClient": "banana",
+  "defaultContext": {
+    "client": "banana"
+  },
+  "keywords": [
+    "BANANA",
+    "个人账号",
+    "结构字报",
+    "现代编辑设计"
+  ],
+  "defaultSeconds": 4.8,
+  "ratios": [
+    "9:16",
+    "3:4"
+  ],
+  "contentParameters": [
+    "title",
+    "subtitle",
+    "seconds",
+    "ratio"
+  ],
+  "lockedParameters": [
+    "品牌系统与关键词焦点",
+    "网格与阅读层级",
+    "现场构图及关键运动顺序"
+  ],
+  "suitable": [
+    "以大字号和两条基线组织整幅黄黑字报，依次揭示关键词。"
+  ],
+  "sharedInputs": [
+    "motion-assets/theme/brands/banana/remotion",
+    "motion-assets/theme/brands/banana/brand.json",
+    "motion-assets/theme/brands/banana/typography.json",
+    "motion-assets/theme/brands/banana/motion.json",
+    "motion-assets/theme/styles/banana-editorial.json",
+    "public/fonts/inter-400.woff2",
+    "public/fonts/inter-600.woff2",
+    "public/fonts/inter-800.woff2",
+    "public/banana/source-han-sans-cn.woff2"
+  ],
+  "source": "BANANA 设计参考 01、02"
+}

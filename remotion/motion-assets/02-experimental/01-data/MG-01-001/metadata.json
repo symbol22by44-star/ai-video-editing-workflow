@@ -1,0 +1,40 @@
+{
+  "id": "MG-01-001",
+  "name": "柱状比较",
+  "category": "01",
+  "description": "统一零起点和量纲，同时比较 3–4 组数字。",
+  "engine": "remotion",
+  "version": "1.0.0",
+  "themeContract": 1,
+  "defaultContext": {},
+  "keywords": [
+    "柱状比较",
+    "Animated Bar Chart",
+    "多客户"
+  ],
+  "defaultSeconds": 4.6,
+  "ratios": [
+    "16:9",
+    "3:4",
+    "9:16"
+  ],
+  "contentParameters": [
+    "title",
+    "subtitle",
+    "rows",
+    "unit",
+    "source",
+    "seconds",
+    "ratio"
+  ],
+  "lockedParameters": [
+    "共用零点",
+    "柱形顺序",
+    "读数绑定"
+  ],
+  "suitable": [
+    "统一零起点和量纲，同时比较 3–4 组数字。"
+  ],
+  "source": "Animated Bar Chart",
+  "license": "项目独立实现；参考许可见原归档。"
+}
